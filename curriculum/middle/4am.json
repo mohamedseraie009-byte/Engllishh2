@@ -1,0 +1,664 @@
+{
+  "levelId": "4am",
+  "cycle": "middle",
+  "code": "4AM",
+  "cefrRange": "A2",
+  "examAlignment": "BEM Exam Preparation",
+  "officialSyllabusPlaceholder": {
+    "status": "PLACEHOLDER_FOR_OFFICIAL_MEN_SYLLABUS",
+    "pasteOfficialSyllabusHere": "[OFFICIAL SYLLABUS PLACEHOLDER - 4AM / BEM] Paste the official Algerian Ministry of National Education 4th Year Middle School English syllabus sequences and BEM exam framework here.",
+    "targetCompetenciesPlaceholder": [
+      "PASTE_4AM_INTERACTION_COMPETENCY_HERE",
+      "PASTE_4AM_INTERPRETATION_COMPETENCY_HERE",
+      "PASTE_4AM_PRODUCTION_COMPETENCY_HERE"
+    ],
+    "officialReferenceNote": "Expanded BEM-aligned practice sequences preserving official syllabus placeholder."
+  },
+  "sequences": [
+    {
+      "id": "4am-seq-1",
+      "number": 1,
+      "titleEn": "Me, Universal Landmarks and Outstanding Figures",
+      "titleAr": "أنا والمعالم العالمية والشخصيات البارزة",
+      "titleFr": "Moi, monuments universels et figures marquantes",
+      "theme": "Landmarks, Biographies & Cultural Tourism",
+      "estimatedMinutes": 30,
+      "sections": [
+        {
+          "id": "4am-seq-1-sec-1",
+          "titleEn": "Universal and Algerian Landmarks",
+          "titleAr": "المعالم العالمية والجزائرية",
+          "titleFr": "Monuments universels et algériens",
+          "focusSkills": ["listening", "speaking", "reading", "writing"],
+          "maxNewWords": 5,
+          "vocabulary": [
+            {
+              "id": "4am-w-landmark",
+              "word": "Landmark",
+              "phonetic": "/ˈlændmɑːk/",
+              "arabicHint": "مَعْلَم تاريخي",
+              "frenchHint": "Monument emblématique",
+              "exampleSentence": "Timgad is an ancient landmark.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "4am-w-monument",
+              "word": "Monument",
+              "phonetic": "/ˈmɒnjumənt/",
+              "arabicHint": "نُصب تذكاري",
+              "frenchHint": "Monument",
+              "exampleSentence": "Maqam Echahid stands over Algiers.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "4am-w-build",
+              "word": "Construct",
+              "phonetic": "/kənˈstrʌkt/",
+              "arabicHint": "يشيّد / يبني",
+              "frenchHint": "Construire",
+              "exampleSentence": "Architects construct durable stone bridges.",
+              "partOfSpeech": "verb"
+            },
+            {
+              "id": "4am-w-tourist",
+              "word": "Tourist",
+              "phonetic": "/ˈtʊərɪst/",
+              "arabicHint": "سائح",
+              "frenchHint": "Touriste",
+              "exampleSentence": "Every tourist admires the Casbah.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "4am-w-famous",
+              "word": "Famous",
+              "phonetic": "/ˈfeɪməs/",
+              "arabicHint": "مشهور",
+              "frenchHint": "Célèbre",
+              "exampleSentence": "Constantine has famous suspension bridges.",
+              "partOfSpeech": "adjective"
+            }
+          ],
+          "grammarFocus": ["Passive voice (past simple: was built by)", "Comparatives & Superlatives (as...as / the tallest)"],
+          "communicativeFunctions": ["Describing monuments", "Narrating itinerary facts"],
+          "learningSituations": [
+            {
+              "id": "4am-s1-sit-1",
+              "type": "integration",
+              "titleEn": "BEM Travel Brochure",
+              "titleAr": "كتيب سياحي لشهادة المتوسط",
+              "objectiveEn": "Write a 6-line landmark description using the passive voice.",
+              "promptEn": "Present a famous Algerian monument with its location, date, and architect."
+            }
+          ],
+          "tasks": ["Transform 3 active sentences into past passive", "Compare two landmarks"],
+          "formativeAssessment": "BEM Situation of Integration paragraph.",
+          "listeningScript": {
+            "title": "Visiting Timgad",
+            "lines": [
+              { "speaker": "Guide", "text": "Welcome to Timgad! This Roman city was built around 100 AD near Batna." },
+              { "speaker": "Pupil", "text": "It is as impressive as any Mediterranean monument! Who preserved these arches?" }
+            ]
+          },
+          "readingText": {
+            "title": "Maqam Echahid & Timgad",
+            "text": "Algeria is home to remarkable landmarks. Timgad, founded in 100 AD, is famous for its grid streets and theatre. In Algiers, Maqam Echahid was constructed in 1982 and attracts thousands of tourists every year.",
+            "wordCount": 35
+          },
+          "comprehensionQuestions": [
+            {
+              "id": "4am-s1-q1",
+              "skill": "specific_detail",
+              "promptEn": "When was Maqam Echahid constructed?",
+              "promptAr": "متى تم تشييد مقام الشهيد؟",
+              "options": ["In 1982", "In 100 AD", "In 2010"],
+              "correctIndex": 0,
+              "explanationEn": "The text states Maqam Echahid was constructed in 1982."
+            }
+          ],
+          "practiceItems": [
+            {
+              "id": "4am-s1-p1",
+              "kind": "gap_fill",
+              "promptEn": "The historic bridge ___ built over the Rhumel Gorge.",
+              "promptAr": "أكمل جملة المبني للمجهول:",
+              "options": ["was", "were", "are"],
+              "correctAnswer": "was"
+            }
+          ]
+        },
+        {
+          "id": "4am-seq-1-sec-2",
+          "titleEn": "Outstanding Figures in History and Literature",
+          "titleAr": "شخصيات بارزة في التاريخ والأدب",
+          "titleFr": "Figures marquantes de l'histoire et littérature",
+          "focusSkills": ["reading", "writing", "speaking"],
+          "maxNewWords": 5,
+          "vocabulary": [
+            {
+              "id": "4am-w-author",
+              "word": "Author",
+              "phonetic": "/ˈɔːθə/",
+              "arabicHint": "مؤلف / كاتب",
+              "frenchHint": "Auteur",
+              "exampleSentence": "Mouloud Feraoun was a great author.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "4am-w-courage",
+              "word": "Courage",
+              "phonetic": "/ˈkʌrɪdʒ/",
+              "arabicHint": "شجاعة",
+              "frenchHint": "Courage",
+              "exampleSentence": "Heroes show remarkable moral courage.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "4am-w-legacy",
+              "word": "Legacy",
+              "phonetic": "/ˈleɡəsi/",
+              "arabicHint": "إرث / بصمة",
+              "frenchHint": "Héritage",
+              "exampleSentence": "Scholars leave a lasting legacy.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "4am-w-novel",
+              "word": "Novel",
+              "phonetic": "/ˈnɒvl/",
+              "arabicHint": "رواية",
+              "frenchHint": "Roman",
+              "exampleSentence": "He published a famous novel.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "4am-w-inspire",
+              "word": "Inspire",
+              "phonetic": "/ɪnˈspaɪə/",
+              "arabicHint": "يُلهم",
+              "frenchHint": "Inspirer",
+              "exampleSentence": "Great teachers inspire young minds.",
+              "partOfSpeech": "verb"
+            }
+          ],
+          "grammarFocus": ["Cause & Effect connectors (because, since, therefore, as a result)", "Chronological markers"],
+          "communicativeFunctions": ["Writing an ID card & biography"],
+          "learningSituations": [
+            {
+              "id": "4am-s2-sit-1",
+              "type": "installing_resources",
+              "titleEn": "Biography Portrait",
+              "titleAr": "سيرة شخصية بارزة",
+              "objectiveEn": "Write a concise biography of an Algerian writer or scholar.",
+              "promptEn": "Use birth date, major work, and cause-effect connectors."
+            }
+          ],
+          "tasks": ["Extract ID facts from a bio", "Write 4 sentences using therefore/because"],
+          "formativeAssessment": "Short biography writing.",
+          "listeningScript": {
+            "title": "Kateb Yacine & Algerian Letters",
+            "lines": [
+              { "speaker": "Amine", "text": "Kateb Yacine wrote Nedjma, a novel that inspired many writers." },
+              { "speaker": "Teacher", "text": "True! Because of his creativity, his cultural legacy lives on today." }
+            ]
+          },
+          "readingText": {
+            "title": "Mouloud Feraoun",
+            "text": "Mouloud Feraoun was an Algerian teacher and author born in Tizi Ouzou in 1913. He wrote famous novels describing village life with honesty and courage, leaving an inspiring legacy in Algerian literature.",
+            "wordCount": 33
+          },
+          "comprehensionQuestions": [
+            {
+              "id": "4am-s2-q1",
+              "skill": "specific_detail",
+              "promptEn": "What was Mouloud Feraoun's profession besides writing?",
+              "promptAr": "ما مهنة مولود فرعون إضافة إلى الكتابة؟",
+              "options": ["A teacher", "A doctor", "An architect"],
+              "correctIndex": 0,
+              "explanationEn": "The text states he was an Algerian teacher and author."
+            }
+          ],
+          "practiceItems": [
+            {
+              "id": "4am-s2-p1",
+              "kind": "gap_fill",
+              "promptEn": "She studied diligently; ___, she achieved top honors.",
+              "promptAr": "اختر أداة النتيجة المناسبة:",
+              "options": ["therefore", "because", "although"],
+              "correctAnswer": "therefore"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4am-seq-2",
+      "number": 2,
+      "titleEn": "Me, My Personality and Life Experiences",
+      "titleAr": "أنا وشخصيتي وتجارب الحياة",
+      "titleFr": "Moi, ma personnalité et expériences de vie",
+      "theme": "Childhood Memories, Dreams & Career Choices",
+      "estimatedMinutes": 30,
+      "sections": [
+        {
+          "id": "4am-seq-2-sec-1",
+          "titleEn": "Life Experiences and Ambitions",
+          "titleAr": "تجارب الحياة والطموحات",
+          "titleFr": "Expériences de vie et ambitions",
+          "focusSkills": ["listening", "speaking", "reading", "writing"],
+          "maxNewWords": 5,
+          "vocabulary": [
+            {
+              "id": "4am-w-ambition",
+              "word": "Ambition",
+              "phonetic": "/æmˈbɪʃn/",
+              "arabicHint": "طموح",
+              "frenchHint": "Ambition",
+              "exampleSentence": "Her ambition is helping communities.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "4am-w-achieve",
+              "word": "Achieve",
+              "phonetic": "/əˈtʃiːv/",
+              "arabicHint": "يحقق",
+              "frenchHint": "Accomplir",
+              "exampleSentence": "Hard work helps students achieve.",
+              "partOfSpeech": "verb"
+            },
+            {
+              "id": "4am-w-career",
+              "word": "Career",
+              "phonetic": "/kəˈrɪə/",
+              "arabicHint": "مسار مهني",
+              "frenchHint": "Carrière",
+              "exampleSentence": "Choose a rewarding future career.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "4am-w-memorable",
+              "word": "Memorable",
+              "phonetic": "/ˈmemərəbl/",
+              "arabicHint": "لا يُنسى",
+              "frenchHint": "Mémorable",
+              "exampleSentence": "Graduation was a memorable day.",
+              "partOfSpeech": "adjective"
+            },
+            {
+              "id": "4am-w-mentor",
+              "word": "Mentor",
+              "phonetic": "/ˈmentɔː/",
+              "arabicHint": "مرشد / موجّه",
+              "frenchHint": "Mentor",
+              "exampleSentence": "A wise mentor guides learners.",
+              "partOfSpeech": "noun"
+            }
+          ],
+          "grammarFocus": ["Present perfect (have/has + past participle) with ever/never", "Superlatives (the most memorable)"],
+          "communicativeFunctions": ["Sharing life experiences", "Expressing career dreams"],
+          "learningSituations": [
+            {
+              "id": "4am-s3-sit-1",
+              "type": "initial",
+              "titleEn": "My Most Memorable Experience",
+              "titleAr": "أبرز تجربة في حياتي",
+              "objectiveEn": "Narrate a memorable school experience using present perfect & past simple.",
+              "promptEn": "Write a 6-sentence reflection about a proud milestone."
+            }
+          ],
+          "tasks": ["Practice irregular past participles", "Interview a peer with 'Have you ever...?'"],
+          "formativeAssessment": "Experience & dream job essay.",
+          "listeningScript": {
+            "title": "Have You Ever?",
+            "lines": [
+              { "speaker": "Yasmine", "text": "Have you ever spoken in front of the whole school, Sami?" },
+              { "speaker": "Sami", "text": "Yes, I have! Last May I read a poem at the science ceremony. It was my most memorable moment." }
+            ]
+          },
+          "readingText": {
+            "title": "A Dream Career",
+            "text": "Ever since primary school, Lyna has dreamed of becoming an aerospace engineer. With encouragement from her math mentor, she joined a coding camp and learned that patience helps learners achieve big ambitions.",
+            "wordCount": 33
+          },
+          "comprehensionQuestions": [
+            {
+              "id": "4am-s3-q1",
+              "skill": "specific_detail",
+              "promptEn": "Who encouraged Lyna to join a coding camp?",
+              "promptAr": "من شجع لينا على الالتحاق بمخيم البرمجة؟",
+              "options": ["Her math mentor", "Her neighbor", "A tour guide"],
+              "correctIndex": 0,
+              "explanationEn": "The text states she received encouragement from her math mentor."
+            }
+          ],
+          "practiceItems": [
+            {
+              "id": "4am-s3-p1",
+              "kind": "gap_fill",
+              "promptEn": "Have you ___ visited the botanical garden in Algiers?",
+              "promptAr": "اختر الظرف المناسب للسؤال:",
+              "options": ["ever", "never", "yesterday"],
+              "correctAnswer": "ever"
+            }
+          ]
+        },
+        {
+          "id": "4am-seq-2-sec-2",
+          "titleEn": "Contrast and Comparison in Writing",
+          "titleAr": "التعبير عن التضاد والمقارنة",
+          "titleFr": "Exprimer le contraste et la comparaison",
+          "focusSkills": ["reading", "writing"],
+          "maxNewWords": 5,
+          "vocabulary": [
+            {
+              "id": "4am-w-whereas",
+              "word": "Whereas",
+              "phonetic": "/ˌweərˈæz/",
+              "arabicHint": "بينما",
+              "frenchHint": "Tandis que",
+              "exampleSentence": "Cats sleep indoors, whereas dogs run.",
+              "partOfSpeech": "expression"
+            },
+            {
+              "id": "4am-w-respectful",
+              "word": "Respectful",
+              "phonetic": "/rɪˈspektfl/",
+              "arabicHint": "محترم",
+              "frenchHint": "Respectueux",
+              "exampleSentence": "Remain respectful during class debates.",
+              "partOfSpeech": "adjective"
+            },
+            {
+              "id": "4am-w-obstacle",
+              "word": "Obstacle",
+              "phonetic": "/ˈɒbstəkl/",
+              "arabicHint": "عائق / عقبة",
+              "frenchHint": "Obstacle",
+              "exampleSentence": "Every obstacle teaches new resilience.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "4am-w-resilient",
+              "word": "Resilient",
+              "phonetic": "/rɪˈzɪliənt/",
+              "arabicHint": "مثابر / مرن",
+              "frenchHint": "Résilient",
+              "exampleSentence": "Resilient learners keep trying daily.",
+              "partOfSpeech": "adjective"
+            },
+            {
+              "id": "4am-w-success",
+              "word": "Success",
+              "phonetic": "/səkˈses/",
+              "arabicHint": "نجاح",
+              "frenchHint": "Succès",
+              "exampleSentence": "Consistent effort brings steady success.",
+              "partOfSpeech": "noun"
+            }
+          ],
+          "grammarFocus": ["Connectors of contrast (unlike, whereas, however)", "Past continuous interrupted by past simple (while / when)"],
+          "communicativeFunctions": ["Comparing two viewpoints", "Narrating a turning point"],
+          "learningSituations": [
+            {
+              "id": "4am-s4-sit-1",
+              "type": "integration",
+              "titleEn": "Overcoming a Difficulty",
+              "titleAr": "التغلب على صعوبة دراسية",
+              "objectiveEn": "Use 'while', 'when', and 'however' in a personal story.",
+              "promptEn": "Write about a challenge you overcame before your BEM year."
+            }
+          ],
+          "tasks": ["Link pairs of sentences with whereas/unlike", "Correct verb tenses with while/when"],
+          "formativeAssessment": "BEM narrative coherence check.",
+          "listeningScript": {
+            "title": "Different Study Styles",
+            "lines": [
+              { "speaker": "Anes", "text": "I prefer studying early in the morning, whereas my brother revises in the evening." },
+              { "speaker": "Nadia", "text": "However, both habits lead to success when you stay organized!" }
+            ]
+          },
+          "readingText": {
+            "title": "Learning from Obstacles",
+            "text": "While Reda was preparing for his exams, he found geometry difficult. Unlike friends who gave up early, he asked his teacher for extra exercises and became resilient enough to achieve real success.",
+            "wordCount": 32
+          },
+          "comprehensionQuestions": [
+            {
+              "id": "4am-s4-q1",
+              "skill": "specific_detail",
+              "promptEn": "What subject did Reda find difficult at first?",
+              "promptAr": "ما المادة التي وجدها رضا صعبة في البداية؟",
+              "options": ["Geometry", "History", "Chemistry"],
+              "correctIndex": 0,
+              "explanationEn": "The text says Reda found geometry difficult."
+            }
+          ],
+          "practiceItems": [
+            {
+              "id": "4am-s4-p1",
+              "kind": "gap_fill",
+              "promptEn": "___ I was revising my notes, my friend called me.",
+              "promptAr": "اختر أداة الربط الزمنية الصحيحة:",
+              "options": ["While", "Unlike", "Therefore"],
+              "correctAnswer": "While"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4am-seq-3",
+      "number": 3,
+      "titleEn": "Me, My Community and Citizenship",
+      "titleAr": "أنا ومجتمعي والمواطنة",
+      "titleFr": "Moi, ma communauté et la citoyenneté",
+      "theme": "Volunteering, Charity & Active Citizenship",
+      "estimatedMinutes": 30,
+      "sections": [
+        {
+          "id": "4am-seq-3-sec-1",
+          "titleEn": "Solidarity and Volunteering",
+          "titleAr": "التضامن والعمل التطوعي",
+          "titleFr": "Solidarité et bénévolat",
+          "focusSkills": ["listening", "speaking", "reading", "writing"],
+          "maxNewWords": 5,
+          "vocabulary": [
+            {
+              "id": "4am-w-volunteer",
+              "word": "Volunteer",
+              "phonetic": "/ˌvɒlənˈtɪə/",
+              "arabicHint": "متطوع",
+              "frenchHint": "Bénévole",
+              "exampleSentence": "Every volunteer helps clean parks.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "4am-w-charity",
+              "word": "Charity",
+              "phonetic": "/ˈtʃærəti/",
+              "arabicHint": "عمل خيري",
+              "frenchHint": "Charité",
+              "exampleSentence": "Local charity groups collect books.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "4am-w-citizen",
+              "word": "Citizen",
+              "phonetic": "/ˈsɪtɪzn/",
+              "arabicHint": "مواطن",
+              "frenchHint": "Citoyen",
+              "exampleSentence": "A responsible citizen respects laws.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "4am-w-donate",
+              "word": "Donate",
+              "phonetic": "/dəʊˈneɪt/",
+              "arabicHint": "يتبرع",
+              "frenchHint": "Faire un don",
+              "exampleSentence": "Pupils donate extra school supplies.",
+              "partOfSpeech": "verb"
+            },
+            {
+              "id": "4am-w-solidarity",
+              "word": "Solidarity",
+              "phonetic": "/ˌsɒlɪˈdærəti/",
+              "arabicHint": "تضامن",
+              "frenchHint": "Solidarité",
+              "exampleSentence": "Neighbors show solidarity during winter.",
+              "partOfSpeech": "noun"
+            }
+          ],
+          "grammarFocus": ["Conditional Type 1 (If + present simple, will + infinitive)", "Imperatives for persuasion"],
+          "communicativeFunctions": ["Giving civic advice", "Calling for community action"],
+          "learningSituations": [
+            {
+              "id": "4am-s5-sit-1",
+              "type": "assessment",
+              "titleEn": "BEM Open Letter on Solidarity",
+              "titleAr": "رسالة مفتوحة حول التضامن",
+              "objectiveEn": "Write a persuasive letter using Conditional Type 1.",
+              "promptEn": "Encourage classmates to join a school book-donation campaign."
+            }
+          ],
+          "tasks": ["Complete Conditional Type 1 clauses", "Draft a 5-line solidarity appeal"],
+          "formativeAssessment": "Civic open-letter task.",
+          "listeningScript": {
+            "title": "Book Drive at School",
+            "lines": [
+              { "speaker": "Imane", "text": "If every pupil donates one story book, our charity club will build a village library!" },
+              { "speaker": "Karim", "text": "Count me in! Solidarity starts with small actions." }
+            ]
+          },
+          "readingText": {
+            "title": "Youth Volunteering in Algeria",
+            "text": "Active citizens care about their neighborhoods. When young volunteers organize tree-planting days or donate winter clothes, solidarity grows stronger. If we work together today, our communities will thrive tomorrow.",
+            "wordCount": 31
+          },
+          "comprehensionQuestions": [
+            {
+              "id": "4am-s5-q1",
+              "skill": "main_idea",
+              "promptEn": "What happens when young volunteers work together?",
+              "promptAr": "ماذا يحدث عندما يتعاون المتطوعون الشباب؟",
+              "options": ["Solidarity grows and communities thrive", "Neighborhoods become noisy", "Nothing changes"],
+              "correctIndex": 0,
+              "explanationEn": "The text states solidarity grows stronger and communities will thrive."
+            }
+          ],
+          "practiceItems": [
+            {
+              "id": "4am-s5-p1",
+              "kind": "gap_fill",
+              "promptEn": "If we plant more trees, the city air ___ cleaner.",
+              "promptAr": "أكمل جملة الشرط من النوع الأول:",
+              "options": ["will become", "became", "becoming"],
+              "correctAnswer": "will become"
+            }
+          ]
+        },
+        {
+          "id": "4am-seq-3-sec-2",
+          "titleEn": "Table Manners, Recipes and Hospitality",
+          "titleAr": "آداب الضيافة والوصفات التقليدية",
+          "titleFr": "Savoir-vivre, recettes et hospitalité",
+          "focusSkills": ["reading", "writing", "speaking"],
+          "maxNewWords": 5,
+          "vocabulary": [
+            {
+              "id": "4am-w-hospitality",
+              "word": "Hospitality",
+              "phonetic": "/ˌhɒspɪˈtælɪti/",
+              "arabicHint": "كرم الضيافة",
+              "frenchHint": "Hospitalité",
+              "exampleSentence": "Algerians are known for hospitality.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "4am-w-recipe",
+              "word": "Recipe",
+              "phonetic": "/ˈresəpi/",
+              "arabicHint": "وصفة طعام",
+              "frenchHint": "Recette",
+              "exampleSentence": "Follow grandma's traditional bread recipe.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "4am-w-guest",
+              "word": "Guest",
+              "phonetic": "/ɡest/",
+              "arabicHint": "ضيف",
+              "frenchHint": "Invité",
+              "exampleSentence": "Serve mint tea to guest.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "4am-w-grateful",
+              "word": "Grateful",
+              "phonetic": "/ˈɡreɪtfl/",
+              "arabicHint": "ممتن / شاكر",
+              "frenchHint": "Reconnaissant",
+              "exampleSentence": "Guests feel grateful for kindness.",
+              "partOfSpeech": "adjective"
+            },
+            {
+              "id": "4am-w-share",
+              "word": "Share",
+              "phonetic": "/ʃeə/",
+              "arabicHint": "يشارك",
+              "frenchHint": "Partager",
+              "exampleSentence": "Families share meals during Eid.",
+              "partOfSpeech": "verb"
+            }
+          ],
+          "grammarFocus": ["Imperative sequencing (First, mix... Next, bake...)", "Modals of polite request (Could you...?)"],
+          "communicativeFunctions": ["Giving recipe instructions", "Welcoming guests politely"],
+          "learningSituations": [
+            {
+              "id": "4am-s6-sit-1",
+              "type": "assessment",
+              "titleEn": "Share a Traditional Recipe",
+              "titleAr": "مشاركة وصفة تقليدية",
+              "objectiveEn": "Write a 4-step recipe with imperative verbs.",
+              "promptEn": "Explain how to prepare mint tea or a traditional Algerian dish for a guest."
+            }
+          ],
+          "tasks": ["Order recipe instructions", "Write a polite welcome note"],
+          "formativeAssessment": "BEM Situation of Integration: recipe & hospitality email.",
+          "listeningScript": {
+            "title": "Mint Tea Welcome",
+            "lines": [
+              { "speaker": "Host", "text": "Welcome to our home! Please sit down while we prepare fresh mint tea." },
+              { "speaker": "Guest", "text": "Thank you so much! I am truly grateful for your warm hospitality." }
+            ]
+          },
+          "readingText": {
+            "title": "Warm Hospitality",
+            "text": "Hospitality is a cherished civic value. When a guest arrives, hosts welcome them warmly and share a simple recipe like mint tea or kesra bread. Everyone says thank you and remains grateful.",
+            "wordCount": 32
+          },
+          "comprehensionQuestions": [
+            {
+              "id": "4am-s6-q1",
+              "skill": "specific_detail",
+              "promptEn": "What is served to guests in the text?",
+              "promptAr": "ما الذي يُقدم للضيوف في النص؟",
+              "options": ["Mint tea or kesra bread", "Cold pizza", "Energy drinks"],
+              "correctIndex": 0,
+              "explanationEn": "The text mentions mint tea or kesra bread."
+            }
+          ],
+          "practiceItems": [
+            {
+              "id": "4am-s6-p1",
+              "kind": "gap_fill",
+              "promptEn": "___, boil fresh water and add green tea leaves.",
+              "promptAr": "اختر كلمة الترتيب الأولى:",
+              "options": ["First", "Finally", "Yesterday"],
+              "correctAnswer": "First"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

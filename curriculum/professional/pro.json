@@ -1,0 +1,664 @@
+{
+  "levelId": "pro",
+  "cycle": "professional",
+  "code": "PRO",
+  "cefrRange": "B1 – C1",
+  "examAlignment": "Business & Workplace English",
+  "officialSyllabusPlaceholder": {
+    "status": "PLACEHOLDER_FOR_OFFICIAL_MEN_SYLLABUS",
+    "pasteOfficialSyllabusHere": "[ESP / PROFESSIONAL TRACK PLACEHOLDER] Paste institution-specific Business English, ESP, or corporate training curriculum requirements here.",
+    "targetCompetenciesPlaceholder": [
+      "PASTE_PROFESSIONAL_WRITTEN_CORRESPONDENCE_COMPETENCY",
+      "PASTE_PROFESSIONAL_MEETINGS_AND_NEGOTIATION_COMPETENCY",
+      "PASTE_PROFESSIONAL_PRESENTATIONS_COMPETENCY"
+    ],
+    "officialReferenceNote": "Expanded ESP workplace sequences preserving institutional placeholder."
+  },
+  "sequences": [
+    {
+      "id": "pro-seq-1",
+      "number": 1,
+      "titleEn": "Executive Correspondence & Clarity",
+      "titleAr": "المراسلات المهنية والوضوح التنفيذي",
+      "titleFr": "Correspondance professionnelle et clarté",
+      "theme": "Emails, Diplomacy & Action Items",
+      "estimatedMinutes": 30,
+      "sections": [
+        {
+          "id": "pro-seq-1-sec-1",
+          "titleEn": "High-Clarity Emails and Diplomatic Tone",
+          "titleAr": "رسائل البريد المهنية والأسلوب الدبلوماسي",
+          "titleFr": "E-mails clairs et ton diplomatique",
+          "focusSkills": ["reading", "writing", "speaking"],
+          "maxNewWords": 5,
+          "vocabulary": [
+            {
+              "id": "pro-w-agenda",
+              "word": "Agenda",
+              "phonetic": "/əˈdʒendə/",
+              "arabicHint": "جدول أعمال",
+              "frenchHint": "Ordre du jour",
+              "exampleSentence": "Please circulate the meeting agenda.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "pro-w-deadline",
+              "word": "Deadline",
+              "phonetic": "/ˈdedlaɪn/",
+              "arabicHint": "موعد نهائي",
+              "frenchHint": "Échéance",
+              "exampleSentence": "We confirmed the Friday deadline.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "pro-w-align",
+              "word": "Align",
+              "phonetic": "/əˈlaɪn/",
+              "arabicHint": "ينسّق / يتوافق",
+              "frenchHint": "Aligner",
+              "exampleSentence": "Let us align on priorities.",
+              "partOfSpeech": "verb"
+            },
+            {
+              "id": "pro-w-stakeholder",
+              "word": "Stakeholder",
+              "phonetic": "/ˈsteɪkhəʊldə/",
+              "arabicHint": "صاحب مصلحة",
+              "frenchHint": "Partie prenante",
+              "exampleSentence": "Update every key project stakeholder.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "pro-w-deliverable",
+              "word": "Deliverable",
+              "phonetic": "/dɪˈlɪvərəbl/",
+              "arabicHint": "مَخرَج / تسليم مطلوب",
+              "frenchHint": "Livrable",
+              "exampleSentence": "The quarterly deliverable is ready.",
+              "partOfSpeech": "noun"
+            }
+          ],
+          "grammarFocus": ["Polite indirect requests (Could we...? / Would you mind...?)", "Concise active voice"],
+          "communicativeFunctions": ["Following up diplomatically", "Summarizing action owners"],
+          "learningSituations": [
+            {
+              "id": "pro-s1-sit-1",
+              "type": "integration",
+              "titleEn": "Project Alignment Email",
+              "titleAr": "رسالة تنسيق مشروع",
+              "objectiveEn": "Write a 5-line follow-up email with deadline and owner.",
+              "promptEn": "Follow up politely with a partner team on an overdue deliverable."
+            }
+          ],
+          "tasks": ["Soften blunt requests into diplomatic language", "Write a 3-bullet action recap"],
+          "formativeAssessment": "Executive email rewrite.",
+          "listeningScript": {
+            "title": "Weekly Sync Call",
+            "lines": [
+              { "speaker": "Amira", "text": "Before Friday's deadline, could we align on the client deliverable and notify stakeholders?" },
+              { "speaker": "Karim", "text": "Certainly. I will circulate the updated agenda and confirm owners by noon." }
+            ]
+          },
+          "readingText": {
+            "title": "Writing Actionable Emails",
+            "text": "Effective workplace correspondence leads with purpose. State the key deliverable upfront, propose realistic deadlines diplomatically, and list clear action owners so busy stakeholders can respond without unnecessary back-and-forth.",
+            "wordCount": 31
+          },
+          "comprehensionQuestions": [
+            {
+              "id": "pro-s1-q1",
+              "skill": "main_idea",
+              "promptEn": "What helps stakeholders respond quickly to workplace emails?",
+              "promptAr": "ما الذي يساعد المعنيين على الرد السريع على رسائل العمل؟",
+              "options": ["Stating purpose, deadlines, and owners upfront", "Writing long introductions", "Omitting deadlines"],
+              "correctIndex": 0,
+              "explanationEn": "The text recommends stating the deliverable upfront with deadlines and owners."
+            }
+          ],
+          "practiceItems": [
+            {
+              "id": "pro-s1-p1",
+              "kind": "gap_fill",
+              "promptEn": "___ you mind sharing the revised timeline before Thursday?",
+              "promptAr": "اختر صيغة الطلب المهذب:",
+              "options": ["Would", "Do", "Must"],
+              "correctAnswer": "Would"
+            }
+          ]
+        },
+        {
+          "id": "pro-seq-1-sec-2",
+          "titleEn": "Cross-Cultural Business Etiquette",
+          "titleAr": "إتيكيت الأعمال والتواصل متعدد الثقافات",
+          "titleFr": "Étiquette professionnelle interculturelle",
+          "focusSkills": ["listening", "speaking", "reading"],
+          "maxNewWords": 5,
+          "vocabulary": [
+            {
+              "id": "pro-w-etiquette",
+              "word": "Etiquette",
+              "phonetic": "/ˈetɪket/",
+              "arabicHint": "آداب المهنة",
+              "frenchHint": "Étiquette",
+              "exampleSentence": "Good etiquette builds global rapport.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "pro-w-rapport",
+              "word": "Rapport",
+              "phonetic": "/ræˈpɔː/",
+              "arabicHint": "انسجام وتفاهم مهني",
+              "frenchHint": "Entente",
+              "exampleSentence": "Warm greetings establish quick rapport.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "pro-w-punctual",
+              "word": "Punctual",
+              "phonetic": "/ˈpʌŋktʃuəl/",
+              "arabicHint": "دقيق في المواعيد",
+              "frenchHint": "Ponctuel",
+              "exampleSentence": "Punctual teams respect everyone's time.",
+              "partOfSpeech": "adjective"
+            },
+            {
+              "id": "pro-w-clarify",
+              "word": "Clarify",
+              "phonetic": "/ˈklærəfaɪ/",
+              "arabicHint": "يوضح",
+              "frenchHint": "Clarifier",
+              "exampleSentence": "Please clarify any technical abbreviations.",
+              "partOfSpeech": "verb"
+            },
+            {
+              "id": "pro-w-consensus",
+              "word": "Consensus",
+              "phonetic": "/kənˈsensəs/",
+              "arabicHint": "توافق في الآراء",
+              "frenchHint": "Consensus",
+              "exampleSentence": "The committee reached clear consensus.",
+              "partOfSpeech": "noun"
+            }
+          ],
+          "grammarFocus": ["Hedging language (It seems that / To some extent)", "Polite disagreement"],
+          "communicativeFunctions": ["Clarifying misunderstandings", "Building international rapport"],
+          "learningSituations": [
+            {
+              "id": "pro-s2-sit-1",
+              "type": "installing_resources",
+              "titleEn": "Diplomatic Clarification",
+              "titleAr": "توضيح مهني دبلوماسي",
+              "objectiveEn": "Rephrase blunt disagreement into diplomatic hedging.",
+              "promptEn": "Respond tactfully when an international partner misses an email detail."
+            }
+          ],
+          "tasks": ["Practice hedging expressions", "Check jargon clarity"],
+          "formativeAssessment": "Cross-cultural etiquette brief.",
+          "listeningScript": {
+            "title": "Global Partner Call",
+            "lines": [
+              { "speaker": "Host", "text": "Thank you for being punctual! Let us clarify two points before seeking consensus." },
+              { "speaker": "Partner", "text": "Gladly—avoiding local slang makes international collaboration smooth." }
+            ]
+          },
+          "readingText": {
+            "title": "Clarity Across Borders",
+            "text": "In international teams, clear etiquette prevents costly misunderstandings. Being punctual, avoiding obscure idioms, and summarizing consensus in writing build reliable rapport across different time zones and corporate cultures.",
+            "wordCount": 30
+          },
+          "comprehensionQuestions": [
+            {
+              "id": "pro-s2-q1",
+              "skill": "specific_detail",
+              "promptEn": "What should speakers avoid in international teams?",
+              "promptAr": "ما الذي يُنصح بتجنبه في الفرق الدولية؟",
+              "options": ["Obscure idioms", "Written summaries", "Punctuality"],
+              "correctIndex": 0,
+              "explanationEn": "The text recommends avoiding obscure idioms to prevent misunderstandings."
+            }
+          ],
+          "practiceItems": [
+            {
+              "id": "pro-s2-p1",
+              "kind": "gap_fill",
+              "promptEn": "To ___ any ambiguity, let us confirm the delivery scope in writing.",
+              "promptAr": "اختر الفعل المناسب:",
+              "options": ["clarify", "ignore", "delay"],
+              "correctAnswer": "clarify"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pro-seq-2",
+      "number": 2,
+      "titleEn": "Meetings, Status Updates & Negotiations",
+      "titleAr": "الاجتماعات وتقارير التقدم والتفاوض",
+      "titleFr": "Réunions, suivi et négociations",
+      "theme": "Structured Updates & Constructive Trade-offs",
+      "estimatedMinutes": 30,
+      "sections": [
+        {
+          "id": "pro-seq-2-sec-1",
+          "titleEn": "Running Effective Status Meetings",
+          "titleAr": "إدارة اجتماعات المتابعة بفعالية",
+          "titleFr": "Conduire des réunions de suivi",
+          "focusSkills": ["listening", "speaking", "reading", "writing"],
+          "maxNewWords": 5,
+          "vocabulary": [
+            {
+              "id": "pro-w-milestone",
+              "word": "Milestone",
+              "phonetic": "/ˈmaɪlstəʊn/",
+              "arabicHint": "محطة إنجاز رئيسية",
+              "frenchHint": "Jalon",
+              "exampleSentence": "We reached our beta milestone.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "pro-w-bottleneck",
+              "word": "Bottleneck",
+              "phonetic": "/ˈbɒtlnek/",
+              "arabicHint": "عائق / عنق زجاجة",
+              "frenchHint": "Goulot d'étranglement",
+              "exampleSentence": "Identify any workflow bottleneck early.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "pro-w-mitigate",
+              "word": "Mitigate",
+              "phonetic": "/ˈmɪtɪɡeɪt/",
+              "arabicHint": "يخفّف المخاطر",
+              "frenchHint": "Atténuer",
+              "exampleSentence": "Backup plans mitigate delivery risk.",
+              "partOfSpeech": "verb"
+            },
+            {
+              "id": "pro-w-feasible",
+              "word": "Feasible",
+              "phonetic": "/ˈfiːzəbl/",
+              "arabicHint": "قابل للتنفيذ",
+              "frenchHint": "Réalisable",
+              "exampleSentence": "Propose a feasible two-week timeline.",
+              "partOfSpeech": "adjective"
+            },
+            {
+              "id": "pro-w-escalate",
+              "word": "Escalate",
+              "phonetic": "/ˈeskəleɪt/",
+              "arabicHint": "يصعّد المشكلة للمسؤول",
+              "frenchHint": "Escalader",
+              "exampleSentence": "Escalate critical blockers before Friday.",
+              "partOfSpeech": "verb"
+            }
+          ],
+          "grammarFocus": ["Present perfect for progress updates (We have completed...)", "Conditional trade-offs (If we prioritize X, we can...)"],
+          "communicativeFunctions": ["Giving a 60-second status update", "Flagging risks constructively"],
+          "learningSituations": [
+            {
+              "id": "pro-s3-sit-1",
+              "type": "initial",
+              "titleEn": "60-Second Standup Update",
+              "titleAr": "تقرير متابعة في 60 ثانية",
+              "objectiveEn": "Structure an update: Completed, Next, Blocker.",
+              "promptEn": "Deliver a concise status update flagging one bottleneck and proposing a mitigation."
+            }
+          ],
+          "tasks": ["Summarize meeting minutes", "Convert vague excuses into feasible options"],
+          "formativeAssessment": "Status update & risk mitigation memo.",
+          "listeningScript": {
+            "title": "Sprint Review",
+            "lines": [
+              { "speaker": "Lead", "text": "We have hit our design milestone, though supplier approval remains a bottleneck." },
+              { "speaker": "Manager", "text": "To mitigate the risk, let us escalate the review today if feasible." }
+            ]
+          },
+          "readingText": {
+            "title": "Crisp Status Reporting",
+            "text": "High-performing teams keep status meetings focused. Rather than listing every minor task, presenters highlight completed milestones, expose any emerging bottleneck early, and propose feasible steps to mitigate timeline risk.",
+            "wordCount": 31
+          },
+          "comprehensionQuestions": [
+            {
+              "id": "pro-s3-q1",
+              "skill": "main_idea",
+              "promptEn": "What should presenters expose early during status meetings?",
+              "promptAr": "ما الذي ينبغي كشفه مبكراً في اجتماعات المتابعة؟",
+              "options": ["Any emerging bottleneck", "Minor personal tasks", "Unrelated rumors"],
+              "correctIndex": 0,
+              "explanationEn": "The text recommends exposing any emerging bottleneck early."
+            }
+          ],
+          "practiceItems": [
+            {
+              "id": "pro-s3-p1",
+              "kind": "gap_fill",
+              "promptEn": "We ___ completed eighty percent of the testing milestone so far.",
+              "promptAr": "اختر الزمن المناسب لتقدم العمل:",
+              "options": ["have", "had", "did"],
+              "correctAnswer": "have"
+            }
+          ]
+        },
+        {
+          "id": "pro-seq-2-sec-2",
+          "titleEn": "Win-Win Negotiation & Compromises",
+          "titleAr": "التفاوض المربح والحلول الوسطى",
+          "titleFr": "Négociation gagnant-gagnant",
+          "focusSkills": ["speaking", "listening", "reading"],
+          "maxNewWords": 5,
+          "vocabulary": [
+            {
+              "id": "pro-w-compromise",
+              "word": "Compromise",
+              "phonetic": "/ˈkɒmprəmaɪz/",
+              "arabicHint": "حل وسط",
+              "frenchHint": "Compromis",
+              "exampleSentence": "Both parties accepted a fair compromise.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "pro-w-leverage",
+              "word": "Proposal",
+              "phonetic": "/prəˈpəʊzl/",
+              "arabicHint": "مقترح / عرض",
+              "frenchHint": "Proposition",
+              "exampleSentence": "Review the revised pricing proposal.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "pro-w-incentive",
+              "word": "Incentive",
+              "phonetic": "/ɪnˈsentɪv/",
+              "arabicHint": "حافز",
+              "frenchHint": "Incitation",
+              "exampleSentence": "Early renewal includes a discount incentive.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "pro-w-concede",
+              "word": "Flexible",
+              "phonetic": "/ˈfleksəbl/",
+              "arabicHint": "مرن",
+              "frenchHint": "Flexible",
+              "exampleSentence": "Stay flexible on payment schedules.",
+              "partOfSpeech": "adjective"
+            },
+            {
+              "id": "pro-w-terms",
+              "word": "Agreement",
+              "phonetic": "/əˈɡriːmənt/",
+              "arabicHint": "اتفاقية",
+              "frenchHint": "Accord",
+              "exampleSentence": "Sign the final service agreement.",
+              "partOfSpeech": "noun"
+            }
+          ],
+          "grammarFocus": ["Conditionals for bargaining (On condition that / As long as)", "Modal suggestions (What if we...?)"],
+          "communicativeFunctions": ["Making conditional offers", "Closing a deal politely"],
+          "learningSituations": [
+            {
+              "id": "pro-s4-sit-1",
+              "type": "integration",
+              "titleEn": "Vendor Contract Negotiation",
+              "titleAr": "التفاوض على عقد مورد",
+              "objectiveEn": "Propose a conditional compromise preserving quality.",
+              "promptEn": "Negotiate a 2-week earlier delivery in exchange for staged payment."
+            }
+          ],
+          "tasks": ["Write 3 conditional bargaining offers", "Summarize final terms"],
+          "formativeAssessment": "Negotiation dialogue roleplay.",
+          "listeningScript": {
+            "title": "Contract Terms",
+            "lines": [
+              { "speaker": "Buyer", "text": "We can commit to a twelve-month agreement on condition that support responds within four hours." },
+              { "speaker": "Vendor", "text": "That sounds feasible—and we can add a training incentive as well." }
+            ]
+          },
+          "readingText": {
+            "title": "Principled Negotiation",
+            "text": "Successful negotiators focus on shared interests rather than rigid positions. Staying flexible on secondary items, offering clear incentives, and documenting every compromise lead to durable agreements that benefit both organizations.",
+            "wordCount": 31
+          },
+          "comprehensionQuestions": [
+            {
+              "id": "pro-s4-q1",
+              "skill": "main_idea",
+              "promptEn": "What do successful negotiators focus on?",
+              "promptAr": "على ماذا يركّز المفاوضون الناجحون؟",
+              "options": ["Shared interests", "Rigid positions", "Verbal promises only"],
+              "correctIndex": 0,
+              "explanationEn": "The text states they focus on shared interests rather than rigid positions."
+            }
+          ],
+          "practiceItems": [
+            {
+              "id": "pro-s4-p1",
+              "kind": "gap_fill",
+              "promptEn": "We can approve the proposal ___ condition that training is included.",
+              "promptAr": "اختر حرف الجر الشرطي:",
+              "options": ["on", "in", "by"],
+              "correctAnswer": "on"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pro-seq-3",
+      "number": 3,
+      "titleEn": "Job Interviews & Executive Presentations",
+      "titleAr": "مقابلات العمل والعروض التقديمية",
+      "titleFr": "Entretiens d'embauche et présentations",
+      "theme": "STAR Storytelling & Persuasive Presenting",
+      "estimatedMinutes": 35,
+      "sections": [
+        {
+          "id": "pro-seq-3-sec-1",
+          "titleEn": "Behavioral Interviews with the STAR Method",
+          "titleAr": "مقابلات العمل بأسلوب STAR",
+          "titleFr": "Entretiens comportementaux (méthode STAR)",
+          "focusSkills": ["listening", "speaking", "reading", "writing"],
+          "maxNewWords": 5,
+          "vocabulary": [
+            {
+              "id": "pro-w-strength",
+              "word": "Strength",
+              "phonetic": "/streŋθ/",
+              "arabicHint": "نقطة قوة",
+              "frenchHint": "Point fort",
+              "exampleSentence": "Cross-team leadership is my strength.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "pro-w-outcome",
+              "word": "Outcome",
+              "phonetic": "/ˈaʊtkʌm/",
+              "arabicHint": "نتيجة ملموسة",
+              "frenchHint": "Résultat",
+              "exampleSentence": "Quantify every project outcome clearly.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "pro-w-initiative",
+              "word": "Initiative",
+              "phonetic": "/ɪˈnɪʃətɪv/",
+              "arabicHint": "مبادرة",
+              "frenchHint": "Initiative",
+              "exampleSentence": "Employers value proactive initiative.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "pro-w-mentorpro",
+              "word": "Collaborate",
+              "phonetic": "/kəˈlæbəreɪt/",
+              "arabicHint": "يتعاون مهنياً",
+              "frenchHint": "Collaborer",
+              "exampleSentence": "Engineers collaborate closely with designers.",
+              "partOfSpeech": "verb"
+            },
+            {
+              "id": "pro-w-metric",
+              "word": "Metric",
+              "phonetic": "/ˈmetrɪk/",
+              "arabicHint": "مؤشر قياس",
+              "frenchHint": "Indicateur",
+              "exampleSentence": "Support claims with one metric.",
+              "partOfSpeech": "noun"
+            }
+          ],
+          "grammarFocus": ["Action verbs in past simple (led, streamlined, launched)", "Present perfect for experience"],
+          "communicativeFunctions": ["Answering behavioral interview prompts concisely"],
+          "learningSituations": [
+            {
+              "id": "pro-s5-sit-1",
+              "type": "installing_resources",
+              "titleEn": "STAR Interview Pitch",
+              "titleAr": "إجابة مقابلة عمل منظمة",
+              "objectiveEn": "Describe Situation, Task, Action, and measurable Result.",
+              "promptEn": "Answer: 'Tell me about a time you solved a difficult problem at work or study.'"
+            }
+          ],
+          "tasks": ["Upgrade weak verbs to strong action verbs", "Write a 4-sentence STAR answer"],
+          "formativeAssessment": "STAR pitch review.",
+          "listeningScript": {
+            "title": "Panel Interview",
+            "lines": [
+              { "speaker": "Interviewer", "text": "Tell us about a time you showed initiative under a tight deadline." },
+              { "speaker": "Candidate", "text": "I streamlined our reporting sheet and collaborated with QA, cutting review time by thirty percent." }
+            ]
+          },
+          "readingText": {
+            "title": "Structuring Impactful Answers",
+            "text": "Top candidates avoid vague claims during interviews. Using the STAR framework—Situation, Task, Action, and Result—helps speakers highlight personal initiative, show how they collaborate with teams, and prove every outcome with a concrete metric.",
+            "wordCount": 36
+          },
+          "comprehensionQuestions": [
+            {
+              "id": "pro-s5-q1",
+              "skill": "specific_detail",
+              "promptEn": "What does the 'R' in the STAR framework stand for?",
+              "promptAr": "إلى ماذا يرمز حرف R في منهجية STAR؟",
+              "options": ["Result", "Review", "Resume"],
+              "correctIndex": 0,
+              "explanationEn": "The text defines STAR as Situation, Task, Action, and Result."
+            }
+          ],
+          "practiceItems": [
+            {
+              "id": "pro-s5-p1",
+              "kind": "gap_fill",
+              "promptEn": "As a measurable ___, our team reduced support response time by 40%.",
+              "promptAr": "اختر الكلمة المهنية المناسبة:",
+              "options": ["outcome", "agenda", "etiquette"],
+              "correctAnswer": "outcome"
+            }
+          ]
+        },
+        {
+          "id": "pro-seq-3-sec-2",
+          "titleEn": "Persuasive Presentations and Q&A",
+          "titleAr": "العروض التقديمية المقنعة وإدارة الأسئلة",
+          "titleFr": "Présentations persuasives et questions-réponses",
+          "focusSkills": ["speaking", "listening", "reading"],
+          "maxNewWords": 5,
+          "vocabulary": [
+            {
+              "id": "pro-w-overview",
+              "word": "Overview",
+              "phonetic": "/ˈəʊvəvjuː/",
+              "arabicHint": "نظرة عامة",
+              "frenchHint": "Vue d'ensemble",
+              "exampleSentence": "Begin with a crisp overview.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "pro-w-insight",
+              "word": "Insight",
+              "phonetic": "/ˈɪnsaɪt/",
+              "arabicHint": "رؤية تحليلية",
+              "frenchHint": "Analyse clé",
+              "exampleSentence": "Share one surprising market insight.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "pro-w-transition",
+              "word": "Transition",
+              "phonetic": "/trænˈzɪʃn/",
+              "arabicHint": "انتقال سلس بين الأفكار",
+              "frenchHint": "Transition",
+              "exampleSentence": "Signpost every slide transition clearly.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "pro-w-summarize",
+              "word": "Summarize",
+              "phonetic": "/ˈsʌməraɪz/",
+              "arabicHint": "يلخّص",
+              "frenchHint": "Résumer",
+              "exampleSentence": "Summarize key recommendations at closing.",
+              "partOfSpeech": "verb"
+            },
+            {
+              "id": "pro-w-recommend",
+              "word": "Recommend",
+              "phonetic": "/ˌrekəˈmend/",
+              "arabicHint": "يوصي بـ",
+              "frenchHint": "Recommander",
+              "exampleSentence": "We recommend launching the pilot.",
+              "partOfSpeech": "verb"
+            }
+          ],
+          "grammarFocus": ["Signposting language (Turning now to... / To wrap up...)", "Handling tough Q&A gracefully"],
+          "communicativeFunctions": ["Opening, signposting, and closing a briefing"],
+          "learningSituations": [
+            {
+              "id": "pro-s6-sit-1",
+              "type": "assessment",
+              "titleEn": "3-Minute Executive Briefing",
+              "titleAr": "عرض تنفيذي في 3 دقائق",
+              "objectiveEn": "Deliver a structured pitch with overview, insight, and recommendation.",
+              "promptEn": "Present a workflow improvement idea to leadership and handle 1 Q&A question."
+            }
+          ],
+          "tasks": ["Use 4 presentation signposts", "Respond politely to a hard Q&A question"],
+          "formativeAssessment": "Executive briefing script.",
+          "listeningScript": {
+            "title": "Quarterly Briefing",
+            "lines": [
+              { "speaker": "Presenter", "text": "To give a quick overview, Q3 adoption rose sharply. Turning now to our key insight..." },
+              { "speaker": "Executive", "text": "Great question-handling—thank you for summarizing next steps clearly!" }
+            ]
+          },
+          "readingText": {
+            "title": "Signposting for Executive Attention",
+            "text": "Busy audiences lose focus when slides lack structure. Open with a sharp overview, guide listeners smoothly through each transition, anchor arguments in one memorable insight, and summarize what you recommend before opening Q&A.",
+            "wordCount": 34
+          },
+          "comprehensionQuestions": [
+            {
+              "id": "pro-s6-q1",
+              "skill": "main_idea",
+              "promptEn": "What should a presenter do right before opening Q&A?",
+              "promptAr": "ماذا ينبغي للمقدم فعله قبيل فتح باب الأسئلة؟",
+              "options": ["Summarize recommendations", "Read slides word-for-word", "Skip the overview"],
+              "correctIndex": 0,
+              "explanationEn": "The text states to summarize what you recommend before opening Q&A."
+            }
+          ],
+          "practiceItems": [
+            {
+              "id": "pro-s6-p1",
+              "kind": "gap_fill",
+              "promptEn": "Based on our pilot insight, we strongly ___ expanding the program.",
+              "promptAr": "اختر الفعل المهني للتوصية:",
+              "options": ["recommend", "conclude", "clarify"],
+              "correctAnswer": "recommend"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

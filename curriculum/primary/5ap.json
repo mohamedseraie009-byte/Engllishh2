@@ -1,0 +1,872 @@
+{
+  "levelId": "5ap",
+  "cycle": "primary",
+  "code": "5AP",
+  "cefrRange": "A1.1",
+  "globalCompetence": "Interpret oral messages and interact orally, decode a short simple message (~40 words) to understand its meaning, and produce a very short written message (~20 words).",
+  "projectTitle": "My Booklet",
+  "officialSyllabusPlaceholder": {
+    "status": "OFFICIAL_CNP_GUIDE_2024",
+    "pasteOfficialSyllabusHere": "Aligned with the Official Didactic Guide of English Year 5 Primary Education (Key Stage 3, CNP / Algerian Ministry of National Education, 2024).",
+    "targetCompetenciesPlaceholder": [
+      "Interact orally and interpret short oral dialogues on jobs, hobbies, hometown amenities, directions, holidays, and travelling",
+      "Read and understand short simple texts (~20–40 words) using main idea and detail questions",
+      "Produce short written messages (~10–20 words) and use cardinal numbers 31–100 and ordinals 1st–10th"
+    ],
+    "officialReferenceNote": "Official Year 5 Primary sequences (Seq 1–3, 6 sections), scripts, and reading texts sourced from CNP Didactic Guide Year 5 Primary (2024)."
+  },
+  "sequences": [
+    {
+      "id": "5ap-seq-1",
+      "number": 1,
+      "titleEn": "Jobs, Occupations & Hobbies",
+      "titleAr": "المهن والوظائف والهوايات",
+      "titleFr": "Métiers, professions et loisirs",
+      "theme": "Jobs & Hobbies",
+      "estimatedMinutes": 22,
+      "sections": [
+        {
+          "id": "5ap-seq-1-sec-1",
+          "titleEn": "Jobs & Occupations",
+          "titleAr": "المهن وأماكن العمل",
+          "titleFr": "Métiers et lieux de travail",
+          "focusSkills": ["listening", "speaking", "reading", "writing"],
+          "maxNewWords": 7,
+          "vocabulary": [
+            {
+              "id": "5ap-w-teacher",
+              "word": "Teacher",
+              "phonetic": "/ˈtiːtʃə/",
+              "arabicHint": "أستاذ / معلم",
+              "frenchHint": "Enseignant(e)",
+              "exampleSentence": "Jenny is a teacher in a primary school.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "👩‍🏫"
+            },
+            {
+              "id": "5ap-w-surgeon",
+              "word": "Surgeon",
+              "phonetic": "/ˈsɜːdʒən/",
+              "arabicHint": "جرّاح",
+              "frenchHint": "Chirurgien",
+              "exampleSentence": "Djaouad is a surgeon in a hospital.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🩺"
+            },
+            {
+              "id": "5ap-w-gendarme",
+              "word": "Gendarme",
+              "phonetic": "/ˈʒɒndɑːm/",
+              "arabicHint": "دركي",
+              "frenchHint": "Gendarme",
+              "exampleSentence": "Djawad's father is a gendarme.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🛡️"
+            },
+            {
+              "id": "5ap-w-manager",
+              "word": "Manager",
+              "phonetic": "/ˈmænɪdʒə/",
+              "arabicHint": "مدير",
+              "frenchHint": "Directeur / Manager",
+              "exampleSentence": "Jack's father is a manager in a private company.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "💼"
+            },
+            {
+              "id": "5ap-w-dentist",
+              "word": "Dentist",
+              "phonetic": "/ˈdentɪst/",
+              "arabicHint": "طبيب أسنان",
+              "frenchHint": "Dentiste",
+              "exampleSentence": "A dentist cares for our teeth.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🦷"
+            },
+            {
+              "id": "5ap-w-farmer",
+              "word": "Farmer",
+              "phonetic": "/ˈfɑːmə/",
+              "arabicHint": "فلاح",
+              "frenchHint": "Agriculteur",
+              "exampleSentence": "The farmer works on a farm.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🌾"
+            },
+            {
+              "id": "5ap-w-hospital",
+              "word": "Hospital & Office",
+              "phonetic": "/ˈhɒspɪtl/",
+              "arabicHint": "مستشفى ومكتب",
+              "frenchHint": "Hôpital et bureau",
+              "exampleSentence": "Doctors work in a hospital; managers work in an office.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🏥"
+            }
+          ],
+          "grammarFocus": ["What's your father's job? He is a...", "Is your uncle a policeman? No, he is a teacher.", "Indefinite articles a / an + workplace (in a / an...)"],
+          "communicativeFunctions": ["Asking and answering about family members' jobs and workplaces"],
+          "phonicsFocus": {
+            "targetSounds": ["/ʒ/ vs /dʒ/"],
+            "examples": ["television, pleasure, gendarme /ʒ/", "just, judge, surgeon, manager /dʒ/"],
+            "note": "Smooth /ʒ/ in television vs crisp /dʒ/ in surgeon and manager."
+          },
+          "listeningScript": {
+            "title": "Djawad & Jack (E-Pals)",
+            "lines": [
+              { "speaker": "Djawad", "text": "Hello Jack! My father is a gendarme and my mother stays at home. What is your father's job?" },
+              { "speaker": "Jack", "text": "Hi Djawad! My father is a manager in a private company." }
+            ]
+          },
+          "readingText": {
+            "title": "Jack's Mother",
+            "text": "Jack's mother is Jenny. She is a teacher in a primary school. She loves her job. Jack is proud of her.",
+            "wordCount": 21
+          },
+          "communicativeSituation": [
+            "What's your father's job? He is a gendarme.",
+            "Where does a teacher work? In a primary school."
+          ],
+          "learningSituations": [
+            {
+              "id": "5ap-s1-1-sit",
+              "type": "initial",
+              "titleEn": "My Family's Jobs",
+              "titleAr": "مهن أفراد عائلتي",
+              "objectiveEn": "Name 5 jobs and match each job to its workplace (~10 words writing).",
+              "promptEn": "Write 2 short sentences about your mother's or father's job."
+            }
+          ],
+          "comprehensionQuestions": [
+            {
+              "id": "5ap-s1-1-q1",
+              "skill": "main_idea",
+              "promptEn": "What is this short text about?",
+              "promptAr": "عمّ يتحدث هذا النص؟",
+              "options": ["Jack's mother and her job", "Playing football", "Summer holidays"],
+              "correctIndex": 0,
+              "explanationEn": "It introduces Jenny, Jack's mother, and her job as a teacher."
+            },
+            {
+              "id": "5ap-s1-1-q2",
+              "skill": "specific_detail",
+              "promptEn": "Where does Jenny work?",
+              "promptAr": "أين تعمل جيني؟",
+              "options": ["In a primary school", "In a farm", "In a garage"],
+              "correctIndex": 0,
+              "explanationEn": "The text says: 'She is a teacher in a primary school.'"
+            }
+          ],
+          "practiceItems": [
+            {
+              "id": "5ap-s1-1-p1",
+              "kind": "gap_fill",
+              "promptEn": "Jack's father is a manager ___ a private company.",
+              "promptAr": "أكمل الجملة بكلمة الربط المناسبة:",
+              "options": ["in", "on", "under"],
+              "correctAnswer": "in"
+            },
+            {
+              "id": "5ap-s1-1-p2",
+              "kind": "meaning",
+              "promptEn": "Which word has the /ʒ/ sound like 'television'?",
+              "promptAr": "أي كلمة تحوي الصوت /ʒ/ مثل television؟",
+              "options": ["pleasure", "surgeon", "job"],
+              "correctAnswer": "pleasure"
+            },
+            {
+              "id": "5ap-s1-1-p3",
+              "kind": "word_order",
+              "promptEn": "Order: is / She / teacher / a.",
+              "promptAr": "رتّب الكلمات:",
+              "options": ["She is a teacher.", "A teacher she is.", "Is she teacher a."],
+              "correctAnswer": "She is a teacher."
+            }
+          ],
+          "tasks": ["Match jobs to workplaces", "Write ~10 words about a family job"],
+          "formativeAssessment": "Read Jenny's text and answer two questions about her job and workplace."
+        },
+        {
+          "id": "5ap-seq-1-sec-2",
+          "titleEn": "Hobbies",
+          "titleAr": "الهوايات",
+          "titleFr": "Les loisirs",
+          "focusSkills": ["listening", "speaking", "reading", "writing"],
+          "maxNewWords": 7,
+          "vocabulary": [
+            {
+              "id": "5ap-w-reading",
+              "word": "Reading books",
+              "phonetic": "/ˈriːdɪŋ bʊks/",
+              "arabicHint": "قراءة الكتب",
+              "frenchHint": "Lire des livres",
+              "exampleSentence": "Amine enjoys reading stories and tales.",
+              "partOfSpeech": "expression",
+              "visualEmoji": "📖"
+            },
+            {
+              "id": "5ap-w-chess",
+              "word": "Playing chess",
+              "phonetic": "/ˈpleɪɪŋ tʃes/",
+              "arabicHint": "لعب الشطرنج",
+              "frenchHint": "Jouer aux échecs",
+              "exampleSentence": "Jalal prefers playing chess.",
+              "partOfSpeech": "expression",
+              "visualEmoji": "♟️"
+            },
+            {
+              "id": "5ap-w-collages",
+              "word": "Creating collages",
+              "phonetic": "/kriˈeɪtɪŋ ˈkɒlɑːʒɪz/",
+              "arabicHint": "صنع الملصقات الفنية",
+              "frenchHint": "Créer des collages",
+              "exampleSentence": "He likes creating collages.",
+              "partOfSpeech": "expression",
+              "visualEmoji": "✂️"
+            },
+            {
+              "id": "5ap-w-swimming",
+              "word": "Swimming",
+              "phonetic": "/ˈswɪmɪŋ/",
+              "arabicHint": "السباحة",
+              "frenchHint": "Natation",
+              "exampleSentence": "I like swimming on weekends.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🏊"
+            },
+            {
+              "id": "5ap-w-painting",
+              "word": "Painting",
+              "phonetic": "/ˈpeɪntɪŋ/",
+              "arabicHint": "الرسم والتلوين",
+              "frenchHint": "Peinture",
+              "exampleSentence": "She loves painting flowers.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🎨"
+            },
+            {
+              "id": "5ap-w-riding",
+              "word": "Riding a bike",
+              "phonetic": "/ˈraɪdɪŋ ə baɪk/",
+              "arabicHint": "ركوب الدراجة",
+              "frenchHint": "Faire du vélo",
+              "exampleSentence": "We enjoy riding a bike.",
+              "partOfSpeech": "expression",
+              "visualEmoji": "🚴"
+            },
+            {
+              "id": "5ap-w-pictures",
+              "word": "Taking pictures",
+              "phonetic": "/ˈteɪkɪŋ ˈpɪktʃəz/",
+              "arabicHint": "التقاط الصور",
+              "frenchHint": "Prendre des photos",
+              "exampleSentence": "Taking pictures is my hobby.",
+              "partOfSpeech": "expression",
+              "visualEmoji": "📷"
+            }
+          ],
+          "grammarFocus": ["What's your favourite hobby?", "Do you like playing...? Yes, I do / No, I don't.", "I like / love / enjoy / prefer + -ing"],
+          "communicativeFunctions": ["Asking and talking about favourite hobbies and weekend activities"],
+          "phonicsFocus": {
+            "targetSounds": ["/ŋ/ sound"],
+            "examples": ["sing", "playing", "swimming", "reading"],
+            "note": "Soft nasal ending /ŋ/ in -ing hobby words."
+          },
+          "listeningScript": {
+            "title": "Amine & Mum at the Library",
+            "lines": [
+              { "speaker": "Mum", "text": "Amine, do you like reading books?" },
+              { "speaker": "Amine", "text": "Yes, I enjoy reading stories and tales. They teach me lessons." }
+            ]
+          },
+          "readingText": {
+            "title": "My Cousin Jalal",
+            "text": "Jalal is my cousin. He is a smart boy. He likes indoor hobbies. He prefers playing chess, and creating collages.",
+            "wordCount": 21
+          },
+          "comprehensionQuestions": [
+            {
+              "id": "5ap-s1-2-q1",
+              "skill": "specific_detail",
+              "promptEn": "What hobbies does Jalal prefer?",
+              "promptAr": "ما الهوايات التي يفضلها جلال؟",
+              "options": ["Playing chess and creating collages", "Swimming and tennis", "Football"],
+              "correctIndex": 0,
+              "explanationEn": "The text says: 'He prefers playing chess, and creating collages.'"
+            }
+          ],
+          "practiceItems": [
+            {
+              "id": "5ap-s1-2-p1",
+              "kind": "gap_fill",
+              "promptEn": "I enjoy ___ stories and tales.",
+              "promptAr": "أكمل الفعل بالشكل الصحيح:",
+              "options": ["reading", "read", "reads"],
+              "correctAnswer": "reading"
+            },
+            {
+              "id": "5ap-s1-2-p2",
+              "kind": "meaning",
+              "promptEn": "Do you like playing video games? — No, ___.",
+              "promptAr": "اختر الإجابة القصيرة الصحيحة:",
+              "options": ["I don't", "I am not", "I haven't"],
+              "correctAnswer": "I don't"
+            }
+          ],
+          "tasks": ["Sort indoor vs outdoor hobbies", "Say your favourite hobby"],
+          "formativeAssessment": "Pause 1 check: ask and answer about your favourite hobby."
+        }
+      ]
+    },
+    {
+      "id": "5ap-seq-2",
+      "number": 2,
+      "titleEn": "Hometown / City / Village Amenities, Directions & Signs",
+      "titleAr": "المرافق والاتجاهات والإشارات",
+      "titleFr": "Équipements, itinéraires et panneaux",
+      "theme": "Town Amenities & Directions",
+      "estimatedMinutes": 25,
+      "sections": [
+        {
+          "id": "5ap-seq-2-sec-1",
+          "titleEn": "Amenities",
+          "titleAr": "مرافق المدينة والقرية",
+          "titleFr": "Les commodités de la ville",
+          "focusSkills": ["listening", "speaking", "reading", "writing"],
+          "maxNewWords": 7,
+          "vocabulary": [
+            {
+              "id": "5ap-w-postoffice",
+              "word": "Post office",
+              "phonetic": "/ˈpəʊst ɒfɪs/",
+              "arabicHint": "مكتب البريد",
+              "frenchHint": "Bureau de poste",
+              "exampleSentence": "My house is between the post office and the bank.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "📮"
+            },
+            {
+              "id": "5ap-w-bank",
+              "word": "Bank",
+              "phonetic": "/bæŋk/",
+              "arabicHint": "بنك",
+              "frenchHint": "Banque",
+              "exampleSentence": "The bank is opposite the park.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🏦"
+            },
+            {
+              "id": "5ap-w-florist",
+              "word": "Florist's",
+              "phonetic": "/ˈflɒrɪsts/",
+              "arabicHint": "محل بيع الزهور",
+              "frenchHint": "Fleuriste",
+              "exampleSentence": "The florist's is between the cafeteria and the library.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "💐"
+            },
+            {
+              "id": "5ap-w-butcher",
+              "word": "Butcher's & Baker's",
+              "phonetic": "/ˈbʊtʃəz/",
+              "arabicHint": "جزار ومخبزة",
+              "frenchHint": "Boucherie et boulangerie",
+              "exampleSentence": "We buy fresh bread at the baker's.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🥖"
+            },
+            {
+              "id": "5ap-w-petrol",
+              "word": "Petrol station",
+              "phonetic": "/ˈpetrəl ˈsteɪʃn/",
+              "arabicHint": "محطة الوقود",
+              "frenchHint": "Station-service",
+              "exampleSentence": "Is there a petrol station near the mall?",
+              "partOfSpeech": "noun",
+              "visualEmoji": "⛽"
+            },
+            {
+              "id": "5ap-w-ruins",
+              "word": "Roman ruins",
+              "phonetic": "/ˈrəʊmən ˈruːɪnz/",
+              "arabicHint": "آثار رومانية",
+              "frenchHint": "Ruines romaines",
+              "exampleSentence": "My house is not far from the Roman ruins.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🏛️"
+            },
+            {
+              "id": "5ap-w-between",
+              "word": "Between",
+              "phonetic": "/bɪˈtwiːn/",
+              "arabicHint": "بين",
+              "frenchHint": "Entre",
+              "exampleSentence": "The bookshop is between the school and the cybercafé.",
+              "partOfSpeech": "expression",
+              "visualEmoji": "↔️"
+            }
+          ],
+          "grammarFocus": ["Is there / Are there...?", "Where is...? It is in / in front of / between / next to / opposite...", "Possessive 's (baker's, florist's, butcher's)"],
+          "communicativeFunctions": ["Naming town amenities and locating them on a street map"],
+          "phonicsFocus": {
+            "targetSounds": ["/j/ vs /w/"],
+            "examples": ["your, yes, young /j/", "water, when, what, way /w/"],
+            "note": "Distinguish /j/ (yes, your) from /w/ (when, what)."
+          },
+          "listeningScript": {
+            "title": "Amine & Jack's Street",
+            "lines": [
+              { "speaker": "Jack", "text": "Where is the florist's on Larbi Ben M'hidi road?" },
+              { "speaker": "Amine", "text": "It is between the cafeteria and the library!" }
+            ]
+          },
+          "readingText": {
+            "title": "My Hometown",
+            "text": "My hometown is big. You can find all amenities you need. I invite you to come. My house is not far from the Roman ruins. It is between the post office and the bank.",
+            "wordCount": 34
+          },
+          "comprehensionQuestions": [
+            {
+              "id": "5ap-s2-1-q1",
+              "skill": "specific_detail",
+              "promptEn": "Where is the writer's house?",
+              "promptAr": "أين يقع بيت الكاتب؟",
+              "options": ["Between the post office and the bank", "Next to the petrol station", "In the mall"],
+              "correctIndex": 0,
+              "explanationEn": "The text says: 'It is between the post office and the bank.'"
+            }
+          ],
+          "practiceItems": [
+            {
+              "id": "5ap-s2-1-p1",
+              "kind": "gap_fill",
+              "promptEn": "The florist's is ___ the cafeteria and the library.",
+              "promptAr": "أكمل بحرف المكان المناسب:",
+              "options": ["between", "opposite", "in"],
+              "correctAnswer": "between"
+            },
+            {
+              "id": "5ap-s2-1-p2",
+              "kind": "meaning",
+              "promptEn": "Which word starts with /w/ like 'water'?",
+              "promptAr": "أي كلمة تبدأ بالصوت /w/ مثل water؟",
+              "options": ["when", "your", "yes"],
+              "correctAnswer": "when"
+            }
+          ],
+          "tasks": ["Locate 4 amenities on a street map", "Write ~15 words describing your neighborhood"],
+          "formativeAssessment": "Read the hometown text and locate the house relative to amenities."
+        },
+        {
+          "id": "5ap-seq-2-sec-2",
+          "titleEn": "Directions & Signs",
+          "titleAr": "الاتجاهات وإشارات المرور",
+          "titleFr": "Itinéraires et panneaux",
+          "focusSkills": ["listening", "speaking", "reading", "writing"],
+          "maxNewWords": 7,
+          "vocabulary": [
+            {
+              "id": "5ap-w-gostraight",
+              "word": "Go straight ahead",
+              "phonetic": "/ɡəʊ streɪt əˈhed/",
+              "arabicHint": "امشِ مباشرةً إلى الأمام",
+              "frenchHint": "Allez tout droit",
+              "exampleSentence": "Go straight ahead, then turn left.",
+              "partOfSpeech": "expression",
+              "visualEmoji": "⬆️"
+            },
+            {
+              "id": "5ap-w-turnleft",
+              "word": "Turn left / right",
+              "phonetic": "/tɜːn left/",
+              "arabicHint": "انعطف يساراً / يميناً",
+              "frenchHint": "Tournez à gauche / droite",
+              "exampleSentence": "Take the first turning on the left.",
+              "partOfSpeech": "expression",
+              "visualEmoji": "↪️"
+            },
+            {
+              "id": "5ap-w-crossing",
+              "word": "Pedestrian crossing",
+              "phonetic": "/pəˈdestriən ˈkrɒsɪŋ/",
+              "arabicHint": "ممر الراجلين",
+              "frenchHint": "Passage piéton",
+              "exampleSentence": "Cross at the pedestrian crossing.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🚸"
+            },
+            {
+              "id": "5ap-w-trafficlights",
+              "word": "Traffic lights",
+              "phonetic": "/ˈtræfɪk laɪts/",
+              "arabicHint": "إشارات المرور",
+              "frenchHint": "Feux de circulation",
+              "exampleSentence": "Stop at the red traffic lights.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🚦"
+            },
+            {
+              "id": "5ap-w-corner",
+              "word": "Corner",
+              "phonetic": "/ˈkɔːnə/",
+              "arabicHint": "زاوية الشارع",
+              "frenchHint": "Coin de rue",
+              "exampleSentence": "It is at the corner of the road.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "📐"
+            },
+            {
+              "id": "5ap-w-toyshop",
+              "word": "Toy shop & Bookshop",
+              "phonetic": "/tɔɪ ʃɒp/",
+              "arabicHint": "محل ألعاب ومكتبة بيع الكتب",
+              "frenchHint": "Magasin de jouets et librairie",
+              "exampleSentence": "The toy shop is between the bookshop and the florist's.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🧸"
+            },
+            {
+              "id": "5ap-w-sidewalk",
+              "word": "Sidewalk & Bridge",
+              "phonetic": "/ˈsaɪdwɔːk/",
+              "arabicHint": "رصيف وجسر",
+              "frenchHint": "Trottoir et pont",
+              "exampleSentence": "Always walk on the sidewalk.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🌉"
+            }
+          ],
+          "grammarFocus": ["Excuse me, can you show me the way to the park, please?", "Action cues: go straight ahead, go up / down, turn right / left, take the first / second turning, cross"],
+          "communicativeFunctions": ["Asking politely for directions", "Showing the way safely using street signs"],
+          "phonicsFocus": {
+            "targetSounds": ["Ordinals 1st–10th & road words"],
+            "examples": ["first", "second", "third", "cross", "corner"],
+            "note": "Practice 'take the first / second turning'."
+          },
+          "listeningScript": {
+            "title": "Finding the Toy Shop",
+            "lines": [
+              { "speaker": "Passer-by", "text": "Excuse me, can you show me the way to the toy shop, please?" },
+              { "speaker": "Nazim", "text": "Sure! Go down this road and take the first turn on the left. It is between the bookshop and the florist's." }
+            ]
+          },
+          "readingText": {
+            "title": "Way to the Post Office",
+            "text": "Passer by: Excuse me Madam, can you show the way to the post office, please? Hiba: Yes, of course. Well, go up this road. Cross at the pedestrian crossing. It is at the corner of Hassiba Benbouali road and Ali Ammari. Passer by: Oh, that's easy. Thank you!",
+            "wordCount": 49
+          },
+          "comprehensionQuestions": [
+            {
+              "id": "5ap-s2-2-q1",
+              "skill": "specific_detail",
+              "promptEn": "Where should the passer-by cross the street?",
+              "promptAr": "أين يجب على المارّ عبور الطريق؟",
+              "options": ["At the pedestrian crossing", "At the bridge", "Inside the mall"],
+              "correctIndex": 0,
+              "explanationEn": "Hiba says: 'Cross at the pedestrian crossing.'"
+            },
+            {
+              "id": "5ap-s2-2-q2",
+              "skill": "specific_detail",
+              "promptEn": "Where is the post office?",
+              "promptAr": "أين يقع مكتب البريد؟",
+              "options": ["At the corner of Hassiba Benbouali road and Ali Ammari", "Next to the zoo", "Behind the park"],
+              "correctIndex": 0,
+              "explanationEn": "It is at the corner of Hassiba Benbouali road and Ali Ammari."
+            }
+          ],
+          "practiceItems": [
+            {
+              "id": "5ap-s2-2-p1",
+              "kind": "gap_fill",
+              "promptEn": "Excuse me, can you ___ me the way to the park, please?",
+              "promptAr": "أكمل الطلب المهذب:",
+              "options": ["show", "eat", "swim"],
+              "correctAnswer": "show"
+            },
+            {
+              "id": "5ap-s2-2-p2",
+              "kind": "word_order",
+              "promptEn": "Order: at / Cross / pedestrian / the / crossing.",
+              "promptAr": "رتّب الكلمات:",
+              "options": ["Cross at the pedestrian crossing.", "Pedestrian cross at the crossing.", "The crossing at cross pedestrian."],
+              "correctAnswer": "Cross at the pedestrian crossing."
+            }
+          ],
+          "tasks": ["Follow directions on a town map", "Roleplay asking for the way"],
+          "formativeAssessment": "Pause 2 check: read Hiba's directions and trace the route."
+        }
+      ]
+    },
+    {
+      "id": "5ap-seq-3",
+      "number": 3,
+      "titleEn": "Holidays & Travelling",
+      "titleAr": "العطل والسفر",
+      "titleFr": "Vacances et voyages",
+      "theme": "Holidays & Means of Transport",
+      "estimatedMinutes": 25,
+      "sections": [
+        {
+          "id": "5ap-seq-3-sec-1",
+          "titleEn": "Holidays",
+          "titleAr": "العطل",
+          "titleFr": "Les vacances",
+          "focusSkills": ["listening", "speaking", "reading", "writing"],
+          "maxNewWords": 7,
+          "vocabulary": [
+            {
+              "id": "5ap-w-beach",
+              "word": "Beach & Seaside",
+              "phonetic": "/biːtʃ/",
+              "arabicHint": "الشاطئ والساحل",
+              "frenchHint": "Plage et bord de mer",
+              "exampleSentence": "In summer, we go to the beach.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🏖️"
+            },
+            {
+              "id": "5ap-w-mountain",
+              "word": "Mountain",
+              "phonetic": "/ˈmaʊntən/",
+              "arabicHint": "جبل",
+              "frenchHint": "Montagne",
+              "exampleSentence": "We visit the Djurdjura mountains in winter.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🏔️"
+            },
+            {
+              "id": "5ap-w-forest",
+              "word": "Forest",
+              "phonetic": "/ˈfɒrɪst/",
+              "arabicHint": "غابة",
+              "frenchHint": "Forêt",
+              "exampleSentence": "There are green forests in El Kala.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🌲"
+            },
+            {
+              "id": "5ap-w-hotel",
+              "word": "Hotel & Camping",
+              "phonetic": "/həʊˈtel/",
+              "arabicHint": "فندق وتخييم",
+              "frenchHint": "Hôtel et camping",
+              "exampleSentence": "We are staying in a nice hotel near the beach.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🏨"
+            },
+            {
+              "id": "5ap-w-sandcastles",
+              "word": "Sandcastles",
+              "phonetic": "/ˈsændkɑːslz/",
+              "arabicHint": "قلاع رملية",
+              "frenchHint": "Châteaux de sable",
+              "exampleSentence": "The children are building sandcastles.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🏰"
+            },
+            {
+              "id": "5ap-w-seasons",
+              "word": "Winter & Autumn",
+              "phonetic": "/ˈwɪntə/ /ˈɔːtəm/",
+              "arabicHint": "الشتاء والخريف",
+              "frenchHint": "Hiver et automne",
+              "exampleSentence": "Where are you going for spring holidays?",
+              "partOfSpeech": "noun",
+              "visualEmoji": "❄️"
+            }
+          ],
+          "grammarFocus": ["Where are you going for spring holidays?", "We are going to Oran for holidays.", "We are staying in a nice hotel."],
+          "communicativeFunctions": ["Talking about holiday plans, seasons, and places in Algeria"],
+          "phonicsFocus": {
+            "targetSounds": ["Holiday -ing actions"],
+            "examples": ["swimming", "diving", "building", "staying"],
+            "note": "Clear -ing endings when describing holiday activities."
+          },
+          "listeningScript": {
+            "title": "Summer at the Beach",
+            "lines": [
+              { "speaker": "Dad", "text": "Summer is here! What are you doing at the beach?" },
+              { "speaker": "Sarah", "text": "I am swimming and diving in the sea!" },
+              { "speaker": "Amine", "text": "And I am building big sandcastles!" }
+            ]
+          },
+          "readingText": {
+            "title": "Holidays in El Kala",
+            "text": "My country, Algeria, is beautiful. I am going to El Kala for holidays. It is in the east of the country. There are nice places to visit: beaches, mountains, forests and parks. We are staying in a nice hotel near the beach.",
+            "wordCount": 42
+          },
+          "comprehensionQuestions": [
+            {
+              "id": "5ap-s3-1-q1",
+              "skill": "main_idea",
+              "promptEn": "Where is the writer going for holidays?",
+              "promptAr": "إلى أين يسافر الكاتب في العطلة؟",
+              "options": ["El Kala", "Oran", "Ghardaia"],
+              "correctIndex": 0,
+              "explanationEn": "The text says: 'I am going to El Kala for holidays.'"
+            },
+            {
+              "id": "5ap-s3-1-q2",
+              "skill": "specific_detail",
+              "promptEn": "Where are they staying?",
+              "promptAr": "أين يقيمون؟",
+              "options": ["In a nice hotel near the beach", "In a school", "On a boat"],
+              "correctIndex": 0,
+              "explanationEn": "The text says: 'We are staying in a nice hotel near the beach.'"
+            }
+          ],
+          "practiceItems": [
+            {
+              "id": "5ap-s3-1-p1",
+              "kind": "gap_fill",
+              "promptEn": "We ___ going to Oran for holidays.",
+              "promptAr": "أكمل الجملة:",
+              "options": ["are", "is", "am"],
+              "correctAnswer": "are"
+            },
+            {
+              "id": "5ap-s3-1-p2",
+              "kind": "word_order",
+              "promptEn": "Order: going / to / I / am / El Kala.",
+              "promptAr": "رتّب الكلمات:",
+              "options": ["I am going to El Kala.", "El Kala going I am to.", "Am I to going El Kala."],
+              "correctAnswer": "I am going to El Kala."
+            }
+          ],
+          "tasks": ["Name places in Algeria", "Write ~20 words about a holiday place"],
+          "formativeAssessment": "Read the El Kala text and answer two comprehension questions."
+        },
+        {
+          "id": "5ap-seq-3-sec-2",
+          "titleEn": "Travelling",
+          "titleAr": "السفر ووسائل النقل",
+          "titleFr": "Les voyages et transports",
+          "focusSkills": ["listening", "speaking", "reading", "writing"],
+          "maxNewWords": 7,
+          "vocabulary": [
+            {
+              "id": "5ap-w-plane",
+              "word": "Plane & Train",
+              "phonetic": "/pleɪn/ /treɪn/",
+              "arabicHint": "طائرة وقطار",
+              "frenchHint": "Avion et train",
+              "exampleSentence": "Do you prefer travelling by train or by plane?",
+              "partOfSpeech": "noun",
+              "visualEmoji": "✈️"
+            },
+            {
+              "id": "5ap-w-bus",
+              "word": "Bus & Car",
+              "phonetic": "/bʌs/ /kɑː/",
+              "arabicHint": "حافلة وسيارة",
+              "frenchHint": "Bus et voiture",
+              "exampleSentence": "We are travelling to Ghardaia by bus.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🚌"
+            },
+            {
+              "id": "5ap-w-boat",
+              "word": "Boat & Metro",
+              "phonetic": "/bəʊt/",
+              "arabicHint": "قارب ومترو",
+              "frenchHint": "Bateau et métro",
+              "exampleSentence": "We can travel across the city by metro.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "⛵"
+            },
+            {
+              "id": "5ap-w-countryside",
+              "word": "Countryside",
+              "phonetic": "/ˈkʌntrisaɪd/",
+              "arabicHint": "الريف",
+              "frenchHint": "Campagne",
+              "exampleSentence": "They enjoy spring holidays in the countryside.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🌄"
+            },
+            {
+              "id": "5ap-w-market",
+              "word": "Traditional market",
+              "phonetic": "/ˈmɑːkɪt/",
+              "arabicHint": "سوق تقليدي",
+              "frenchHint": "Marché traditionnel",
+              "exampleSentence": "We want to visit the traditional market of Ghardaia.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🧺"
+            },
+            {
+              "id": "5ap-w-souvenirs",
+              "word": "Souvenirs",
+              "phonetic": "/ˌsuːvəˈnɪəz/",
+              "arabicHint": "هدايا تذكارية",
+              "frenchHint": "Souvenirs",
+              "exampleSentence": "Tourists love to buy souvenirs.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🎁"
+            }
+          ],
+          "grammarFocus": ["Do you like travelling by car? No, I don't.", "I prefer travelling by (bus / train).", "by + transport / on + foot"],
+          "communicativeFunctions": ["Asking how someone travels and expressing transport preferences"],
+          "phonicsFocus": {
+            "targetSounds": ["Cardinal numbers 31–100"],
+            "examples": ["forty", "fifty", "sixty", "one hundred"],
+            "note": "Use 31–100 for distances and prices."
+          },
+          "listeningScript": {
+            "title": "Spring Trip to the Countryside",
+            "lines": [
+              { "speaker": "Mary", "text": "Where are you going for spring holidays?" },
+              { "speaker": "John", "text": "We are going to the countryside by train. I prefer the train to the plane because I like taking pictures!" }
+            ]
+          },
+          "readingText": {
+            "title": "Trip to Ghardaia",
+            "text": "It is spring. We are on holidays. The weather is fine. A travel agency organizes a trip to Ghardaia. We are travelling by bus. We want to visit the traditional market of Ghardaia and buy souvenirs.",
+            "wordCount": 36
+          },
+          "comprehensionQuestions": [
+            {
+              "id": "5ap-s3-2-q1",
+              "skill": "specific_detail",
+              "promptEn": "How are they travelling to Ghardaia?",
+              "promptAr": "كيف يسافرون إلى غرداية؟",
+              "options": ["By bus", "By plane", "By boat"],
+              "correctIndex": 0,
+              "explanationEn": "The text says: 'We are travelling by bus.'"
+            },
+            {
+              "id": "5ap-s3-2-q2",
+              "skill": "specific_detail",
+              "promptEn": "What do they want to buy at the market?",
+              "promptAr": "ماذا يريدون أن يشتروا من السوق؟",
+              "options": ["Souvenirs", "Books", "Cars"],
+              "correctIndex": 0,
+              "explanationEn": "They want to visit the traditional market and buy souvenirs."
+            }
+          ],
+          "practiceItems": [
+            {
+              "id": "5ap-s3-2-p1",
+              "kind": "gap_fill",
+              "promptEn": "We are travelling ___ bus.",
+              "promptAr": "نستعمل قبل وسائل النقل:",
+              "options": ["by", "on", "under"],
+              "correctAnswer": "by"
+            },
+            {
+              "id": "5ap-s3-2-p2",
+              "kind": "gap_fill",
+              "promptEn": "I prefer ___ by train.",
+              "promptAr": "أكمل الجملة:",
+              "options": ["travelling", "travel", "travels"],
+              "correctAnswer": "travelling"
+            }
+          ],
+          "tasks": ["Match transport icons with 'by ...'", "Complete My Booklet project"],
+          "formativeAssessment": "Pause 3 final check: write ~20 words about a trip to an Algerian city."
+        }
+      ]
+    }
+  ]
+}

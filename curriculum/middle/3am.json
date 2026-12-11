@@ -1,0 +1,665 @@
+{
+  "levelId": "3am",
+  "cycle": "middle",
+  "code": "3AM",
+  "cefrRange": "A2-",
+  "examAlignment": "BEM Pre-Final",
+  "officialSyllabusPlaceholder": {
+    "status": "PLACEHOLDER_FOR_OFFICIAL_MEN_SYLLABUS",
+    "pasteOfficialSyllabusHere": "[OFFICIAL SYLLABUS PLACEHOLDER - 3AM] Paste the official Algerian Ministry of National Education 3rd Year Middle School English syllabus sequences and competencies here.",
+    "targetCompetenciesPlaceholder": [
+      "PASTE_3AM_INTERACTION_COMPETENCY_HERE",
+      "PASTE_3AM_INTERPRETATION_COMPETENCY_HERE",
+      "PASTE_3AM_PRODUCTION_COMPETENCY_HERE"
+    ],
+    "officialReferenceNote": "Expanded practice sequences preserving official syllabus placeholder."
+  },
+  "sequences": [
+    {
+      "id": "3am-seq-1",
+      "number": 1,
+      "titleEn": "Me, My Abilities, My Interests and My Personality",
+      "titleAr": "أنا وقدراتي واهتماماتي وشخصيتي",
+      "titleFr": "Moi, mes capacités, mes intérêts et ma personnalité",
+      "theme": "Personality Traits & Abilities",
+      "estimatedMinutes": 25,
+      "sections": [
+        {
+          "id": "3am-seq-1-sec-1",
+          "titleEn": "Talents, Interests and Character",
+          "titleAr": "المواهب والاهتمامات والشخصية",
+          "titleFr": "Talents, intérêts et caractère",
+          "focusSkills": ["listening", "speaking", "reading", "writing"],
+          "maxNewWords": 5,
+          "vocabulary": [
+            {
+              "id": "3am-w-polite",
+              "word": "Polite",
+              "phonetic": "/pəˈlaɪt/",
+              "arabicHint": "مهذب",
+              "frenchHint": "Poli",
+              "exampleSentence": "A polite student greets everyone.",
+              "partOfSpeech": "adjective"
+            },
+            {
+              "id": "3am-w-curious",
+              "word": "Curious",
+              "phonetic": "/ˈkjʊəriəs/",
+              "arabicHint": "فضولي / محب للاستطلاع",
+              "frenchHint": "Curieux",
+              "exampleSentence": "Curious learners ask thoughtful questions.",
+              "partOfSpeech": "adjective"
+            },
+            {
+              "id": "3am-w-patient",
+              "word": "Patient",
+              "phonetic": "/ˈpeɪʃnt/",
+              "arabicHint": "صبور",
+              "frenchHint": "Patient",
+              "exampleSentence": "Chess players stay very patient.",
+              "partOfSpeech": "adjective"
+            },
+            {
+              "id": "3am-w-fluent",
+              "word": "Fluent",
+              "phonetic": "/ˈfluːənt/",
+              "arabicHint": "طليق اللسان",
+              "frenchHint": "Courant",
+              "exampleSentence": "She speaks fluent English well.",
+              "partOfSpeech": "adjective"
+            },
+            {
+              "id": "3am-w-robotics",
+              "word": "Robotics",
+              "phonetic": "/rəʊˈbɒtɪks/",
+              "arabicHint": "الروبوتات",
+              "frenchHint": "Robotique",
+              "exampleSentence": "Our club builds robotics kits.",
+              "partOfSpeech": "noun"
+            }
+          ],
+          "grammarFocus": ["Modal 'can / can't' for abilities", "Adverbs of frequency (always, often, never)"],
+          "communicativeFunctions": ["Describing personality and abilities", "Expressing interests"],
+          "learningSituations": [
+            {
+              "id": "3am-s1-sit-1",
+              "type": "initial",
+              "titleEn": "School Club Application",
+              "titleAr": "استمارة الانضمام لنادي المدرسة",
+              "objectiveEn": "Describe your personality traits and 2 talents.",
+              "promptEn": "Write a short paragraph applying to the school science or English club."
+            }
+          ],
+          "tasks": ["Contrast positive adjectives and prefixes (polite/impolite)", "Present a personal talent"],
+          "formativeAssessment": "Club profile paragraph.",
+          "listeningScript": {
+            "title": "Joining the Robotics Club",
+            "lines": [
+              { "speaker": "Coach", "text": "Welcome, Mehdi! What can you do well, and why do you like robotics?" },
+              { "speaker": "Mehdi", "text": "I am patient and curious. I can program simple sensors, though I can't solder yet." }
+            ]
+          },
+          "readingText": {
+            "title": "Club Portraits",
+            "text": "Salma is creative and polite. She can sketch architectural designs quickly and always helps new teammates. Her friend Nassim is keen on robotics and speaks fluent English during international competitions.",
+            "wordCount": 31
+          },
+          "comprehensionQuestions": [
+            {
+              "id": "3am-s1-q1",
+              "skill": "specific_detail",
+              "promptEn": "What is Nassim keen on?",
+              "promptAr": "بماذا يهتم نسيم؟",
+              "options": ["Robotics", "Cooking", "Gardening"],
+              "correctIndex": 0,
+              "explanationEn": "The text mentions Nassim is keen on robotics."
+            }
+          ],
+          "practiceItems": [
+            {
+              "id": "3am-s1-p1",
+              "kind": "gap_fill",
+              "promptEn": "Mehdi is very ___ when solving hard puzzles.",
+              "promptAr": "اختر الصفة المناسبة:",
+              "options": ["patient", "impatient", "noisy"],
+              "correctAnswer": "patient"
+            }
+          ]
+        },
+        {
+          "id": "3am-seq-1-sec-2",
+          "titleEn": "Overcoming Challenges and Teamwork",
+          "titleAr": "تجاوز التحديات والعمل الجماعي",
+          "titleFr": "Surmonter les défis et travail d'équipe",
+          "focusSkills": ["reading", "writing", "speaking"],
+          "maxNewWords": 5,
+          "vocabulary": [
+            {
+              "id": "3am-w-teamwork",
+              "word": "Teamwork",
+              "phonetic": "/ˈtiːmwɜːk/",
+              "arabicHint": "عمل جماعي",
+              "frenchHint": "Travail d'équipe",
+              "exampleSentence": "Great projects depend on teamwork.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "3am-w-confident",
+              "word": "Confident",
+              "phonetic": "/ˈkɒnfɪdənt/",
+              "arabicHint": "واثق من نفسه",
+              "frenchHint": "Confiant",
+              "exampleSentence": "Practice makes speakers more confident.",
+              "partOfSpeech": "adjective"
+            },
+            {
+              "id": "3am-w-improve",
+              "word": "Improve",
+              "phonetic": "/ɪmˈpruːv/",
+              "arabicHint": "يحسّن",
+              "frenchHint": "Améliorer",
+              "exampleSentence": "Reading daily helps improve writing.",
+              "partOfSpeech": "verb"
+            },
+            {
+              "id": "3am-w-creative",
+              "word": "Creative",
+              "phonetic": "/kriˈeɪtɪv/",
+              "arabicHint": "مبدع",
+              "frenchHint": "Créatif",
+              "exampleSentence": "Creative pupils design clever posters.",
+              "partOfSpeech": "adjective"
+            },
+            {
+              "id": "3am-w-goal",
+              "word": "Goal",
+              "phonetic": "/ɡəʊl/",
+              "arabicHint": "هدف",
+              "frenchHint": "Objectif",
+              "exampleSentence": "Set a clear study goal.",
+              "partOfSpeech": "noun"
+            }
+          ],
+          "grammarFocus": ["Negative prefixes (un-, im-, dis-)", "Keen on / interested in + V-ing"],
+          "communicativeFunctions": ["Encouraging peers", "Setting personal goals"],
+          "learningSituations": [
+            {
+              "id": "3am-s2-sit-1",
+              "type": "installing_resources",
+              "titleEn": "My Learning Plan",
+              "titleAr": "خطتي للتعلّم",
+              "objectiveEn": "Explain one strength and one area to improve.",
+              "promptEn": "Write 4 sentences about how you practice English every week."
+            }
+          ],
+          "tasks": ["Form opposite adjectives with prefixes", "Write a goal statement"],
+          "formativeAssessment": "Short self-reflection paragraph.",
+          "listeningScript": {
+            "title": "Science Fair Team",
+            "lines": [
+              { "speaker": "Dalia", "text": "I felt shy before, but teamwork helped me become confident." },
+              { "speaker": "Imad", "text": "Yes! Together we improved our solar model and reached our goal." }
+            ]
+          },
+          "readingText": {
+            "title": "Growing Together",
+            "text": "Nobody learns everything overnight. When pupils work in teams, they share creative ideas and improve step by step. Being confident and honest turns mistakes into useful lessons.",
+            "wordCount": 29
+          },
+          "comprehensionQuestions": [
+            {
+              "id": "3am-s2-q1",
+              "skill": "main_idea",
+              "promptEn": "What helps pupils share creative ideas?",
+              "promptAr": "ما الذي يساعد التلاميذ على تبادل الأفكار الإبداعية؟",
+              "options": ["Working in teams", "Studying alone in silence", "Ignoring mistakes"],
+              "correctIndex": 0,
+              "explanationEn": "The text highlights working in teams to share creative ideas."
+            }
+          ],
+          "practiceItems": [
+            {
+              "id": "3am-s2-p1",
+              "kind": "gap_fill",
+              "promptEn": "I am interested in ___ my pronunciation every week.",
+              "promptAr": "أكمل الجملة بصيغة الفعل الصحيحة:",
+              "options": ["improving", "improve", "improved"],
+              "correctAnswer": "improving"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3am-seq-2",
+      "number": 2,
+      "titleEn": "Me and Lifestyles",
+      "titleAr": "أنا وأنماط الحياة",
+      "titleFr": "Moi et les modes de vie",
+      "theme": "Past vs Present Life in Algeria",
+      "estimatedMinutes": 25,
+      "sections": [
+        {
+          "id": "3am-seq-2-sec-1",
+          "titleEn": "Grandparents' Childhood Memories",
+          "titleAr": "ذكريات طفولة الأجداد",
+          "titleFr": "Souvenirs d'enfance des grands-parents",
+          "focusSkills": ["listening", "speaking", "reading", "writing"],
+          "maxNewWords": 5,
+          "vocabulary": [
+            {
+              "id": "3am-w-tradition",
+              "word": "Tradition",
+              "phonetic": "/trəˈdɪʃn/",
+              "arabicHint": "تقليد / تراث",
+              "frenchHint": "Tradition",
+              "exampleSentence": "We value every family tradition.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "3am-w-village",
+              "word": "Village",
+              "phonetic": "/ˈvɪlɪdʒ/",
+              "arabicHint": "قرية",
+              "frenchHint": "Village",
+              "exampleSentence": "Grandfather grew up in village.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "3am-w-pottery",
+              "word": "Pottery",
+              "phonetic": "/ˈpɒtəri/",
+              "arabicHint": "فخار",
+              "frenchHint": "Poterie",
+              "exampleSentence": "Handmade clay pottery lasts long.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "3am-w-lantern",
+              "word": "Lantern",
+              "phonetic": "/ˈlæntən/",
+              "arabicHint": "فانوس",
+              "frenchHint": "Lanterne",
+              "exampleSentence": "People once read by lantern.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "3am-w-memory",
+              "word": "Memory",
+              "phonetic": "/ˈmeməri/",
+              "arabicHint": "ذكرى",
+              "frenchHint": "Souvenir",
+              "exampleSentence": "She shared a sweet memory.",
+              "partOfSpeech": "noun"
+            }
+          ],
+          "grammarFocus": ["Semi-modal 'used to / didn't use to'", "Past simple regular & irregular verbs"],
+          "communicativeFunctions": ["Comparing past and present lifestyles"],
+          "learningSituations": [
+            {
+              "id": "3am-s3-sit-1",
+              "type": "initial",
+              "titleEn": "Interview with a Grandparent",
+              "titleAr": "حوار مع جدي أو جدتي",
+              "objectiveEn": "Compare life 50 years ago with today using 'used to'.",
+              "promptEn": "Write 4 sentences contrasting traditional games and modern technology."
+            }
+          ],
+          "tasks": ["Convert present sentences to 'used to'", "Read a heritage story"],
+          "formativeAssessment": "Past-vs-present comparison table.",
+          "listeningScript": {
+            "title": "Stories by the Hearth",
+            "lines": [
+              { "speaker": "Grandpa", "text": "When I was young, we used to walk three kilometers to school and play outdoor games." },
+              { "speaker": "Amina", "text": "Did you use to have tablets or internet?" },
+              { "speaker": "Grandpa", "text": "No! We didn't use to have electricity in the village; we studied by an oil lantern." }
+            ]
+          },
+          "readingText": {
+            "title": "Life in the Old Days",
+            "text": "Fifty years ago, families in Algerian villages used to bake bread in clay ovens and craft traditional pottery. Children spent afternoons playing hopscotch and marbles outdoors instead of using screens.",
+            "wordCount": 31
+          },
+          "comprehensionQuestions": [
+            {
+              "id": "3am-s3-q1",
+              "skill": "specific_detail",
+              "promptEn": "How did children spend afternoons fifty years ago?",
+              "promptAr": "كيف كان الأطفال يقضون أوقات بعد الظهر قديماً؟",
+              "options": ["Playing outdoor games like hopscotch", "Watching television all day", "Playing mobile games"],
+              "correctIndex": 0,
+              "explanationEn": "The text mentions playing hopscotch and marbles outdoors."
+            }
+          ],
+          "practiceItems": [
+            {
+              "id": "3am-s3-p1",
+              "kind": "gap_fill",
+              "promptEn": "My grandmother ___ to weave wool carpets when she was young.",
+              "promptAr": "أكمل الجملة بصيغة العادة في الماضي:",
+              "options": ["used", "uses", "using"],
+              "correctAnswer": "used"
+            }
+          ]
+        },
+        {
+          "id": "3am-seq-2-sec-2",
+          "titleEn": "Traditional Crafts and Heritage",
+          "titleAr": "الحرف التقليدية والتراث",
+          "titleFr": "Artisanat traditionnel et patrimoine",
+          "focusSkills": ["reading", "writing", "speaking"],
+          "maxNewWords": 5,
+          "vocabulary": [
+            {
+              "id": "3am-w-carpet",
+              "word": "Carpet",
+              "phonetic": "/ˈkɑːpɪt/",
+              "arabicHint": "زربية / سجادة",
+              "frenchHint": "Tapis",
+              "exampleSentence": "Berber wool carpets look colorful.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "3am-w-copper",
+              "word": "Copper",
+              "phonetic": "/ˈkɒpə/",
+              "arabicHint": "نحاس",
+              "frenchHint": "Cuivre",
+              "exampleSentence": "Artisans engrave fine copper trays.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "3am-w-heritage",
+              "word": "Heritage",
+              "phonetic": "/ˈherɪtɪdʒ/",
+              "arabicHint": "تراث",
+              "frenchHint": "Patrimoine",
+              "exampleSentence": "Protect our rich cultural heritage.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "3am-w-artisan",
+              "word": "Artisan",
+              "phonetic": "/ˌɑːtɪˈzæn/",
+              "arabicHint": "حرفي",
+              "frenchHint": "Artisan",
+              "exampleSentence": "The skilled artisan shapes clay.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "3am-w-preserve",
+              "word": "Preserve",
+              "phonetic": "/prɪˈzɜːv/",
+              "arabicHint": "يحافظ على",
+              "frenchHint": "Préserver",
+              "exampleSentence": "Museums preserve ancient local crafts.",
+              "partOfSpeech": "verb"
+            }
+          ],
+          "grammarFocus": ["Time expressions (ago, in the past, nowadays)", "Made of / made in"],
+          "communicativeFunctions": ["Describing traditional objects"],
+          "learningSituations": [
+            {
+              "id": "3am-s4-sit-1",
+              "type": "integration",
+              "titleEn": "Heritage Exhibition Stand",
+              "titleAr": "جناح معرض التراث",
+              "objectiveEn": "Present one traditional Algerian craft.",
+              "promptEn": "Describe what a traditional object is made of and how people use it."
+            }
+          ],
+          "tasks": ["Match crafts to Algerian regions", "Describe a craft in 4 sentences"],
+          "formativeAssessment": "Craft exhibition card.",
+          "listeningScript": {
+            "title": "Copper Craft of Constantine",
+            "lines": [
+              { "speaker": "Guide", "text": "In Constantine, skilled artisans still hammer copper trays by hand." },
+              { "speaker": "Visitor", "text": "They look magnificent! We must preserve this heritage for future generations." }
+            ]
+          },
+          "readingText": {
+            "title": "Living Algerian Crafts",
+            "text": "Across Algeria, artisans preserve timeless heritage. In Ghardaia and Djelfa, weavers craft warm carpets made of sheep wool, while potters shape red clay jars that keep water cool naturally.",
+            "wordCount": 31
+          },
+          "comprehensionQuestions": [
+            {
+              "id": "3am-s4-q1",
+              "skill": "specific_detail",
+              "promptEn": "What do red clay jars do naturally?",
+              "promptAr": "بماذا تتميز الجرار الفخارية الحمراء؟",
+              "options": ["They keep water cool", "They generate electricity", "They melt easily"],
+              "correctIndex": 0,
+              "explanationEn": "The text states red clay jars keep water cool naturally."
+            }
+          ],
+          "practiceItems": [
+            {
+              "id": "3am-s4-p1",
+              "kind": "gap_fill",
+              "promptEn": "This traditional tray is made ___ engraved copper.",
+              "promptAr": "اختر حرف الجر الصحيح:",
+              "options": ["of", "at", "on"],
+              "correctAnswer": "of"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3am-seq-3",
+      "number": 3,
+      "titleEn": "Me and the Scientific World & Environment",
+      "titleAr": "أنا والعالم العلمي والبيئة",
+      "titleFr": "Moi, le monde scientifique et l'environnement",
+      "theme": "Inventions & Eco-Citizenship",
+      "estimatedMinutes": 25,
+      "sections": [
+        {
+          "id": "3am-seq-3-sec-1",
+          "titleEn": "Great Scientists and Discoveries",
+          "titleAr": "العلماء الكبار والاكتشافات",
+          "titleFr": "Grands scientifiques et découvertes",
+          "focusSkills": ["listening", "speaking", "reading", "writing"],
+          "maxNewWords": 5,
+          "vocabulary": [
+            {
+              "id": "3am-w-invent",
+              "word": "Invent",
+              "phonetic": "/ɪnˈvent/",
+              "arabicHint": "يخترع",
+              "frenchHint": "Inventer",
+              "exampleSentence": "Engineers invent helpful medical tools.",
+              "partOfSpeech": "verb"
+            },
+            {
+              "id": "3am-w-solar",
+              "word": "Solar",
+              "phonetic": "/ˈsəʊlə/",
+              "arabicHint": "شمسي",
+              "frenchHint": "Solaire",
+              "exampleSentence": "Solar panels produce clean electricity.",
+              "partOfSpeech": "adjective"
+            },
+            {
+              "id": "3am-w-scientist",
+              "word": "Scientist",
+              "phonetic": "/ˈsaɪəntɪst/",
+              "arabicHint": "عالم",
+              "frenchHint": "Scientifique",
+              "exampleSentence": "The scientist tested a theory.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "3am-w-research",
+              "word": "Research",
+              "phonetic": "/rɪˈsɜːtʃ/",
+              "arabicHint": "بحث علمي",
+              "frenchHint": "Recherche",
+              "exampleSentence": "Careful research leads to discoveries.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "3am-w-energy",
+              "word": "Energy",
+              "phonetic": "/ˈenədʒi/",
+              "arabicHint": "طاقة",
+              "frenchHint": "Énergie",
+              "exampleSentence": "Renewable energy protects our planet.",
+              "partOfSpeech": "noun"
+            }
+          ],
+          "grammarFocus": ["Relative pronouns (who, which)", "Past continuous vs Past simple"],
+          "communicativeFunctions": ["Writing short scientist biographies"],
+          "learningSituations": [
+            {
+              "id": "3am-s5-sit-1",
+              "type": "installing_resources",
+              "titleEn": "Inventor Fact File",
+              "titleAr": "بطاقة تعريف مخترع",
+              "objectiveEn": "Write a biography using 'who' and 'which'.",
+              "promptEn": "Present a scientist who contributed to medicine or clean energy."
+            }
+          ],
+          "tasks": ["Join two sentences with who/which", "Read a short biography"],
+          "formativeAssessment": "4-line inventor profile.",
+          "listeningScript": {
+            "title": "Clean Energy Pioneers",
+            "lines": [
+              { "speaker": "Teacher", "text": "Who invented the solar thermal collector in our textbook?" },
+              { "speaker": "Sami", "text": "Scientists who worked on renewable energy designed panels which capture sunlight." }
+            ]
+          },
+          "readingText": {
+            "title": "Ibn al-Haytham and Optics",
+            "text": "Ibn al-Haytham was a brilliant scientist who lived over a thousand years ago. Through careful research and experiments, he explained how light travels and built a dark chamber which inspired modern cameras.",
+            "wordCount": 33
+          },
+          "comprehensionQuestions": [
+            {
+              "id": "3am-s5-q1",
+              "skill": "specific_detail",
+              "promptEn": "What did Ibn al-Haytham's dark chamber inspire?",
+              "promptAr": "ماذا ألهمت الحجرة المظلمة لابن الهيثم؟",
+              "options": ["Modern cameras", "Steam trains", "Telephones"],
+              "correctIndex": 0,
+              "explanationEn": "The text states his dark chamber inspired modern cameras."
+            }
+          ],
+          "practiceItems": [
+            {
+              "id": "3am-s5-p1",
+              "kind": "gap_fill",
+              "promptEn": "Ibn Sina was a physician ___ wrote famous medical books.",
+              "promptAr": "اختر اسم الموصول المناسب:",
+              "options": ["who", "which", "where"],
+              "correctAnswer": "who"
+            }
+          ]
+        },
+        {
+          "id": "3am-seq-3-sec-2",
+          "titleEn": "Protecting Wildlife and Forests",
+          "titleAr": "حماية الحياة البرية والغابات",
+          "titleFr": "Protéger la faune et les forêts",
+          "focusSkills": ["reading", "writing", "speaking"],
+          "maxNewWords": 5,
+          "vocabulary": [
+            {
+              "id": "3am-w-recycle",
+              "word": "Recycle",
+              "phonetic": "/ˌriːˈsaɪkl/",
+              "arabicHint": "يعيد تدوير",
+              "frenchHint": "Recycler",
+              "exampleSentence": "We recycle plastic and paper.",
+              "partOfSpeech": "verb"
+            },
+            {
+              "id": "3am-w-forest",
+              "word": "Forest",
+              "phonetic": "/ˈfɒrɪst/",
+              "arabicHint": "غابة",
+              "frenchHint": "Forêt",
+              "exampleSentence": "Cedar forests shelter rare birds.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "3am-w-protect",
+              "word": "Protect",
+              "phonetic": "/prəˈtekt/",
+              "arabicHint": "يحمي",
+              "frenchHint": "Protéger",
+              "exampleSentence": "Let us protect endangered species.",
+              "partOfSpeech": "verb"
+            },
+            {
+              "id": "3am-w-pollution",
+              "word": "Pollution",
+              "phonetic": "/pəˈluːʃn/",
+              "arabicHint": "تلوث",
+              "frenchHint": "Pollution",
+              "exampleSentence": "Planting trees reduces air pollution.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "3am-w-plant",
+              "word": "Plant",
+              "phonetic": "/plɑːnt/",
+              "arabicHint": "يزرع / نبات",
+              "frenchHint": "Planter",
+              "exampleSentence": "Pupils plant olive saplings together.",
+              "partOfSpeech": "verb"
+            }
+          ],
+          "grammarFocus": ["Obligation: must / mustn't", "Cause and effect (because / so)"],
+          "communicativeFunctions": ["Proposing eco-friendly school actions"],
+          "learningSituations": [
+            {
+              "id": "3am-s6-sit-1",
+              "type": "assessment",
+              "titleEn": "Green School Pledge",
+              "titleAr": "ميثاق المدرسة الخضراء",
+              "objectiveEn": "Write 4 obligations using must and mustn't.",
+              "promptEn": "Draft an eco-pledge to keep your school and neighborhood green."
+            }
+          ],
+          "tasks": ["Write 2 'must' and 2 'mustn't' rules", "Summarize a forest campaign"],
+          "formativeAssessment": "Green School Pledge output.",
+          "listeningScript": {
+            "title": "Eco-Day Campaign",
+            "lines": [
+              { "speaker": "Lina", "text": "We must plant more trees and recycle paper bottles every week." },
+              { "speaker": "Adel", "text": "Yes, and we mustn't leave litter in the forest!" }
+            ]
+          },
+          "readingText": {
+            "title": "National Parks of Algeria",
+            "text": "National parks like Chrea and El Kala protect endangered animals and ancient cedar forests. Citizens must avoid littering and support recycling programs so air pollution stays low for everyone.",
+            "wordCount": 30
+          },
+          "comprehensionQuestions": [
+            {
+              "id": "3am-s6-q1",
+              "skill": "main_idea",
+              "promptEn": "Why are national parks important?",
+              "promptAr": "لماذا تعتبر الحظائر الوطنية مهمة؟",
+              "options": ["They protect animals and forests", "They sell timber", "They increase traffic"],
+              "correctIndex": 0,
+              "explanationEn": "The text explains they protect endangered animals and cedar forests."
+            }
+          ],
+          "practiceItems": [
+            {
+              "id": "3am-s6-p1",
+              "kind": "gap_fill",
+              "promptEn": "Visitors ___ throw plastic waste in national parks.",
+              "promptAr": "اختر صيغة المنع المناسبة:",
+              "options": ["mustn't", "must", "can"],
+              "correctAnswer": "mustn't"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

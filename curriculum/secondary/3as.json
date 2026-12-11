@@ -1,0 +1,664 @@
+{
+  "levelId": "3as",
+  "cycle": "secondary",
+  "code": "3AS",
+  "cefrRange": "B1+ / B2-",
+  "examAlignment": "Baccalaureate (BAC) Preparation",
+  "officialSyllabusPlaceholder": {
+    "status": "PLACEHOLDER_FOR_OFFICIAL_MEN_SYLLABUS",
+    "pasteOfficialSyllabusHere": "[OFFICIAL SYLLABUS PLACEHOLDER - 3AS / BAC] Paste the official Algerian Ministry of National Education 3rd Year Secondary English Baccalaureate syllabus and stream competencies here.",
+    "targetCompetenciesPlaceholder": [
+      "PASTE_3AS_INTERACTION_COMPETENCY_HERE",
+      "PASTE_3AS_INTERPRETATION_COMPETENCY_HERE",
+      "PASTE_3AS_PRODUCTION_COMPETENCY_HERE"
+    ],
+    "officialReferenceNote": "Expanded BAC-aligned practice sequences preserving official syllabus placeholder."
+  },
+  "sequences": [
+    {
+      "id": "3as-seq-1",
+      "number": 1,
+      "titleEn": "Ethics in Business & Fighting Corruption",
+      "titleAr": "الأخلاقيات في العمل ومكافحة الفساد",
+      "titleFr": "Éthique des affaires et intégrité",
+      "theme": "Integrity, Accountability & Civic Values",
+      "estimatedMinutes": 35,
+      "sections": [
+        {
+          "id": "3as-seq-1-sec-1",
+          "titleEn": "Integrity, Transparency and Fair Trade",
+          "titleAr": "النزاهة والشفافية والتجارة العادلة",
+          "titleFr": "Intégrité, transparence et commerce équitable",
+          "focusSkills": ["listening", "speaking", "reading", "writing"],
+          "maxNewWords": 5,
+          "vocabulary": [
+            {
+              "id": "3as-w-integrity",
+              "word": "Integrity",
+              "phonetic": "/ɪnˈteɡrəti/",
+              "arabicHint": "نزاهة",
+              "frenchHint": "Intégrité",
+              "exampleSentence": "Integrity earns lasting public trust.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "3as-w-ethics",
+              "word": "Ethics",
+              "phonetic": "/ˈeθɪks/",
+              "arabicHint": "أخلاقيات",
+              "frenchHint": "Éthique",
+              "exampleSentence": "Strong ethics guide honest enterprises.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "3as-w-counterfeit",
+              "word": "Counterfeit",
+              "phonetic": "/ˈkaʊntəfɪt/",
+              "arabicHint": "مقلّد / مزوّر",
+              "frenchHint": "Contrefait",
+              "exampleSentence": "Counterfeit medicine endangers human lives.",
+              "partOfSpeech": "adjective"
+            },
+            {
+              "id": "3as-w-transparent",
+              "word": "Transparent",
+              "phonetic": "/trænsˈpærənt/",
+              "arabicHint": "شفاف",
+              "frenchHint": "Transparent",
+              "exampleSentence": "Transparent budgets prevent financial fraud.",
+              "partOfSpeech": "adjective"
+            },
+            {
+              "id": "3as-w-accountable",
+              "word": "Accountable",
+              "phonetic": "/əˈkaʊntəbl/",
+              "arabicHint": "خاضع للمساءلة",
+              "frenchHint": "Responsable",
+              "exampleSentence": "Honest leaders remain fully accountable.",
+              "partOfSpeech": "adjective"
+            }
+          ],
+          "grammarFocus": ["Providing that / As long as", "I wish / It's high time + past simple"],
+          "communicativeFunctions": ["Constructing BAC argumentative essays", "Expressing regret and urgency"],
+          "learningSituations": [
+            {
+              "id": "3as-s1-sit-1",
+              "type": "assessment",
+              "titleEn": "BAC Essay: Fighting Counterfeiting",
+              "titleAr": "مقال بكالوريا: محاربة التقليد",
+              "objectiveEn": "Write a 3-paragraph argumentative essay using 'Provided that' and 'It's high time'.",
+              "promptEn": "Argue why strict laws and consumer awareness are both essential to stop counterfeiting."
+            }
+          ],
+          "tasks": ["Transform wish/high time sentences", "Outline a 3-paragraph BAC essay"],
+          "formativeAssessment": "BAC-style essay evaluation.",
+          "listeningScript": {
+            "title": "Honest Enterprise Forum",
+            "lines": [
+              { "speaker": "Panelist", "text": "Provided that companies stay transparent and accountable, consumers will trust local brands." },
+              { "speaker": "Moderator", "text": "It is high time authorities eradicated counterfeit goods completely." }
+            ]
+          },
+          "readingText": {
+            "title": "Why Business Ethics Matter",
+            "text": "Sustainable economies depend on integrity and transparent governance. Counterfeit goods not only evade taxes and discourage innovation, but also endanger public health. Provided that institutions remain accountable, honest enterprises thrive fairly.",
+            "wordCount": 33
+          },
+          "comprehensionQuestions": [
+            {
+              "id": "3as-s1-q1",
+              "skill": "main_idea",
+              "promptEn": "What negative impacts of counterfeiting are highlighted?",
+              "promptAr": "ما الآثار السلبية للتقليد المذكورة في النص؟",
+              "options": ["Tax evasion, lower innovation, and health risks", "Faster shipping", "Lower energy bills"],
+              "correctIndex": 0,
+              "explanationEn": "The text cites tax evasion, discouraged innovation, and public health danger."
+            }
+          ],
+          "practiceItems": [
+            {
+              "id": "3as-s1-p1",
+              "kind": "gap_fill",
+              "promptEn": "It is high time governments ___ strict penalties on counterfeiters.",
+              "promptAr": "اختر الزمن الصحيح بعد It is high time:",
+              "options": ["imposed", "impose", "will impose"],
+              "correctAnswer": "imposed"
+            }
+          ]
+        },
+        {
+          "id": "3as-seq-1-sec-2",
+          "titleEn": "Advertising, Safety and Food Standards",
+          "titleAr": "الإشهار وسلامة الغذاء والمعايير",
+          "titleFr": "Publicité et normes alimentaires",
+          "focusSkills": ["reading", "writing", "speaking"],
+          "maxNewWords": 5,
+          "vocabulary": [
+            {
+              "id": "3as-w-organic",
+              "word": "Organic",
+              "phonetic": "/ɔːˈɡænɪk/",
+              "arabicHint": "عضوي / طبيعي",
+              "frenchHint": "Biologique",
+              "exampleSentence": "Organic produce avoids harsh chemicals.",
+              "partOfSpeech": "adjective"
+            },
+            {
+              "id": "3as-w-additive",
+              "word": "Additive",
+              "phonetic": "/ˈædətɪv/",
+              "arabicHint": "مضاف غذائي",
+              "frenchHint": "Additif",
+              "exampleSentence": "Inspect every chemical food additive.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "3as-w-regulate",
+              "word": "Regulate",
+              "phonetic": "/ˈreɡjuleɪt/",
+              "arabicHint": "ينظّم / يضبط",
+              "frenchHint": "Réglementer",
+              "exampleSentence": "Inspectors regulate food safety standards.",
+              "partOfSpeech": "verb"
+            },
+            {
+              "id": "3as-w-mislead",
+              "word": "Mislead",
+              "phonetic": "/ˌmɪsˈliːd/",
+              "arabicHint": "يضلّل",
+              "frenchHint": "Induire en erreur",
+              "exampleSentence": "Exaggerated claims often mislead consumers.",
+              "partOfSpeech": "verb"
+            },
+            {
+              "id": "3as-w-nutrition",
+              "word": "Nutrition",
+              "phonetic": "/njuːˈtrɪʃn/",
+              "arabicHint": "تغذية",
+              "frenchHint": "Nutrition",
+              "exampleSentence": "Balanced nutrition supports daily focus.",
+              "partOfSpeech": "noun"
+            }
+          ],
+          "grammarFocus": ["So + adj + that / Such + noun phrase + that", "Present continuous passive"],
+          "communicativeFunctions": ["Critiquing misleading marketing"],
+          "learningSituations": [
+            {
+              "id": "3as-s2-sit-1",
+              "type": "integration",
+              "titleEn": "Food Safety Opinion Piece",
+              "titleAr": "مقال رأي حول السلامة الغذائية",
+              "objectiveEn": "Use 'so...that' and 'such...that' to express consequences.",
+              "promptEn": "Write a 6-sentence article on reading nutrition labels critically."
+            }
+          ],
+          "tasks": ["Combine clauses with so...that / such...that", "Summarize an inspection text"],
+          "formativeAssessment": "BAC paragraph structure check.",
+          "listeningScript": {
+            "title": "Checking Food Labels",
+            "lines": [
+              { "speaker": "Nutritionist", "text": "Some snacks contain so much sugar that regular consumption harms health." },
+              { "speaker": "Host", "text": "That is why authorities regulate nutrition labels so advertisements cannot mislead families." }
+            ]
+          },
+          "readingText": {
+            "title": "Healthy Choices in Modern Markets",
+            "text": "Processed snacks can be packaged in such attractive wrappers that buyers ignore the additive list inside. Health associations urge families to prefer organic produce, read nutrition facts, and support regulations protecting public well-being.",
+            "wordCount": 35
+          },
+          "comprehensionQuestions": [
+            {
+              "id": "3as-s2-q1",
+              "skill": "specific_detail",
+              "promptEn": "What do health associations urge families to prefer?",
+              "promptAr": "بماذا تنصح جمعيات الصحة العائلات؟",
+              "options": ["Organic produce and reading nutrition facts", "Attractive wrappers", "Extra additives"],
+              "correctIndex": 0,
+              "explanationEn": "The text says they urge families to prefer organic produce and read nutrition facts."
+            }
+          ],
+          "practiceItems": [
+            {
+              "id": "3as-s2-p1",
+              "kind": "gap_fill",
+              "promptEn": "It was ___ an informative label that everyone understood the ingredients.",
+              "promptAr": "اختر التركيب الصحيح:",
+              "options": ["such", "so", "too"],
+              "correctAnswer": "such"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3as-seq-2",
+      "number": 2,
+      "titleEn": "Exploring the Past: Ancient Civilizations",
+      "titleAr": "استكشاف الماضي: الحضارات القديمة",
+      "titleFr": "Explorer le passé : civilisations anciennes",
+      "theme": "Rise and Fall of Civilizations & Heritage",
+      "estimatedMinutes": 35,
+      "sections": [
+        {
+          "id": "3as-seq-2-sec-1",
+          "titleEn": "Achievements of Ancient Civilizations",
+          "titleAr": "إنجازات الحضارات القديمة",
+          "titleFr": "Réalisations des civilisations anciennes",
+          "focusSkills": ["listening", "speaking", "reading", "writing"],
+          "maxNewWords": 5,
+          "vocabulary": [
+            {
+              "id": "3as-w-civilization",
+              "word": "Civilization",
+              "phonetic": "/ˌsɪvəlaɪˈzeɪʃn/",
+              "arabicHint": "حضارة",
+              "frenchHint": "Civilisation",
+              "exampleSentence": "Every civilization enriched human knowledge.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "3as-w-flourish",
+              "word": "Flourish",
+              "phonetic": "/ˈflʌrɪʃ/",
+              "arabicHint": "يزدهر",
+              "frenchHint": "Prospérer",
+              "exampleSentence": "Trade cities flourish near rivers.",
+              "partOfSpeech": "verb"
+            },
+            {
+              "id": "3as-w-collapse",
+              "word": "Collapse",
+              "phonetic": "/kəˈlæps/",
+              "arabicHint": "ينهار",
+              "frenchHint": "S'effondrer",
+              "exampleSentence": "Empires collapse after severe division.",
+              "partOfSpeech": "verb"
+            },
+            {
+              "id": "3as-w-excavate",
+              "word": "Excavate",
+              "phonetic": "/ˈekskəveɪt/",
+              "arabicHint": "ينقّب أثرياً",
+              "frenchHint": "Fouiller",
+              "exampleSentence": "Archaeologists excavate ancient Numidian tombs.",
+              "partOfSpeech": "verb"
+            },
+            {
+              "id": "3as-w-manuscript",
+              "word": "Manuscript",
+              "phonetic": "/ˈmænjuskrɪpt/",
+              "arabicHint": "مخطوطة",
+              "frenchHint": "Manuscrit",
+              "exampleSentence": "Scholars restore a fragile manuscript.",
+              "partOfSpeech": "noun"
+            }
+          ],
+          "grammarFocus": ["Past perfect (had + past participle) before past simple", "Concessive clauses (Though, In spite of)"],
+          "communicativeFunctions": ["Narrating historical rise and decline", "Expressing historical sequencing"],
+          "learningSituations": [
+            {
+              "id": "3as-s3-sit-1",
+              "type": "initial",
+              "titleEn": "Historical Essay: Why Civilizations Thrive",
+              "titleAr": "مقال تاريخي: عوامل ازدهار الحضارات",
+              "objectiveEn": "Sequence historical events using past perfect and past simple.",
+              "promptEn": "Write a 6-sentence historical summary explaining why ancient North African cities flourished."
+            }
+          ],
+          "tasks": ["Sequence two historical actions with past perfect", "Analyze causes of decline"],
+          "formativeAssessment": "Historical sequence essay.",
+          "listeningScript": {
+            "title": "Numidian Heritage",
+            "lines": [
+              { "speaker": "Historian", "text": "Before Roman architects arrived, Numidian kings had already built flourishing agricultural cities." },
+              { "speaker": "Student", "text": "Archaeologists continue to excavate amazing monuments in Medracen and Tipaza!" }
+            ]
+          },
+          "readingText": {
+            "title": "Lessons from Ancient Worlds",
+            "text": "Ancient civilizations flourished when agriculture, science, and peaceful trade worked together. After scholars had preserved manuscripts across libraries, knowledge passed to later eras. Conversely, internal conflict and drought often caused empires to collapse.",
+            "wordCount": 35
+          },
+          "comprehensionQuestions": [
+            {
+              "id": "3as-s3-q1",
+              "skill": "specific_detail",
+              "promptEn": "What helped pass ancient knowledge to later eras?",
+              "promptAr": "ما الذي ساعد في نقل المعرفة القديمة إلى العصور اللاحقة؟",
+              "options": ["Preserving manuscripts across libraries", "Ignoring trade", "Building walls only"],
+              "correctIndex": 0,
+              "explanationEn": "The text states scholars preserved manuscripts across libraries."
+            }
+          ],
+          "practiceItems": [
+            {
+              "id": "3as-s3-p1",
+              "kind": "gap_fill",
+              "promptEn": "After archaeologists ___ excavated the site, they opened a museum.",
+              "promptAr": "اختر الزمن السابق في التسلسل التاريخي:",
+              "options": ["had", "have", "were"],
+              "correctAnswer": "had"
+            }
+          ]
+        },
+        {
+          "id": "3as-seq-2-sec-2",
+          "titleEn": "Preserving World Heritage Sites",
+          "titleAr": "الحفاظ على مواقع التراث العالمي",
+          "titleFr": "Préserver les sites du patrimoine mondial",
+          "focusSkills": ["reading", "writing", "speaking"],
+          "maxNewWords": 5,
+          "vocabulary": [
+            {
+              "id": "3as-w-restore",
+              "word": "Restore",
+              "phonetic": "/rɪˈstɔː/",
+              "arabicHint": "يرمّم",
+              "frenchHint": "Restaurer",
+              "exampleSentence": "Specialists restore historic stone arches.",
+              "partOfSpeech": "verb"
+            },
+            {
+              "id": "3as-w-sanctuary",
+              "word": "Sanctuary",
+              "phonetic": "/ˈsæŋktʃuəri/",
+              "arabicHint": "ملاذ / محمية",
+              "frenchHint": "Sanctuaire",
+              "exampleSentence": "Tassili N'Ajjer is a sanctuary.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "3as-w-engrave",
+              "word": "Engrave",
+              "phonetic": "/ɪnˈɡreɪv/",
+              "arabicHint": "ينقش",
+              "frenchHint": "Graver",
+              "exampleSentence": "Prehistoric artists engrave rock paintings.",
+              "partOfSpeech": "verb"
+            },
+            {
+              "id": "3as-w-unesco",
+              "word": "Monumental",
+              "phonetic": "/ˌmɒnjuˈmentl/",
+              "arabicHint": "ضخم / أثري عظيم",
+              "frenchHint": "Monumental",
+              "exampleSentence": "Djemila displays monumental Roman ruins.",
+              "partOfSpeech": "adjective"
+            },
+            {
+              "id": "3as-w-safeguard",
+              "word": "Safeguard",
+              "phonetic": "/ˈseɪfɡɑːd/",
+              "arabicHint": "يصون / يحمي",
+              "frenchHint": "Sauvegarder",
+              "exampleSentence": "Laws safeguard fragile ancient sites.",
+              "partOfSpeech": "verb"
+            }
+          ],
+          "grammarFocus": ["Used to / Had to (past obligation)", "Passive voice with modals (must be protected)"],
+          "communicativeFunctions": ["Advocating for heritage protection"],
+          "learningSituations": [
+            {
+              "id": "3as-s4-sit-1",
+              "type": "integration",
+              "titleEn": "Heritage Conservation Speech",
+              "titleAr": "خطاب حول صيانة التراث",
+              "objectiveEn": "Write a persuasive speech using passive modals.",
+              "promptEn": "Argue why Tassili N'Ajjer and the Casbah must be safeguarded for humanity."
+            }
+          ],
+          "tasks": ["Rewrite active sentences with passive modals", "Write a conservation conclusion"],
+          "formativeAssessment": "Persuasive heritage paragraph.",
+          "listeningScript": {
+            "title": "Rock Art of Tassili",
+            "lines": [
+              { "speaker": "Curator", "text": "Tassili N'Ajjer is an open-air sanctuary where prehistoric artists engraved thousands of paintings." },
+              { "speaker": "Student", "text": "Such monumental sites must be safeguarded and carefully restored." }
+            ]
+          },
+          "readingText": {
+            "title": "Guardians of Memory",
+            "text": "Sites like the Casbah of Algiers, Djemila, and Tassili N'Ajjer belong to universal human memory. Unless fragile walls and rock engravings are restored by trained experts, erosion and neglect could erase priceless history.",
+            "wordCount": 34
+          },
+          "comprehensionQuestions": [
+            {
+              "id": "3as-s4-q1",
+              "skill": "specific_detail",
+              "promptEn": "What threatens fragile walls and rock engravings if left unrestored?",
+              "promptAr": "ما الذي يهدد الجدران والنقوش الصخرية دون ترميم؟",
+              "options": ["Erosion and neglect", "Museum lighting", "Guided tours"],
+              "correctIndex": 0,
+              "explanationEn": "The text warns that erosion and neglect could erase priceless history."
+            }
+          ],
+          "practiceItems": [
+            {
+              "id": "3as-s4-p1",
+              "kind": "gap_fill",
+              "promptEn": "Ancient manuscripts must ___ safeguarded in climate-controlled archives.",
+              "promptAr": "أكمل الفعل الناقص المبني للمجهول:",
+              "options": ["be", "have", "are"],
+              "correctAnswer": "be"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3as-seq-3",
+      "number": 3,
+      "titleEn": "Astronomy & Education in the World",
+      "titleAr": "علم الفلك والتعليم في العالم",
+      "titleFr": "Astronomie et éducation dans le monde",
+      "theme": "Space Exploration & Academic Excellence",
+      "estimatedMinutes": 35,
+      "sections": [
+        {
+          "id": "3as-seq-3-sec-1",
+          "titleEn": "Space Exploration and Satellites",
+          "titleAr": "استكشاف الفضاء والأقمار الاصطناعية",
+          "titleFr": "Exploration spatiale et satellites",
+          "focusSkills": ["listening", "speaking", "reading", "writing"],
+          "maxNewWords": 5,
+          "vocabulary": [
+            {
+              "id": "3as-w-orbit",
+              "word": "Orbit",
+              "phonetic": "/ˈɔːbɪt/",
+              "arabicHint": "مدار / يدور في مدار",
+              "frenchHint": "Orbite",
+              "exampleSentence": "Satellites orbit high above Earth.",
+              "partOfSpeech": "verb"
+            },
+            {
+              "id": "3as-w-galaxy",
+              "word": "Galaxy",
+              "phonetic": "/ˈɡæləksi/",
+              "arabicHint": "مجرة",
+              "frenchHint": "Galaxie",
+              "exampleSentence": "Telescopes photograph a distant galaxy.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "3as-w-telescope",
+              "word": "Telescope",
+              "phonetic": "/ˈtelɪskəʊp/",
+              "arabicHint": "تلسكوب / منظار فلكي",
+              "frenchHint": "Télescope",
+              "exampleSentence": "A powerful telescope reveals stars.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "3as-w-satellite",
+              "word": "Satellite",
+              "phonetic": "/ˈsætəlaɪt/",
+              "arabicHint": "قمر اصطناعي",
+              "frenchHint": "Satellite",
+              "exampleSentence": "A weather satellite tracks storms.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "3as-w-gravity",
+              "word": "Gravity",
+              "phonetic": "/ˈɡrævəti/",
+              "arabicHint": "جاذبية",
+              "frenchHint": "Gravité",
+              "exampleSentence": "Gravity keeps planets in orbit.",
+              "partOfSpeech": "noun"
+            }
+          ],
+          "grammarFocus": ["Used for + V-ing / Used to + verb (function of instruments)", "Comparatives of celestial bodies"],
+          "communicativeFunctions": ["Describing scientific instruments", "Debating space research budgets"],
+          "learningSituations": [
+            {
+              "id": "3as-s5-sit-1",
+              "type": "installing_resources",
+              "titleEn": "Space Technology Debate",
+              "titleAr": "مناظرة حول تكنولوجيا الفضاء",
+              "objectiveEn": "Explain 3 practical Earth benefits of satellites.",
+              "promptEn": "Write a BAC opinion paragraph defending satellite research for climate and agriculture."
+            }
+          ],
+          "tasks": ["Contrast 'used for + V-ing' and 'used to + verb'", "Draft a debate argument"],
+          "formativeAssessment": "BAC argumentative paragraph.",
+          "listeningScript": {
+            "title": "Why Satellites Matter",
+            "lines": [
+              { "speaker": "Engineer", "text": "Observation satellites are used for monitoring drought, forests, and maritime safety." },
+              { "speaker": "Student", "text": "So space research directly supports everyday life down on Earth!" }
+            ]
+          },
+          "readingText": {
+            "title": "Eyes in Orbit",
+            "text": "Far beyond pure astronomy, satellites that orbit our planet play a crucial role on Earth. They are used to forecast extreme weather, guide agricultural irrigation, and map desert aquifers while telescopes explore distant galaxies.",
+            "wordCount": 35
+          },
+          "comprehensionQuestions": [
+            {
+              "id": "3as-s5-q1",
+              "skill": "specific_detail",
+              "promptEn": "How do satellites help agriculture on Earth?",
+              "promptAr": "كيف تساعد الأقمار الاصطناعية الزراعة على الأرض؟",
+              "options": ["By guiding irrigation and mapping aquifers", "By blocking sunlight", "By replacing tractors"],
+              "correctIndex": 0,
+              "explanationEn": "The text states satellites guide agricultural irrigation and map desert aquifers."
+            }
+          ],
+          "practiceItems": [
+            {
+              "id": "3as-s5-p1",
+              "kind": "gap_fill",
+              "promptEn": "A space telescope is used for ___ distant galaxies and stars.",
+              "promptAr": "أكمل التركيب الصحيح للوظيفة:",
+              "options": ["observing", "observe", "observed"],
+              "correctAnswer": "observing"
+            }
+          ]
+        },
+        {
+          "id": "3as-seq-3-sec-2",
+          "titleEn": "Education, Scholarship and Merit",
+          "titleAr": "التعليم والمنح الدراسية والاستحقاق",
+          "titleFr": "Éducation, bourses et mérite",
+          "focusSkills": ["reading", "writing", "speaking"],
+          "maxNewWords": 5,
+          "vocabulary": [
+            {
+              "id": "3as-w-curriculum",
+              "word": "Curriculum",
+              "phonetic": "/kəˈrɪkjələm/",
+              "arabicHint": "منهاج دراسي",
+              "frenchHint": "Programme scolaire",
+              "exampleSentence": "A balanced curriculum develops thinking.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "3as-w-scholarship",
+              "word": "Scholarship",
+              "phonetic": "/ˈskɒləʃɪp/",
+              "arabicHint": "منحة دراسية",
+              "frenchHint": "Bourse d'études",
+              "exampleSentence": "She won a university scholarship.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "3as-w-literacy",
+              "word": "Literacy",
+              "phonetic": "/ˈlɪtərəsi/",
+              "arabicHint": "محو الأمية / القراءة والكتابة",
+              "frenchHint": "Alphabétisation",
+              "exampleSentence": "Universal literacy empowers every society.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "3as-w-diploma",
+              "word": "Diploma",
+              "phonetic": "/dɪˈpləʊmə/",
+              "arabicHint": "شهادة / دبلوم",
+              "frenchHint": "Diplôme",
+              "exampleSentence": "Students earn their Baccalaureate diploma.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "3as-w-empower",
+              "word": "Empower",
+              "phonetic": "/ɪmˈpaʊə/",
+              "arabicHint": "يمكّن",
+              "frenchHint": "Autonomiser",
+              "exampleSentence": "Quality education helps empower youth.",
+              "partOfSpeech": "verb"
+            }
+          ],
+          "grammarFocus": ["Conditional Type 3 (If I had revised earlier, I would have...)", "Unless = If not"],
+          "communicativeFunctions": ["Reflecting on academic merit", "Writing BAC exam conclusions"],
+          "learningSituations": [
+            {
+              "id": "3as-s6-sit-1",
+              "type": "assessment",
+              "titleEn": "BAC Essay: Investing in Education",
+              "titleAr": "مقال بكالوريا: الاستثمار في التعليم",
+              "objectiveEn": "Write a cohesive conclusion using 'Unless' and Conditional Type 3.",
+              "promptEn": "Argue why equitable access to education empowers sustainable development."
+            }
+          ],
+          "tasks": ["Rewrite 'If...not' sentences using 'Unless'", "Polish a BAC essay conclusion"],
+          "formativeAssessment": "Full BAC essay structure check.",
+          "listeningScript": {
+            "title": "Road to University",
+            "lines": [
+              { "speaker": "Counselor", "text": "Unless learners organize a weekly study timetable, exam stress rises quickly." },
+              { "speaker": "Graduate", "text": "True! Investing time in literacy and critical thinking earned me my university scholarship." }
+            ]
+          },
+          "readingText": {
+            "title": "Education as a Pillar of Progress",
+            "text": "Universal literacy and a modern curriculum empower young citizens to innovate responsibly. Unless nations invest continuously in teacher training and scholarships, talent remains untapped, whereas equitable schooling unlocks lifelong scientific and civic progress.",
+            "wordCount": 35
+          },
+          "comprehensionQuestions": [
+            {
+              "id": "3as-s6-q1",
+              "skill": "main_idea",
+              "promptEn": "What happens when nations invest in training and scholarships?",
+              "promptAr": "ماذا يحدث عندما تستثمر الدول في التكوين والمنح؟",
+              "options": ["Equitable schooling unlocks lifelong progress", "Talent remains untapped", "Dropouts increase"],
+              "correctIndex": 0,
+              "explanationEn": "The text says equitable schooling unlocks lifelong scientific and civic progress."
+            }
+          ],
+          "practiceItems": [
+            {
+              "id": "3as-s6-p1",
+              "kind": "gap_fill",
+              "promptEn": "___ students practice past exam papers regularly, confidence may suffer.",
+              "promptAr": "اختر أداة الشرط المنفية المناسبة:",
+              "options": ["Unless", "If", "Provided"],
+              "correctAnswer": "Unless"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

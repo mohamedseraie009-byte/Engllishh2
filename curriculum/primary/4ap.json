@@ -1,0 +1,1216 @@
+{
+  "levelId": "4ap",
+  "cycle": "primary",
+  "code": "4AP",
+  "cefrRange": "Pre-A1 / A1.1",
+  "globalCompetence": "Interact orally, comprehend oral messages and identify meaning of words, expressions and simple sentences, decode symbols, read simple messages (~40 words) and produce relevant information to fill in a form.",
+  "projectTitle": "Mini Dictionary",
+  "officialSyllabusPlaceholder": {
+    "status": "OFFICIAL_CNP_GUIDE_2023",
+    "pasteOfficialSyllabusHere": "Aligned with the Official Didactic Guide of English Key Stage 1 (Year 4 Primary Education, CNP / Algerian Ministry of National Education, 2023).",
+    "targetCompetenciesPlaceholder": [
+      "Interact orally about extended family, jobs, countries, school facilities, fun time, healthy food, and animals",
+      "Read and understand short simple texts (~30–40 words) and complete forms with key personal details",
+      "Practise joined/cursive handwriting and distinguish vowel and consonant sound contrasts"
+    ],
+    "officialReferenceNote": "Official Year 4 Primary sequences (Seq 1–5, 10 sections) sourced from CNP Didactic Guide Key Stage 1 (2023)."
+  },
+  "sequences": [
+    {
+      "id": "4ap-seq-1",
+      "number": 1,
+      "titleEn": "Family & Friends",
+      "titleAr": "العائلة والأصدقاء",
+      "titleFr": "Famille et amis",
+      "theme": "Extended Family, Jobs, Nationalities & Languages",
+      "estimatedMinutes": 20,
+      "sections": [
+        {
+          "id": "4ap-seq-1-sec-1",
+          "titleEn": "Extended Family & Jobs",
+          "titleAr": "العائلة الموسعة والمهن",
+          "titleFr": "Famille élargie et métiers",
+          "focusSkills": ["listening", "speaking", "reading", "writing"],
+          "maxNewWords": 7,
+          "vocabulary": [
+            {
+              "id": "4ap-w-cousin",
+              "word": "Cousin",
+              "phonetic": "/ˈkʌzn/",
+              "arabicHint": "ابن العم / الخال",
+              "frenchHint": "Cousin(e)",
+              "exampleSentence": "It is my cousin, Ahmed. He is 25.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🧑"
+            },
+            {
+              "id": "4ap-w-aunt-uncle",
+              "word": "Aunt & Uncle",
+              "phonetic": "/ɑːnt/ /ˈʌŋkl/",
+              "arabicHint": "العمة/الخالة والعم/الخال",
+              "frenchHint": "Tante et oncle",
+              "exampleSentence": "My aunts and uncles live in Tlemcen.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "👨‍👩‍👧"
+            },
+            {
+              "id": "4ap-w-teacher",
+              "word": "Teacher",
+              "phonetic": "/ˈtiːtʃə/",
+              "arabicHint": "معلم / أستاذ",
+              "frenchHint": "Enseignant",
+              "exampleSentence": "Is he a teacher? Yes, he is.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "👩‍🏫"
+            },
+            {
+              "id": "4ap-w-doctor",
+              "word": "Doctor",
+              "phonetic": "/ˈdɒktə/",
+              "arabicHint": "طبيب",
+              "frenchHint": "Médecin",
+              "exampleSentence": "My aunt is a doctor.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🩺"
+            },
+            {
+              "id": "4ap-w-journalist",
+              "word": "Journalist",
+              "phonetic": "/ˈdʒɜːnəlɪst/",
+              "arabicHint": "صحفي",
+              "frenchHint": "Journaliste",
+              "exampleSentence": "No, he is a journalist.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🎤"
+            },
+            {
+              "id": "4ap-w-twentyfive",
+              "word": "Twenty-five (11–30)",
+              "phonetic": "/ˈtwenti faɪv/",
+              "arabicHint": "خمسة وعشرون (11–30)",
+              "frenchHint": "Vingt-cinq",
+              "exampleSentence": "My cousin is 25 years old.",
+              "partOfSpeech": "number",
+              "visualEmoji": "🔢"
+            }
+          ],
+          "grammarFocus": ["It's my cousin, Ahmed. How old is he?", "Is he a teacher? No, he is a journalist.", "Does he live in Algiers? No, he lives in Tlemcen."],
+          "communicativeFunctions": ["Introducing extended family", "Asking about age (11–30), job (-er/-or/-ist), and hometown"],
+          "phonicsFocus": {
+            "targetSounds": ["/ɪ/ vs /i:/"],
+            "examples": ["live / leave", "six / sixteen"],
+            "note": "Short /ɪ/ versus long /i:/."
+          },
+          "handwritingNote": "Joined cursive writing: introduce smooth joins in family words (cousin, uncle) and fill in a short ID form.",
+          "listeningScript": {
+            "title": "My Cousin Ahmed",
+            "lines": [
+              { "speaker": "Lina", "text": "Who is this? Is he your brother?" },
+              { "speaker": "Yacine", "text": "No, it is my cousin, Ahmed. He is 25." },
+              { "speaker": "Lina", "text": "Is he a teacher?" },
+              { "speaker": "Yacine", "text": "No, he is a journalist. He lives in Tlemcen." }
+            ]
+          },
+          "readingText": {
+            "title": "A Visit to Tlemcen",
+            "text": "My name is Yacine. I have two aunts and three uncles. My cousin Ahmed is twenty-five years old. He is a journalist. He does not live in Algiers; he lives in Tlemcen with his parents.",
+            "wordCount": 35
+          },
+          "comprehensionQuestions": [
+            {
+              "id": "4ap-s1-1-q1",
+              "skill": "specific_detail",
+              "promptEn": "What is Ahmed's job?",
+              "promptAr": "ما هي مهنة أحمد؟",
+              "options": ["Journalist", "Teacher", "Doctor"],
+              "correctIndex": 0,
+              "explanationEn": "The text says: 'He is a journalist.'"
+            },
+            {
+              "id": "4ap-s1-1-q2",
+              "skill": "specific_detail",
+              "promptEn": "Where does Ahmed live?",
+              "promptAr": "أين يعيش أحمد؟",
+              "options": ["Tlemcen", "Algiers", "Oran"],
+              "correctIndex": 0,
+              "explanationEn": "He lives in Tlemcen with his parents."
+            }
+          ],
+          "practiceItems": [
+            {
+              "id": "4ap-s1-1-p1",
+              "kind": "gap_fill",
+              "promptEn": "___ he live in Algiers? No, he lives in Tlemcen.",
+              "promptAr": "اختر الكلمة المناسبة للسؤال:",
+              "options": ["Does", "Do", "Is"],
+              "correctAnswer": "Does"
+            },
+            {
+              "id": "4ap-s1-1-p2",
+              "kind": "meaning",
+              "promptEn": "Which word has the long /i:/ sound?",
+              "promptAr": "أي كلمة تحتوي على الصوت الطويل /i:/؟",
+              "options": ["sixteen", "live", "six"],
+              "correctAnswer": "sixteen"
+            }
+          ],
+          "tasks": ["Count numbers 11–30", "Fill in a family member form"],
+          "formativeAssessment": "Read a short profile and fill in Name, Age, Job, and City."
+        },
+        {
+          "id": "4ap-seq-1-sec-2",
+          "titleEn": "Friends Around the World",
+          "titleAr": "أصدقاء من العالم",
+          "titleFr": "Amis du monde",
+          "focusSkills": ["listening", "speaking", "reading", "writing"],
+          "maxNewWords": 6,
+          "vocabulary": [
+            {
+              "id": "4ap-w-epal",
+              "word": "E-pal",
+              "phonetic": "/ˈiː pæl/",
+              "arabicHint": "صديق مراسلة إلكترونية",
+              "frenchHint": "Correspondant",
+              "exampleSentence": "This is my e-pal, Jack.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "💌"
+            },
+            {
+              "id": "4ap-w-algerian",
+              "word": "Algerian",
+              "phonetic": "/ælˈdʒɪəriən/",
+              "arabicHint": "جزائري",
+              "frenchHint": "Algérien",
+              "exampleSentence": "I am Algerian. I live in Algeria.",
+              "partOfSpeech": "adjective",
+              "visualEmoji": "🇩🇿"
+            },
+            {
+              "id": "4ap-w-english",
+              "word": "English",
+              "phonetic": "/ˈɪŋɡlɪʃ/",
+              "arabicHint": "إنجليزي",
+              "frenchHint": "Anglais",
+              "exampleSentence": "Is he French? No, he is English.",
+              "partOfSpeech": "adjective",
+              "visualEmoji": "🇬🇧"
+            },
+            {
+              "id": "4ap-w-country",
+              "word": "Country",
+              "phonetic": "/ˈkʌntri/",
+              "arabicHint": "بلد",
+              "frenchHint": "Pays",
+              "exampleSentence": "England is his country.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🌍"
+            },
+            {
+              "id": "4ap-w-language",
+              "word": "Language",
+              "phonetic": "/ˈlæŋɡwɪdʒ/",
+              "arabicHint": "لغة",
+              "frenchHint": "Langue",
+              "exampleSentence": "I speak two languages.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "💬"
+            }
+          ],
+          "grammarFocus": ["Is he French? No, he is English.", "He lives in England.", "Nationalities: -sh, -ch, -an, -ian, -ese"],
+          "communicativeFunctions": ["Talking about countries, nationalities, and languages"],
+          "phonicsFocus": {
+            "targetSounds": ["/ʃ/ vs /tʃ/"],
+            "examples": ["English / French", "shop / chair"],
+            "note": "Soft /ʃ/ in English versus sharp /tʃ/ in French."
+          },
+          "handwritingNote": "Write countries and nationalities with initial capital letters in cursive.",
+          "listeningScript": {
+            "title": "My E-Pal Jack",
+            "lines": [
+              { "speaker": "Amine", "text": "Look! This is my e-pal, Jack." },
+              { "speaker": "Omar", "text": "Is he French?" },
+              { "speaker": "Amine", "text": "No, he is English. He lives in England and speaks English." }
+            ]
+          },
+          "readingText": {
+            "title": "Friends Online",
+            "text": "Hello! I am Rania. I am Algerian and I speak Arabic. My e-pal is Emma. She is English. She lives in London, England. We write messages every week.",
+            "wordCount": 29
+          },
+          "comprehensionQuestions": [
+            {
+              "id": "4ap-s1-2-q1",
+              "skill": "specific_detail",
+              "promptEn": "What is Emma's nationality?",
+              "promptAr": "ما جنسية إيما؟",
+              "options": ["English", "French", "Algerian"],
+              "correctIndex": 0,
+              "explanationEn": "The text says: 'She is English.'"
+            }
+          ],
+          "practiceItems": [
+            {
+              "id": "4ap-s1-2-p1",
+              "kind": "gap_fill",
+              "promptEn": "He lives in England. He is ___.",
+              "promptAr": "ما هي الجنسية المناسبة؟",
+              "options": ["English", "Chinese", "Algerian"],
+              "correctAnswer": "English"
+            },
+            {
+              "id": "4ap-s1-2-p2",
+              "kind": "meaning",
+              "promptEn": "Which word ends with /tʃ/ like 'chair'?",
+              "promptAr": "أي كلمة تنتهي بالصوت /tʃ/؟",
+              "options": ["French", "English", "Spanish"],
+              "correctAnswer": "French"
+            }
+          ],
+          "tasks": ["Match countries and nationalities", "Complete an e-pal card"],
+          "formativeAssessment": "Fill in an e-pal form with Country, Nationality, and Language."
+        }
+      ]
+    },
+    {
+      "id": "4ap-seq-2",
+      "number": 2,
+      "titleEn": "School",
+      "titleAr": "المدرسة",
+      "titleFr": "L'école",
+      "theme": "School Facilities & Mapping",
+      "estimatedMinutes": 20,
+      "sections": [
+        {
+          "id": "4ap-seq-2-sec-1",
+          "titleEn": "School Facilities",
+          "titleAr": "مرافق المدرسة",
+          "titleFr": "Installations de l'école",
+          "focusSkills": ["listening", "speaking", "reading", "writing"],
+          "maxNewWords": 7,
+          "vocabulary": [
+            {
+              "id": "4ap-w-classroom",
+              "word": "Classroom",
+              "phonetic": "/ˈklɑːsruːm/",
+              "arabicHint": "قاعة الدرس",
+              "frenchHint": "Salle de classe",
+              "exampleSentence": "There are large classrooms.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🏫"
+            },
+            {
+              "id": "4ap-w-library",
+              "word": "Library",
+              "phonetic": "/ˈlaɪbrəri/",
+              "arabicHint": "مكتبة",
+              "frenchHint": "Bibliothèque",
+              "exampleSentence": "Is there a library? Yes, there is.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "📚"
+            },
+            {
+              "id": "4ap-w-canteen",
+              "word": "Canteen",
+              "phonetic": "/kænˈtiːn/",
+              "arabicHint": "مطعم مدرسي",
+              "frenchHint": "Cantine",
+              "exampleSentence": "We eat lunch in the canteen.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🍽️"
+            },
+            {
+              "id": "4ap-w-schoolyard",
+              "word": "Schoolyard",
+              "phonetic": "/ˈskuːljɑːd/",
+              "arabicHint": "ساحة المدرسة",
+              "frenchHint": "Cour d'école",
+              "exampleSentence": "There are trees in the schoolyard.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🌳"
+            },
+            {
+              "id": "4ap-w-staffroom",
+              "word": "Staffroom",
+              "phonetic": "/ˈstɑːfruːm/",
+              "arabicHint": "قاعة الأساتذة",
+              "frenchHint": "Salle des profs",
+              "exampleSentence": "Teachers meet in the staffroom.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🧑‍🏫"
+            },
+            {
+              "id": "4ap-w-beautiful",
+              "word": "Beautiful / Large",
+              "phonetic": "/ˈbjuːtɪfl/",
+              "arabicHint": "جميل / واسع",
+              "frenchHint": "Beau / Grand",
+              "exampleSentence": "My school has beautiful flowers.",
+              "partOfSpeech": "adjective",
+              "visualEmoji": "🌸"
+            }
+          ],
+          "grammarFocus": ["Is this your school? Yes, it is.", "Is there a library? Yes, there is.", "There are large classrooms."],
+          "communicativeFunctions": ["Describing school facilities", "Using size adjectives (big, small, large, nice)"],
+          "phonicsFocus": {
+            "targetSounds": ["/ʊ/ vs /u:/"],
+            "examples": ["book / school", "look / room"],
+            "note": "Short /ʊ/ in book versus long /u:/ in school."
+          },
+          "handwritingNote": "Write facility names neatly in joined script.",
+          "listeningScript": {
+            "title": "Tour of Our School",
+            "lines": [
+              { "speaker": "Visitor", "text": "Is this your school?" },
+              { "speaker": "Sami", "text": "Yes! It is big and clean. There are ten large classrooms and a schoolyard with trees and flowers." },
+              { "speaker": "Visitor", "text": "Is there a library?" },
+              { "speaker": "Sami", "text": "Yes, there is! We also have a canteen and water taps." }
+            ]
+          },
+          "readingText": {
+            "title": "My Nice School",
+            "text": "My school is very nice. There are large classrooms, a staffroom, a canteen and a library. In the schoolyard, there are green trees, grass and beautiful flowers.",
+            "wordCount": 28
+          },
+          "comprehensionQuestions": [
+            {
+              "id": "4ap-s2-1-q1",
+              "skill": "specific_detail",
+              "promptEn": "What is in the schoolyard?",
+              "promptAr": "ماذا يوجد في ساحة المدرسة؟",
+              "options": ["Trees, grass and flowers", "Beds and sofas", "Cars"],
+              "correctIndex": 0,
+              "explanationEn": "The text mentions green trees, grass, and beautiful flowers."
+            }
+          ],
+          "practiceItems": [
+            {
+              "id": "4ap-s2-1-p1",
+              "kind": "gap_fill",
+              "promptEn": "Is there a library? Yes, ___.",
+              "promptAr": "أكمل الإجابة:",
+              "options": ["there is", "there are", "it has"],
+              "correctAnswer": "there is"
+            },
+            {
+              "id": "4ap-s2-1-p2",
+              "kind": "meaning",
+              "promptEn": "Which word has the long /u:/ sound like 'school'?",
+              "promptAr": "أي كلمة تحوي الصوت الطويل /u:/ مثل school؟",
+              "options": ["room", "book", "good"],
+              "correctAnswer": "room"
+            }
+          ],
+          "tasks": ["Label a school map", "Sort /ʊ/ vs /u:/ words"],
+          "formativeAssessment": "Name 4 facilities in your school."
+        },
+        {
+          "id": "4ap-seq-2-sec-2",
+          "titleEn": "Mapping & Locating",
+          "titleAr": "تحديد مواقع المرافق",
+          "titleFr": "Se repérer dans l'école",
+          "focusSkills": ["listening", "speaking", "reading", "writing"],
+          "maxNewWords": 6,
+          "vocabulary": [
+            {
+              "id": "4ap-w-onleft",
+              "word": "On the left",
+              "phonetic": "/ɒn ðə left/",
+              "arabicHint": "على اليسار",
+              "frenchHint": "À gauche",
+              "exampleSentence": "The library is on the left.",
+              "partOfSpeech": "expression",
+              "visualEmoji": "⬅️"
+            },
+            {
+              "id": "4ap-w-onright",
+              "word": "On the right",
+              "phonetic": "/ɒn ðə raɪt/",
+              "arabicHint": "على اليمين",
+              "frenchHint": "À droite",
+              "exampleSentence": "The canteen is on the right.",
+              "partOfSpeech": "expression",
+              "visualEmoji": "➡️"
+            },
+            {
+              "id": "4ap-w-infront",
+              "word": "In front of",
+              "phonetic": "/ɪn frʌnt əv/",
+              "arabicHint": "أمام",
+              "frenchHint": "Devant",
+              "exampleSentence": "The staffroom is in front of the library.",
+              "partOfSpeech": "expression",
+              "visualEmoji": "⬆️"
+            },
+            {
+              "id": "4ap-w-behind",
+              "word": "Behind",
+              "phonetic": "/bɪˈhaɪnd/",
+              "arabicHint": "خلف",
+              "frenchHint": "Derrière",
+              "exampleSentence": "The garden is behind the classrooms.",
+              "partOfSpeech": "expression",
+              "visualEmoji": "⬇️"
+            },
+            {
+              "id": "4ap-w-please",
+              "word": "Please",
+              "phonetic": "/pliːz/",
+              "arabicHint": "من فضلك",
+              "frenchHint": "S'il vous plaît",
+              "exampleSentence": "Where is the staffroom, please?",
+              "partOfSpeech": "expression",
+              "visualEmoji": "🙏"
+            }
+          ],
+          "grammarFocus": ["Where is the staffroom, please?", "It's in front of the library, on the left."],
+          "communicativeFunctions": ["Asking politely for locations inside school", "Giving simple directions"],
+          "phonicsFocus": {
+            "targetSounds": ["/ð/ spelt 'th'"],
+            "examples": ["this", "the", "father", "mother"],
+            "note": "Voiced /ð/ sound with gentle tongue tip between teeth."
+          },
+          "handwritingNote": "Write short location sentences accurately from left to right.",
+          "listeningScript": {
+            "title": "Finding the Staffroom",
+            "lines": [
+              { "speaker": "New Pupil", "text": "Excuse me, where is the staffroom please?" },
+              { "speaker": "Sami", "text": "It is in front of the library, on the left." },
+              { "speaker": "New Pupil", "text": "Thank you!" }
+            ]
+          },
+          "readingText": {
+            "title": "Our School Map",
+            "text": "Enter the schoolyard. On the left, there is the library. The staffroom is in front of the library. On the right, there is the canteen. The toilets are behind the schoolyard.",
+            "wordCount": 31
+          },
+          "comprehensionQuestions": [
+            {
+              "id": "4ap-s2-2-q1",
+              "skill": "specific_detail",
+              "promptEn": "Where is the canteen?",
+              "promptAr": "أين يقع المطعم المدرسي؟",
+              "options": ["On the right", "On the left", "Behind the library"],
+              "correctIndex": 0,
+              "explanationEn": "The map text says: 'On the right, there is the canteen.'"
+            }
+          ],
+          "practiceItems": [
+            {
+              "id": "4ap-s2-2-p1",
+              "kind": "word_order",
+              "promptEn": "Order: is / The library / the left / on.",
+              "promptAr": "رتّب الكلمات:",
+              "options": ["The library is on the left.", "On the left is library the.", "Is on the left library."],
+              "correctAnswer": "The library is on the left."
+            },
+            {
+              "id": "4ap-s2-2-p2",
+              "kind": "meaning",
+              "promptEn": "Which word has the /ð/ sound like 'mother'?",
+              "promptAr": "أي كلمة تحوي نفس صوت th في mother؟",
+              "options": ["this", "three", "thanks"],
+              "correctAnswer": "this"
+            }
+          ],
+          "tasks": ["Follow map cues (left, right, in front of, behind)", "Play Word Jumble Race"],
+          "formativeAssessment": "Pause 1 check: guide a visitor to the library or canteen."
+        }
+      ]
+    },
+    {
+      "id": "4ap-seq-3",
+      "number": 3,
+      "titleEn": "Fun Time & Games",
+      "titleAr": "وقت المرح والألعاب",
+      "titleFr": "Loisirs et jeux",
+      "theme": "Fun Activities & Games",
+      "estimatedMinutes": 20,
+      "sections": [
+        {
+          "id": "4ap-seq-3-sec-1",
+          "titleEn": "Fun Time & Seasons",
+          "titleAr": "وقت المرح والفصول",
+          "titleFr": "Loisirs et saisons",
+          "focusSkills": ["listening", "speaking", "reading", "writing"],
+          "maxNewWords": 6,
+          "vocabulary": [
+            {
+              "id": "4ap-w-weekend",
+              "word": "Weekend",
+              "phonetic": "/ˌwiːkˈend/",
+              "arabicHint": "نهاية الأسبوع",
+              "frenchHint": "Week-end",
+              "exampleSentence": "On weekends, I feel happy and excited.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🌤️"
+            },
+            {
+              "id": "4ap-w-spring",
+              "word": "Spring",
+              "phonetic": "/sprɪŋ/",
+              "arabicHint": "الربيع",
+              "frenchHint": "Printemps",
+              "exampleSentence": "In spring, we play outside.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🌷"
+            },
+            {
+              "id": "4ap-w-summer",
+              "word": "Summer",
+              "phonetic": "/ˈsʌmə/",
+              "arabicHint": "الصيف",
+              "frenchHint": "Été",
+              "exampleSentence": "In summer, it is warm.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "☀️"
+            },
+            {
+              "id": "4ap-w-prefer",
+              "word": "Prefer",
+              "phonetic": "/prɪˈfɜː/",
+              "arabicHint": "يفضّل",
+              "frenchHint": "Préférer",
+              "exampleSentence": "I prefer to play cord skipping.",
+              "partOfSpeech": "verb",
+              "visualEmoji": "⭐"
+            },
+            {
+              "id": "4ap-w-excited",
+              "word": "Excited",
+              "phonetic": "/ɪkˈsaɪtɪd/",
+              "arabicHint": "متحمس",
+              "frenchHint": "Enthousiaste",
+              "exampleSentence": "I am excited to play outside!",
+              "partOfSpeech": "adjective",
+              "visualEmoji": "🤩"
+            }
+          ],
+          "grammarFocus": ["Do you like playing hide and seek in the yard?", "No, I prefer to play cord skipping."],
+          "communicativeFunctions": ["Talking about indoor & outdoor fun activities and seasons"],
+          "phonicsFocus": {
+            "targetSounds": ["/ɔː/ sound"],
+            "examples": ["ball", "small", "morning", "autumn"],
+            "note": "Long /ɔː/ sound in ball and small."
+          },
+          "handwritingNote": "Write the four seasons neatly.",
+          "listeningScript": {
+            "title": "In the Yard",
+            "lines": [
+              { "speaker": "Amira", "text": "Do you like playing hide and seek in the yard?" },
+              { "speaker": "Nour", "text": "No, I prefer to play cord skipping. Look! I am excited!" }
+            ]
+          },
+          "readingText": {
+            "title": "Fun Seasons",
+            "text": "In spring and summer, I love outdoor fun in the yard. In autumn and winter, I stay inside and play with my sister. I always feel happy on weekends.",
+            "wordCount": 29
+          },
+          "comprehensionQuestions": [
+            {
+              "id": "4ap-s3-1-q1",
+              "skill": "specific_detail",
+              "promptEn": "When does the child play outside in the yard?",
+              "promptAr": "متى يلعب الطفل في الساحة بالخارج؟",
+              "options": ["In spring and summer", "Only in winter", "Never"],
+              "correctIndex": 0,
+              "explanationEn": "The text says: 'In spring and summer, I love outdoor fun in the yard.'"
+            }
+          ],
+          "practiceItems": [
+            {
+              "id": "4ap-s3-1-p1",
+              "kind": "gap_fill",
+              "promptEn": "Do you like playing football? No, I ___ to play chess.",
+              "promptAr": "أكمل الجملة:",
+              "options": ["prefer", "am", "have"],
+              "correctAnswer": "prefer"
+            }
+          ],
+          "tasks": ["Sort indoor vs outdoor fun", "Listen for /ɔː/ words"],
+          "formativeAssessment": "Ask a friend what they prefer to play."
+        },
+        {
+          "id": "4ap-seq-3-sec-2",
+          "titleEn": "Games We Play",
+          "titleAr": "الألعاب التي نلعبها",
+          "titleFr": "Les jeux",
+          "focusSkills": ["listening", "speaking", "reading", "writing"],
+          "maxNewWords": 6,
+          "vocabulary": [
+            {
+              "id": "4ap-w-hideandseek",
+              "word": "Hide and seek",
+              "phonetic": "/haɪd ənd siːk/",
+              "arabicHint": "لعبة الغميضة",
+              "frenchHint": "Cache-cache",
+              "exampleSentence": "We play hide and seek in the garden.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🙈"
+            },
+            {
+              "id": "4ap-w-cordskipping",
+              "word": "Cord skipping",
+              "phonetic": "/kɔːd ˈskɪpɪŋ/",
+              "arabicHint": "القفز بالحبل",
+              "frenchHint": "Corde à sauter",
+              "exampleSentence": "Cord skipping is a fun physical game.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🪢"
+            },
+            {
+              "id": "4ap-w-boardgames",
+              "word": "Board games",
+              "phonetic": "/bɔːd ɡeɪmz/",
+              "arabicHint": "ألعاب لوحية",
+              "frenchHint": "Jeux de société",
+              "exampleSentence": "On weekends, I play board games.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🎲"
+            },
+            {
+              "id": "4ap-w-cardgames",
+              "word": "Card games",
+              "phonetic": "/kɑːd ɡeɪmz/",
+              "arabicHint": "ألعاب البطاقات",
+              "frenchHint": "Jeux de cartes",
+              "exampleSentence": "My favourite indoor game is card games.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🃏"
+            },
+            {
+              "id": "4ap-w-team",
+              "word": "Team",
+              "phonetic": "/tiːm/",
+              "arabicHint": "فريق",
+              "frenchHint": "Équipe",
+              "exampleSentence": "Football is a team game.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🤝"
+            }
+          ],
+          "grammarFocus": ["On weekends, I play...", "My favourite game is..."],
+          "communicativeFunctions": ["Classifying games (individual, team, physical, mental, digital)"],
+          "phonicsFocus": {
+            "targetSounds": ["/ɑː/ sound"],
+            "examples": ["card", "yard", "park", "car"],
+            "note": "Long /ɑː/ sound spelt 'ar'."
+          },
+          "handwritingNote": "Write two game names in a short form.",
+          "listeningScript": {
+            "title": "Weekend Games",
+            "lines": [
+              { "speaker": "Karim", "text": "What is your favourite game?" },
+              { "speaker": "Sonia", "text": "My favourite game is cord skipping. On weekends, I also play board games with my family." }
+            ]
+          },
+          "readingText": {
+            "title": "My Favourite Game",
+            "text": "On weekends, I play in the yard with my friends. We play hide and seek or football. In the evening, my favourite game is a board game with my father.",
+            "wordCount": 30
+          },
+          "comprehensionQuestions": [
+            {
+              "id": "4ap-s3-2-q1",
+              "skill": "specific_detail",
+              "promptEn": "What does the child play in the evening?",
+              "promptAr": "ماذا يلعب الطفل في المساء؟",
+              "options": ["A board game", "Cord skipping", "Water balloon fight"],
+              "correctIndex": 0,
+              "explanationEn": "The text says: 'my favourite game is a board game with my father.'"
+            }
+          ],
+          "practiceItems": [
+            {
+              "id": "4ap-s3-2-p1",
+              "kind": "meaning",
+              "promptEn": "Which word has the /ɑː/ sound like 'yard'?",
+              "promptAr": "أي كلمة تحوي الصوت /ɑː/ مثل yard؟",
+              "options": ["card", "ball", "hide"],
+              "correctAnswer": "card"
+            }
+          ],
+          "tasks": ["Sort physical vs mental games", "Say your favourite weekend game"],
+          "formativeAssessment": "Tell a partner what game you play on weekends."
+        }
+      ]
+    },
+    {
+      "id": "4ap-seq-4",
+      "number": 4,
+      "titleEn": "Food & Health",
+      "titleAr": "الغذاء والصحة",
+      "titleFr": "Alimentation et santé",
+      "theme": "Healthy Food & Staying Healthy",
+      "estimatedMinutes": 20,
+      "sections": [
+        {
+          "id": "4ap-seq-4-sec-1",
+          "titleEn": "Healthy Food",
+          "titleAr": "الغذاء الصحي",
+          "titleFr": "Alimentation saine",
+          "focusSkills": ["listening", "speaking", "reading", "writing"],
+          "maxNewWords": 7,
+          "vocabulary": [
+            {
+              "id": "4ap-w-bread",
+              "word": "Bread & Cereals",
+              "phonetic": "/bred/",
+              "arabicHint": "الخبز والحبوب",
+              "frenchHint": "Pain et céréales",
+              "exampleSentence": "Bread gives us energy.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🥖"
+            },
+            {
+              "id": "4ap-w-vegetables",
+              "word": "Vegetables",
+              "phonetic": "/ˈvedʒtəblz/",
+              "arabicHint": "خضروات",
+              "frenchHint": "Légumes",
+              "exampleSentence": "Tomatoes and potatoes are vegetables.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🥕"
+            },
+            {
+              "id": "4ap-w-fruit",
+              "word": "Fruit",
+              "phonetic": "/fruːt/",
+              "arabicHint": "فواكه",
+              "frenchHint": "Fruits",
+              "exampleSentence": "Oranges, apples and bananas are healthy fruit.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🍊"
+            },
+            {
+              "id": "4ap-w-fish",
+              "word": "Fish & Meat",
+              "phonetic": "/fɪʃ/",
+              "arabicHint": "سمك ولحم",
+              "frenchHint": "Poisson et viande",
+              "exampleSentence": "We are having soup and fish for lunch.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🐟"
+            },
+            {
+              "id": "4ap-w-milk",
+              "word": "Milk & Dairy",
+              "phonetic": "/mɪlk/",
+              "arabicHint": "حليب ومشتقاته",
+              "frenchHint": "Lait et produits laitiers",
+              "exampleSentence": "Drink milk and water every day.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🥛"
+            },
+            {
+              "id": "4ap-w-healthy",
+              "word": "Healthy",
+              "phonetic": "/ˈhelθi/",
+              "arabicHint": "صحي",
+              "frenchHint": "Sain",
+              "exampleSentence": "Fresh orange juice is healthy. Fries are not healthy!",
+              "partOfSpeech": "adjective",
+              "visualEmoji": "💚"
+            }
+          ],
+          "grammarFocus": ["What's for lunch? We are having soup, fish and fresh orange juice.", "It's healthy! / It's not healthy!"],
+          "communicativeFunctions": ["Talking about meals and distinguishing healthy vs unhealthy food"],
+          "phonicsFocus": {
+            "targetSounds": ["/ə/ vs /ɜː/"],
+            "examples": ["banana / burger", "teacher / bird"],
+            "note": "Light unstressed /ə/ vs stressed /ɜː/."
+          },
+          "handwritingNote": "Complete a healthy lunch menu list.",
+          "listeningScript": {
+            "title": "What's for Lunch?",
+            "lines": [
+              { "speaker": "Child", "text": "Mum, what is for lunch?" },
+              { "speaker": "Mum", "text": "We are having vegetable soup, fish, bread and fresh orange juice." },
+              { "speaker": "Child", "text": "Yum! That is healthy food!" }
+            ]
+          },
+          "readingText": {
+            "title": "Healthy Plate",
+            "text": "Today for lunch, we are having soup, fish, tomato salad and bananas. We drink water or fresh orange juice. Burgers and fries are not healthy every day.",
+            "wordCount": 27
+          },
+          "comprehensionQuestions": [
+            {
+              "id": "4ap-s4-1-q1",
+              "skill": "specific_detail",
+              "promptEn": "Which drink is healthy in the text?",
+              "promptAr": "أي مشروب صحي مذكور في النص؟",
+              "options": ["Water and fresh orange juice", "Soda", "Coffee"],
+              "correctIndex": 0,
+              "explanationEn": "The text says: 'We drink water or fresh orange juice.'"
+            }
+          ],
+          "practiceItems": [
+            {
+              "id": "4ap-s4-1-p1",
+              "kind": "gap_fill",
+              "promptEn": "Fresh fruit and vegetables ___ healthy.",
+              "promptAr": "اختر الفعل المناسب:",
+              "options": ["are", "is", "has"],
+              "correctAnswer": "are"
+            }
+          ],
+          "tasks": ["Sort healthy vs unhealthy foods", "Plan a healthy lunch"],
+          "formativeAssessment": "Name 3 healthy foods and 1 unhealthy food."
+        },
+        {
+          "id": "4ap-seq-4-sec-2",
+          "titleEn": "Body Parts & Health",
+          "titleAr": "الجسم والصحة",
+          "titleFr": "Corps et santé",
+          "focusSkills": ["listening", "speaking", "reading", "writing"],
+          "maxNewWords": 6,
+          "vocabulary": [
+            {
+              "id": "4ap-w-head",
+              "word": "Head & Shoulders",
+              "phonetic": "/hed/",
+              "arabicHint": "رأس وأكتاف",
+              "frenchHint": "Tête et épaules",
+              "exampleSentence": "Touch your head and shoulders.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🙆"
+            },
+            {
+              "id": "4ap-w-knees",
+              "word": "Knees & Toes",
+              "phonetic": "/niːz/",
+              "arabicHint": "ركبتان وأصابع القدم",
+              "frenchHint": "Genoux et orteils",
+              "exampleSentence": "Bend your knees and touch your toes.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🦵"
+            },
+            {
+              "id": "4ap-w-toothache",
+              "word": "Toothache",
+              "phonetic": "/ˈtuːθeɪk/",
+              "arabicHint": "ألم الأسنان",
+              "frenchHint": "Mal aux dents",
+              "exampleSentence": "I have a terrible toothache.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🦷"
+            },
+            {
+              "id": "4ap-w-headache",
+              "word": "Headache",
+              "phonetic": "/ˈhedeɪk/",
+              "arabicHint": "صداع",
+              "frenchHint": "Mal de tête",
+              "exampleSentence": "She has got a headache.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🤕"
+            },
+            {
+              "id": "4ap-w-stomachache",
+              "word": "Stomachache",
+              "phonetic": "/ˈstʌməkeɪk/",
+              "arabicHint": "ألم المعدة",
+              "frenchHint": "Mal au ventre",
+              "exampleSentence": "Don't eat too many sweets or you get a stomachache.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🤢"
+            },
+            {
+              "id": "4ap-w-brush",
+              "word": "Brush your teeth",
+              "phonetic": "/brʌʃ/",
+              "arabicHint": "نظّف أسنانك بالفرشاة",
+              "frenchHint": "Se brosser les dents",
+              "exampleSentence": "Brush your teeth after each meal!",
+              "partOfSpeech": "expression",
+              "visualEmoji": "🪥"
+            }
+          ],
+          "grammarFocus": ["I have a terrible toothache.", "Brush your teeth after each meal, and stop eating sweets."],
+          "communicativeFunctions": ["Saying how you feel", "Giving simple healthy advice"],
+          "phonicsFocus": {
+            "targetSounds": ["/θ/ spelt 'th'"],
+            "examples": ["tooth", "mouth", "healthy", "three"],
+            "note": "Soft unvoiced /θ/ in tooth and healthy."
+          },
+          "handwritingNote": "Write simple health tips neatly.",
+          "listeningScript": {
+            "title": "At the Dentist",
+            "lines": [
+              { "speaker": "Dentist", "text": "What is the matter, Sami?" },
+              { "speaker": "Sami", "text": "I have a terrible toothache." },
+              { "speaker": "Dentist", "text": "Brush your teeth after each meal, and stop eating sweets!" }
+            ]
+          },
+          "readingText": {
+            "title": "Stay Healthy",
+            "text": "My sister has a toothache because she eats many sweets. The doctor tells her: brush your teeth after each meal, drink water and eat apples.",
+            "wordCount": 25
+          },
+          "comprehensionQuestions": [
+            {
+              "id": "4ap-s4-2-q1",
+              "skill": "specific_detail",
+              "promptEn": "What advice does the doctor give?",
+              "promptAr": "ما نصيحة الطبيب؟",
+              "options": ["Brush your teeth after each meal", "Eat more sweets", "Drink soda"],
+              "correctIndex": 0,
+              "explanationEn": "The doctor says: 'brush your teeth after each meal'."
+            }
+          ],
+          "practiceItems": [
+            {
+              "id": "4ap-s4-2-p1",
+              "kind": "meaning",
+              "promptEn": "Which word has the /θ/ sound like 'tooth'?",
+              "promptAr": "أي كلمة تحوي الصوت /θ/ مثل tooth؟",
+              "options": ["healthy", "this", "father"],
+              "correctAnswer": "healthy"
+            }
+          ],
+          "tasks": ["Sing Head, Shoulders, Knees and Toes", "Match health advice to aches"],
+          "formativeAssessment": "Pause 2 check: give one healthy tip for a toothache."
+        }
+      ]
+    },
+    {
+      "id": "4ap-seq-5",
+      "number": 5,
+      "titleEn": "Animals",
+      "titleAr": "الحيوانات",
+      "titleFr": "Les animaux",
+      "theme": "Farm & Zoo Animals",
+      "estimatedMinutes": 20,
+      "sections": [
+        {
+          "id": "4ap-seq-5-sec-1",
+          "titleEn": "Farm Animals",
+          "titleAr": "حيوانات المزرعة",
+          "titleFr": "Animaux de la ferme",
+          "focusSkills": ["listening", "speaking", "reading", "writing"],
+          "maxNewWords": 7,
+          "vocabulary": [
+            {
+              "id": "4ap-w-cow",
+              "word": "Cow",
+              "phonetic": "/kaʊ/",
+              "arabicHint": "بقرة",
+              "frenchHint": "Vache",
+              "exampleSentence": "Cows eat grass.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🐄"
+            },
+            {
+              "id": "4ap-w-sheep",
+              "word": "Sheep & Goat",
+              "phonetic": "/ʃiːp/",
+              "arabicHint": "خروف وماعز",
+              "frenchHint": "Mouton et chèvre",
+              "exampleSentence": "Sheep and goats live on the farm.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🐑"
+            },
+            {
+              "id": "4ap-w-chicken",
+              "word": "Chicken & Duck",
+              "phonetic": "/ˈtʃɪkɪn/",
+              "arabicHint": "دجاجة وبطة",
+              "frenchHint": "Poulet et canard",
+              "exampleSentence": "Chickens eat seeds and grains.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🐔"
+            },
+            {
+              "id": "4ap-w-horse",
+              "word": "Horse & Donkey",
+              "phonetic": "/hɔːs/",
+              "arabicHint": "حصان وحمار",
+              "frenchHint": "Cheval et âne",
+              "exampleSentence": "The horse runs fast.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🐎"
+            },
+            {
+              "id": "4ap-w-rabbit",
+              "word": "Rabbit",
+              "phonetic": "/ˈræbɪt/",
+              "arabicHint": "أرنب",
+              "frenchHint": "Lapin",
+              "exampleSentence": "The white rabbit has long ears.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🐇"
+            },
+            {
+              "id": "4ap-w-grass",
+              "word": "Grass & Grains",
+              "phonetic": "/ɡrɑːs/",
+              "arabicHint": "عشب وحبوب",
+              "frenchHint": "Herbe et graines",
+              "exampleSentence": "Do chickens eat grass? No, they eat grains.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🌾"
+            }
+          ],
+          "grammarFocus": ["Do they eat grass? No, they eat grains.", "Farm animal body parts (fur, horns, beak, feather)"],
+          "communicativeFunctions": ["Naming farm animals and what they eat"],
+          "phonicsFocus": {
+            "targetSounds": ["Phonics review (/ʃ/, /tʃ/, /ɔː/)"],
+            "examples": ["sheep", "chicken", "horse", "horns"],
+            "note": "Review /ʃ/ (sheep) and /tʃ/ (chicken)."
+          },
+          "handwritingNote": "Write animal names and food on a farm chart.",
+          "listeningScript": {
+            "title": "Grandfather's Farm",
+            "lines": [
+              { "speaker": "Lina", "text": "Grandfather, what animals live on your farm?" },
+              { "speaker": "Grandfather", "text": "We have cows, sheep, horses and chickens." },
+              { "speaker": "Lina", "text": "Do chickens eat grass?" },
+              { "speaker": "Grandfather", "text": "No, they eat grains and seeds!" }
+            ]
+          },
+          "readingText": {
+            "title": "A Day on the Farm",
+            "text": "On my grandfather's farm, there are cows, sheep, goats and ducks. Cows have horns and eat green grass. Chickens have beaks and feathers, and they eat grains.",
+            "wordCount": 28
+          },
+          "comprehensionQuestions": [
+            {
+              "id": "4ap-s5-1-q1",
+              "skill": "specific_detail",
+              "promptEn": "What do chickens eat?",
+              "promptAr": "ماذا يأكل الدجاج؟",
+              "options": ["Grains", "Fish", "Bread"],
+              "correctIndex": 0,
+              "explanationEn": "The text says: 'they eat grains'."
+            }
+          ],
+          "practiceItems": [
+            {
+              "id": "4ap-s5-1-p1",
+              "kind": "gap_fill",
+              "promptEn": "___ cows eat grass? Yes, they do.",
+              "promptAr": "اختر أداة السؤال:",
+              "options": ["Do", "Does", "Is"],
+              "correctAnswer": "Do"
+            }
+          ],
+          "tasks": ["Match farm animals to their food", "Build your Mini Dictionary"],
+          "formativeAssessment": "Name 4 farm animals and what they eat."
+        },
+        {
+          "id": "4ap-seq-5-sec-2",
+          "titleEn": "Zoo Animals",
+          "titleAr": "حيوانات حديقة الحيوان",
+          "titleFr": "Animaux du zoo",
+          "focusSkills": ["listening", "speaking", "reading", "writing"],
+          "maxNewWords": 7,
+          "vocabulary": [
+            {
+              "id": "4ap-w-lion",
+              "word": "Lion & Tiger",
+              "phonetic": "/ˈlaɪən/",
+              "arabicHint": "أسد ونمر",
+              "frenchHint": "Lion et tigre",
+              "exampleSentence": "The lion is strong and rapid.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🦁"
+            },
+            {
+              "id": "4ap-w-elephant",
+              "word": "Elephant",
+              "phonetic": "/ˈelɪfənt/",
+              "arabicHint": "فيل",
+              "frenchHint": "Éléphant",
+              "exampleSentence": "The elephant is very large.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🐘"
+            },
+            {
+              "id": "4ap-w-giraffe",
+              "word": "Giraffe",
+              "phonetic": "/dʒəˈrɑːf/",
+              "arabicHint": "زرافة",
+              "frenchHint": "Girafe",
+              "exampleSentence": "The giraffe is very tall.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🦒"
+            },
+            {
+              "id": "4ap-w-zebra",
+              "word": "Zebra",
+              "phonetic": "/ˈzebrə/",
+              "arabicHint": "حمار وحشي",
+              "frenchHint": "Zèbre",
+              "exampleSentence": "The zebra is black and white.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🦓"
+            },
+            {
+              "id": "4ap-w-panda",
+              "word": "Panda",
+              "phonetic": "/ˈpændə/",
+              "arabicHint": "باندا",
+              "frenchHint": "Panda",
+              "exampleSentence": "The panda lives in China.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🐼"
+            },
+            {
+              "id": "4ap-w-snake",
+              "word": "Snake & Deer",
+              "phonetic": "/sneɪk/",
+              "arabicHint": "ثعبان وغزال",
+              "frenchHint": "Serpent et cerf",
+              "exampleSentence": "The snake is long. The deer is fast.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🐍"
+            }
+          ],
+          "grammarFocus": ["Adjectives: beautiful, rapid/fast, large, big, small, tall", "Animal habitats & countries"],
+          "communicativeFunctions": ["Describing zoo animals by size, speed, and color"],
+          "phonicsFocus": {
+            "targetSounds": ["Key Stage 1 phonics recap"],
+            "examples": ["tall", "fast", "snake", "zoo"],
+            "note": "Clear initial sounds and vowel length."
+          },
+          "handwritingNote": "Complete an Animal Fact Form: Name, Size, Color, Food.",
+          "listeningScript": {
+            "title": "At the Zoo",
+            "lines": [
+              { "speaker": "Amine", "text": "Look at the giraffe! It is so tall!" },
+              { "speaker": "Lina", "text": "And look at the zebra next to the lion. It is rapid and beautiful." }
+            ]
+          },
+          "readingText": {
+            "title": "Amazing Zoo Animals",
+            "text": "At the zoo, we see many wild animals. The elephant is big and grey. The giraffe is tall. The zebra is black and white, and the tiger is very fast.",
+            "wordCount": 30
+          },
+          "comprehensionQuestions": [
+            {
+              "id": "4ap-s5-2-q1",
+              "skill": "specific_detail",
+              "promptEn": "Which animal is very tall?",
+              "promptAr": "أي حيوان طويل جداً؟",
+              "options": ["The giraffe", "The elephant", "The snake"],
+              "correctIndex": 0,
+              "explanationEn": "The text says: 'The giraffe is tall.'"
+            }
+          ],
+          "practiceItems": [
+            {
+              "id": "4ap-s5-2-p1",
+              "kind": "word_order",
+              "promptEn": "Order: is / The giraffe / tall / very.",
+              "promptAr": "رتّب الكلمات:",
+              "options": ["The giraffe is very tall.", "Very tall is the giraffe.", "Giraffe the very is tall."],
+              "correctAnswer": "The giraffe is very tall."
+            }
+          ],
+          "tasks": ["Describe 3 zoo animals", "Complete the Mini Dictionary project"],
+          "formativeAssessment": "Pause 3 final check: fill in an animal fact card and describe it orally."
+        }
+      ]
+    }
+  ]
+}

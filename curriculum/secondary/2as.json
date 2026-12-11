@@ -1,0 +1,664 @@
+{
+  "levelId": "2as",
+  "cycle": "secondary",
+  "code": "2AS",
+  "cefrRange": "B1",
+  "examAlignment": "Secondary Pre-BAC",
+  "officialSyllabusPlaceholder": {
+    "status": "PLACEHOLDER_FOR_OFFICIAL_MEN_SYLLABUS",
+    "pasteOfficialSyllabusHere": "[OFFICIAL SYLLABUS PLACEHOLDER - 2AS] Paste the official Algerian Ministry of National Education 2nd Year Secondary English curriculum sequences and stream-specific competencies here.",
+    "targetCompetenciesPlaceholder": [
+      "PASTE_2AS_INTERACTION_COMPETENCY_HERE",
+      "PASTE_2AS_INTERPRETATION_COMPETENCY_HERE",
+      "PASTE_2AS_PRODUCTION_COMPETENCY_HERE"
+    ],
+    "officialReferenceNote": "Expanded practice sequences preserving official syllabus placeholder."
+  },
+  "sequences": [
+    {
+      "id": "2as-seq-1",
+      "number": 1,
+      "titleEn": "Signs of the Time: Lifestyle & Social Change",
+      "titleAr": "ملامح العصر: تغير أنماط الحياة",
+      "titleFr": "Signes du temps : modes de vie",
+      "theme": "Contrastive Essays & Societal Evolution",
+      "estimatedMinutes": 30,
+      "sections": [
+        {
+          "id": "2as-seq-1-sec-1",
+          "titleEn": "Changing Habits and Work-Life Balance",
+          "titleAr": "تغير العادات والتوازن بين العمل والحياة",
+          "titleFr": "Évolution des habitudes et équilibre",
+          "focusSkills": ["listening", "speaking", "reading", "writing"],
+          "maxNewWords": 5,
+          "vocabulary": [
+            {
+              "id": "2as-w-lifestyles",
+              "word": "Lifestyle",
+              "phonetic": "/ˈlaɪfstaɪl/",
+              "arabicHint": "نمط الحياة",
+              "frenchHint": "Mode de vie",
+              "exampleSentence": "Urban lifestyle differs from rural.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "2as-w-contrast",
+              "word": "Contrast",
+              "phonetic": "/ˈkɒntrɑːst/",
+              "arabicHint": "تباين / مقارنة",
+              "frenchHint": "Contraste",
+              "exampleSentence": "Notice the contrast between generations.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "2as-w-commute",
+              "word": "Commute",
+              "phonetic": "/kəˈmjuːt/",
+              "arabicHint": "تنقل يومي للعمل",
+              "frenchHint": "Trajet quotidien",
+              "exampleSentence": "Trains shorten the morning commute.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "2as-w-remote",
+              "word": "Remote",
+              "phonetic": "/rɪˈməʊt/",
+              "arabicHint": "عن بُعد",
+              "frenchHint": "À distance",
+              "exampleSentence": "Remote learning connects rural students.",
+              "partOfSpeech": "adjective"
+            },
+            {
+              "id": "2as-w-adapt",
+              "word": "Adapt",
+              "phonetic": "/əˈdæpt/",
+              "arabicHint": "يتكيّف",
+              "frenchHint": "S'adapter",
+              "exampleSentence": "Families adapt smoothly to innovation.",
+              "partOfSpeech": "verb"
+            }
+          ],
+          "grammarFocus": ["Contrastive linkers (Although, Even though, Despite)", "Used to vs Be used to + V-ing"],
+          "communicativeFunctions": ["Comparing generational habits", "Writing balanced thesis statements"],
+          "learningSituations": [
+            {
+              "id": "2as-s1-sit-1",
+              "type": "initial",
+              "titleEn": "Compare & Contrast Paragraph",
+              "titleAr": "فقرة مقارنة وتباين",
+              "objectiveEn": "Write a structured contrast paragraph using 'Although' and 'Despite'.",
+              "promptEn": "Contrast communication habits 30 years ago with modern digital life."
+            }
+          ],
+          "tasks": ["Rewrite sentences shifting Although -> Despite", "Draft a topic sentence"],
+          "formativeAssessment": "Structured contrast essay intro.",
+          "listeningScript": {
+            "title": "Generational Shift",
+            "lines": [
+              { "speaker": "Sociologist", "text": "Although modern schedules feel faster, remote tools help families adapt." },
+              { "speaker": "Host", "text": "Despite busy commutes, people still value weekly family meals." }
+            ]
+          },
+          "readingText": {
+            "title": "How Work and Leisure Evolved",
+            "text": "Fifty years ago, workers used to spend entire careers at a single local workshop. Today, despite longer commutes in growing cities, digital tools allow many specialists to work remotely and balance family time more flexibly.",
+            "wordCount": 36
+          },
+          "comprehensionQuestions": [
+            {
+              "id": "2as-s1-q1",
+              "skill": "specific_detail",
+              "promptEn": "What helps specialists balance family time today?",
+              "promptAr": "ما الذي يساعد المختصين على الموازنة مع وقت العائلة اليوم؟",
+              "options": ["Working remotely via digital tools", "Walking to workshops", "Shorter school terms"],
+              "correctIndex": 0,
+              "explanationEn": "The text explains digital tools allow specialists to work remotely."
+            }
+          ],
+          "practiceItems": [
+            {
+              "id": "2as-s1-p1",
+              "kind": "gap_fill",
+              "promptEn": "___ heavy traffic, the tramway always arrives on time.",
+              "promptAr": "أكمل بأداة التضاد المتبوعة باسم:",
+              "options": ["Despite", "Although", "Because"],
+              "correctAnswer": "Despite"
+            }
+          ]
+        },
+        {
+          "id": "2as-seq-1-sec-2",
+          "titleEn": "Consumer Habits and Media Literacy",
+          "titleAr": "عادات الاستهلاك والوعي الإعلامي",
+          "titleFr": "Consommation et éducation aux médias",
+          "focusSkills": ["reading", "writing", "speaking"],
+          "maxNewWords": 5,
+          "vocabulary": [
+            {
+              "id": "2as-w-consumer",
+              "word": "Consumer",
+              "phonetic": "/kənˈsjuːmə/",
+              "arabicHint": "مستهلك",
+              "frenchHint": "Consommateur",
+              "exampleSentence": "Every informed consumer reads labels.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "2as-w-influence",
+              "word": "Influence",
+              "phonetic": "/ˈɪnfluəns/",
+              "arabicHint": "تأثير / يؤثر",
+              "frenchHint": "Influence",
+              "exampleSentence": "Smart ads influence buyer choices.",
+              "partOfSpeech": "verb"
+            },
+            {
+              "id": "2as-w-budget",
+              "word": "Budget",
+              "phonetic": "/ˈbʌdʒɪt/",
+              "arabicHint": "ميزانية",
+              "frenchHint": "Budget",
+              "exampleSentence": "Plan a realistic monthly budget.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "2as-w-quality",
+              "word": "Quality",
+              "phonetic": "/ˈkwɒləti/",
+              "arabicHint": "جودة",
+              "frenchHint": "Qualité",
+              "exampleSentence": "Prioritize lasting quality over hype.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "2as-w-verify",
+              "word": "Verify",
+              "phonetic": "/ˈverɪfaɪ/",
+              "arabicHint": "يتحقق من",
+              "frenchHint": "Vérifier",
+              "exampleSentence": "Always verify promotional claims carefully.",
+              "partOfSpeech": "verb"
+            }
+          ],
+          "grammarFocus": ["Modals of deduction (may, might, must, can't)", "Passive voice in present simple"],
+          "communicativeFunctions": ["Analyzing advertising claims", "Giving consumer advice"],
+          "learningSituations": [
+            {
+              "id": "2as-s2-sit-1",
+              "type": "installing_resources",
+              "titleEn": "Smart Buyer Checklist",
+              "titleAr": "دليل المستهلك الواعي",
+              "objectiveEn": "Evaluate an advertisement using modals of possibility.",
+              "promptEn": "List 4 tips to help teens avoid misleading online ads."
+            }
+          ],
+          "tasks": ["Identify persuasive ad techniques", "Rewrite tips in passive voice"],
+          "formativeAssessment": "Consumer awareness checklist.",
+          "listeningScript": {
+            "title": "Smart Shopping",
+            "lines": [
+              { "speaker": "Mentor", "text": "An ad might look exciting, yet consumers must verify product quality." },
+              { "speaker": "Learner", "text": "Checking our budget first prevents unnecessary spending!" }
+            ]
+          },
+          "readingText": {
+            "title": "Think Before You Buy",
+            "text": "Modern advertisements are designed to influence young buyers rapidly. Before purchasing a product, wise consumers compare quality, verify ingredient labels, and respect their monthly budget rather than chasing temporary trends.",
+            "wordCount": 32
+          },
+          "comprehensionQuestions": [
+            {
+              "id": "2as-s2-q1",
+              "skill": "main_idea",
+              "promptEn": "What should wise consumers prioritize over temporary trends?",
+              "promptAr": "ما الذي ينبغي أن يفضله المستهلك الواعي على الصيحات المؤقتة؟",
+              "options": ["Quality, labels, and budget", "Flashy packaging", "Impulse buying"],
+              "correctIndex": 0,
+              "explanationEn": "The text recommends comparing quality, verifying labels, and respecting a budget."
+            }
+          ],
+          "practiceItems": [
+            {
+              "id": "2as-s2-p1",
+              "kind": "gap_fill",
+              "promptEn": "Labels should always ___ verified before buying electronics.",
+              "promptAr": "أكمل صيغة المبني للمجهول:",
+              "options": ["be", "is", "are"],
+              "correctAnswer": "be"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2as-seq-2",
+      "number": 2,
+      "titleEn": "Make Peace: Citizenship, Tolerance & Dialogue",
+      "titleAr": "صناعة السلام: التسامح والحوار",
+      "titleFr": "Construire la paix : tolérance et dialogue",
+      "theme": "Conflict Resolution & Global Harmony",
+      "estimatedMinutes": 30,
+      "sections": [
+        {
+          "id": "2as-seq-2-sec-1",
+          "titleEn": "Peaceful Dialogue and Mediation",
+          "titleAr": "الحوار السلمي والوساطة",
+          "titleFr": "Dialogue pacifique et médiation",
+          "focusSkills": ["listening", "speaking", "reading", "writing"],
+          "maxNewWords": 5,
+          "vocabulary": [
+            {
+              "id": "2as-w-harmony",
+              "word": "Harmony",
+              "phonetic": "/ˈhɑːməni/",
+              "arabicHint": "انسجام / وئام",
+              "frenchHint": "Harmonie",
+              "exampleSentence": "Neighbors live together in harmony.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "2as-w-tolerance",
+              "word": "Tolerance",
+              "phonetic": "/ˈtɒlərəns/",
+              "arabicHint": "تسامح",
+              "frenchHint": "Tolérance",
+              "exampleSentence": "Schools promote peace and tolerance.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "2as-w-resolve",
+              "word": "Resolve",
+              "phonetic": "/rɪˈzɒlv/",
+              "arabicHint": "يحلّ نزاعاً",
+              "frenchHint": "Résoudre",
+              "exampleSentence": "Calm dialogue helps resolve disputes.",
+              "partOfSpeech": "verb"
+            },
+            {
+              "id": "2as-w-empathy",
+              "word": "Empathy",
+              "phonetic": "/ˈempəθi/",
+              "arabicHint": "تعاطف وتفهّم",
+              "frenchHint": "Empathie",
+              "exampleSentence": "Listening with empathy builds trust.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "2as-w-treaty",
+              "word": "Justice",
+              "phonetic": "/ˈdʒʌstɪs/",
+              "arabicHint": "عدالة",
+              "frenchHint": "Justice",
+              "exampleSentence": "Lasting peace stands on justice.",
+              "partOfSpeech": "noun"
+            }
+          ],
+          "grammarFocus": ["Modals of ability/permission in past & future (was able to / will be able to)", "Should have + past participle (criticism/regret)"],
+          "communicativeFunctions": ["Mediating disagreements politely", "Expressing duty and empathy"],
+          "learningSituations": [
+            {
+              "id": "2as-s3-sit-1",
+              "type": "initial",
+              "titleEn": "School Peer Mediation Guide",
+              "titleAr": "دليل الوساطة المدرسية",
+              "objectiveEn": "Write 4 mediation steps using polite modals.",
+              "promptEn": "Draft a short speech on resolving school misunderstandings through empathy."
+            }
+          ],
+          "tasks": ["Practice 'was able to' vs 'could'", "Roleplay a calm mediation"],
+          "formativeAssessment": "Short peace speech.",
+          "listeningScript": {
+            "title": "Peer Mediation Club",
+            "lines": [
+              { "speaker": "Mediator", "text": "Last week two teams disagreed, yet we were able to resolve the issue through calm dialogue." },
+              { "speaker": "Student", "text": "Empathy and tolerance really keep our school in harmony." }
+            ]
+          },
+          "readingText": {
+            "title": "Dialogue Over Division",
+            "text": "History demonstrates that lasting peace depends on justice, empathy, and mutual dialogue. Whenever communities listen respectfully to differing views, they become able to resolve conflicts peacefully and build lasting harmony.",
+            "wordCount": 31
+          },
+          "comprehensionQuestions": [
+            {
+              "id": "2as-s3-q1",
+              "skill": "main_idea",
+              "promptEn": "What helps communities resolve conflicts peacefully?",
+              "promptAr": "ما الذي يساعد المجتمعات على حل النزاعات سلمياً؟",
+              "options": ["Justice, empathy, and respectful listening", "Ignoring differing views", "Raising voices"],
+              "correctIndex": 0,
+              "explanationEn": "The text highlights justice, empathy, and respectful listening."
+            }
+          ],
+          "practiceItems": [
+            {
+              "id": "2as-s3-p1",
+              "kind": "gap_fill",
+              "promptEn": "Thanks to calm mediation, both sides ___ able to reach an agreement.",
+              "promptAr": "أكمل صيغة القدرة في الماضي:",
+              "options": ["were", "can", "was"],
+              "correctAnswer": "were"
+            }
+          ]
+        },
+        {
+          "id": "2as-seq-2-sec-2",
+          "titleEn": "Humanitarian Aid and Global Solidarity",
+          "titleAr": "العمل الإنساني والتضامن العالمي",
+          "titleFr": "Aide humanitaire et solidarité",
+          "focusSkills": ["reading", "writing", "speaking"],
+          "maxNewWords": 5,
+          "vocabulary": [
+            {
+              "id": "2as-w-relief",
+              "word": "Relief",
+              "phonetic": "/rɪˈliːf/",
+              "arabicHint": "إغاثة",
+              "frenchHint": "Secours",
+              "exampleSentence": "Medical relief teams arrived quickly.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "2as-w-unity",
+              "word": "Unity",
+              "phonetic": "/ˈjuːnəti/",
+              "arabicHint": "وحدة / تكاتف",
+              "frenchHint": "Unité",
+              "exampleSentence": "Unity strengthens every neighborhood crisis.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "2as-w-shelter",
+              "word": "Shelter",
+              "phonetic": "/ˈʃeltə/",
+              "arabicHint": "مأوى",
+              "frenchHint": "Abri",
+              "exampleSentence": "Volunteers set up warm shelter.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "2as-w-aid",
+              "word": "Support",
+              "phonetic": "/səˈpɔːt/",
+              "arabicHint": "دعم / يساند",
+              "frenchHint": "Soutien",
+              "exampleSentence": "Citizens support humanitarian aid drives.",
+              "partOfSpeech": "verb"
+            },
+            {
+              "id": "2as-w-compassion",
+              "word": "Compassion",
+              "phonetic": "/kəmˈpæʃn/",
+              "arabicHint": "رحمة / شفقة",
+              "frenchHint": "Compassion",
+              "exampleSentence": "Compassion unites people everywhere.",
+              "partOfSpeech": "noun"
+            }
+          ],
+          "grammarFocus": ["Have to / Must / Needn't (necessity & lack of necessity)", "Gerunds as subjects"],
+          "communicativeFunctions": ["Describing humanitarian initiatives"],
+          "learningSituations": [
+            {
+              "id": "2as-s4-sit-1",
+              "type": "integration",
+              "titleEn": "Humanitarian Charter",
+              "titleAr": "ميثاق العمل الإنساني",
+              "objectiveEn": "Write 5 statements on civic solidarity.",
+              "promptEn": "Describe how youth clubs can support Red Crescent relief drives."
+            }
+          ],
+          "tasks": ["Contrast mustn't vs needn't", "Summarize an aid mission"],
+          "formativeAssessment": "Humanitarian charter paragraph.",
+          "listeningScript": {
+            "title": "Red Crescent Volunteers",
+            "lines": [
+              { "speaker": "Coordinator", "text": "Helping others shows true compassion. Volunteers bring food, medicine, and shelter." },
+              { "speaker": "Youth", "text": "We don't have to be rich to offer meaningful support!" }
+            ]
+          },
+          "readingText": {
+            "title": "Solidarity in Action",
+            "text": "During natural emergencies, humanitarian organizations deliver medical relief, clean water, and safe shelter. Volunteering teaches young people that unity and compassion can transform fear into practical hope.",
+            "wordCount": 29
+          },
+          "comprehensionQuestions": [
+            {
+              "id": "2as-s4-q1",
+              "skill": "specific_detail",
+              "promptEn": "What do humanitarian organizations deliver during emergencies?",
+              "promptAr": "ماذا تقدم المنظمات الإنسانية خلال الطوارئ؟",
+              "options": ["Medical relief, clean water, and shelter", "Luxury cars", "Video equipment"],
+              "correctIndex": 0,
+              "explanationEn": "The text lists medical relief, clean water, and safe shelter."
+            }
+          ],
+          "practiceItems": [
+            {
+              "id": "2as-s4-p1",
+              "kind": "gap_fill",
+              "promptEn": "___ others in need builds strong social unity.",
+              "promptAr": "أكمل الجملة بالاسم المصدري:",
+              "options": ["Helping", "Helped", "Help"],
+              "correctAnswer": "Helping"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2as-seq-3",
+      "number": 3,
+      "titleEn": "Budding Scientist: Science, Innovation & Disasters",
+      "titleAr": "العالم الناشئ: العلوم والابتكار",
+      "titleFr": "Scientifique en herbe : science et innovation",
+      "theme": "Experiments, Scientific Reasoning & Safety",
+      "estimatedMinutes": 30,
+      "sections": [
+        {
+          "id": "2as-seq-3-sec-1",
+          "titleEn": "Scientific Method and Lab Experiments",
+          "titleAr": "المنهج العلمي والتجارب المخبرية",
+          "titleFr": "Méthode scientifique et expériences",
+          "focusSkills": ["listening", "speaking", "reading", "writing"],
+          "maxNewWords": 5,
+          "vocabulary": [
+            {
+              "id": "2as-w-hypothesis",
+              "word": "Hypothesis",
+              "phonetic": "/haɪˈpɒθəsɪs/",
+              "arabicHint": "فرضية علمية",
+              "frenchHint": "Hypothèse",
+              "exampleSentence": "Test every clear scientific hypothesis.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "2as-w-observe",
+              "word": "Observe",
+              "phonetic": "/əbˈzɜːv/",
+              "arabicHint": "يلاحظ",
+              "frenchHint": "Observer",
+              "exampleSentence": "Observe chemical reactions closely today.",
+              "partOfSpeech": "verb"
+            },
+            {
+              "id": "2as-w-measure",
+              "word": "Measure",
+              "phonetic": "/ˈmeʒə/",
+              "arabicHint": "يقيس",
+              "frenchHint": "Mesurer",
+              "exampleSentence": "Measure liquid volume accurately first.",
+              "partOfSpeech": "verb"
+            },
+            {
+              "id": "2as-w-conclude",
+              "word": "Conclude",
+              "phonetic": "/kənˈkluːd/",
+              "arabicHint": "يستنتج",
+              "frenchHint": "Conclure",
+              "exampleSentence": "Scientists conclude from solid data.",
+              "partOfSpeech": "verb"
+            },
+            {
+              "id": "2as-w-evidence",
+              "word": "Evidence",
+              "phonetic": "/ˈevɪdəns/",
+              "arabicHint": "دليل علمي",
+              "frenchHint": "Preuve",
+              "exampleSentence": "Experiments provide reliable factual evidence.",
+              "partOfSpeech": "noun"
+            }
+          ],
+          "grammarFocus": ["Conditional Type 0 (scientific laws)", "If / Unless clauses"],
+          "communicativeFunctions": ["Explaining cause-effect in physics/chemistry", "Reporting lab steps"],
+          "learningSituations": [
+            {
+              "id": "2as-s5-sit-1",
+              "type": "installing_resources",
+              "titleEn": "Lab Report Summary",
+              "titleAr": "تقرير تجربة مخبرية",
+              "objectiveEn": "Write a 4-step science observation using Type 0 conditionals.",
+              "promptEn": "Explain what happens when water freezes or boils using scientific terms."
+            }
+          ],
+          "tasks": ["Write 3 scientific laws with Conditional Type 0", "Order lab steps"],
+          "formativeAssessment": "Short lab observation card.",
+          "listeningScript": {
+            "title": "Physics Lab",
+            "lines": [
+              { "speaker": "Teacher", "text": "If you heat pure water to 100 degrees Celsius, it boils." },
+              { "speaker": "Student", "text": "We observe steam rising and record the measurement as evidence!" }
+            ]
+          },
+          "readingText": {
+            "title": "Steps of Scientific Inquiry",
+            "text": "Good scientists begin with curiosity. First, they propose a testable hypothesis. Next, they measure variables carefully, observe results during controlled experiments, and conclude only when evidence confirms their explanation.",
+            "wordCount": 31
+          },
+          "comprehensionQuestions": [
+            {
+              "id": "2as-s5-q1",
+              "skill": "specific_detail",
+              "promptEn": "When should scientists draw a conclusion?",
+              "promptAr": "متى يستنتج العلماء نتائجهم؟",
+              "options": ["When evidence confirms their explanation", "Before measuring variables", "Without testing"],
+              "correctIndex": 0,
+              "explanationEn": "The text states they conclude only when evidence confirms their explanation."
+            }
+          ],
+          "practiceItems": [
+            {
+              "id": "2as-s5-p1",
+              "kind": "gap_fill",
+              "promptEn": "___ you mix acid and base carefully, salt and water form.",
+              "promptAr": "اختر أداة الشرط للحقائق العلمية:",
+              "options": ["If", "Unless", "Although"],
+              "correctAnswer": "If"
+            }
+          ]
+        },
+        {
+          "id": "2as-seq-3-sec-2",
+          "titleEn": "Disaster Preparedness and Safety",
+          "titleAr": "الاستعداد للكوارث والسلامة",
+          "titleFr": "Préparation aux catastrophes et sécurité",
+          "focusSkills": ["reading", "writing", "speaking"],
+          "maxNewWords": 5,
+          "vocabulary": [
+            {
+              "id": "2as-w-alert",
+              "word": "Alert",
+              "phonetic": "/əˈlɜːt/",
+              "arabicHint": "تنبيه / حذر",
+              "frenchHint": "Alerte",
+              "exampleSentence": "Early alert systems save lives.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "2as-w-prevent",
+              "word": "Prevent",
+              "phonetic": "/prɪˈvent/",
+              "arabicHint": "يمنع / يقي من",
+              "frenchHint": "Prévenir",
+              "exampleSentence": "Firebreaks help prevent forest disasters.",
+              "partOfSpeech": "verb"
+            },
+            {
+              "id": "2as-w-emergency",
+              "word": "Emergency",
+              "phonetic": "/ɪˈmɜːdʒənsi/",
+              "arabicHint": "حالة طوارئ",
+              "frenchHint": "Urgence",
+              "exampleSentence": "Keep an emergency flashlight ready.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "2as-w-evacuate",
+              "word": "Evacuate",
+              "phonetic": "/ɪˈvækjueɪt/",
+              "arabicHint": "يخلي المكان",
+              "frenchHint": "Évacuer",
+              "exampleSentence": "Students evacuate calmly during drills.",
+              "partOfSpeech": "verb"
+            },
+            {
+              "id": "2as-w-safety",
+              "word": "Safety",
+              "phonetic": "/ˈseɪfti/",
+              "arabicHint": "أمان / سلامة",
+              "frenchHint": "Sécurité",
+              "exampleSentence": "Safety drills protect school communities.",
+              "partOfSpeech": "noun"
+            }
+          ],
+          "grammarFocus": ["Reported imperatives (told us to / warned us not to)", "Had better / Ought to"],
+          "communicativeFunctions": ["Issuing clear safety instructions"],
+          "learningSituations": [
+            {
+              "id": "2as-s6-sit-1",
+              "type": "assessment",
+              "titleEn": "Safety Drill Leaflet",
+              "titleAr": "مطوية إجراءات السلامة",
+              "objectiveEn": "Write 4 emergency rules using 'had better' and reported commands.",
+              "promptEn": "Explain how to stay calm and safe during a school emergency drill."
+            }
+          ],
+          "tasks": ["Report safety warnings", "Draft a 4-point safety poster"],
+          "formativeAssessment": "Safety guidelines essay.",
+          "listeningScript": {
+            "title": "Civil Protection Drill",
+            "lines": [
+              { "speaker": "Officer", "text": "Stay calm and evacuate via the stairs—never use the elevator." },
+              { "speaker": "Student", "text": "The officer told us to evacuate calmly and warned us not to panic." }
+            ]
+          },
+          "readingText": {
+            "title": "Prepared Communities Stay Safe",
+            "text": "Civil protection drills teach citizens how to react wisely during an emergency. Schools organize fire safety exercises, install early alert alarms, and check first-aid kits regularly to prevent avoidable injuries.",
+            "wordCount": 31
+          },
+          "comprehensionQuestions": [
+            {
+              "id": "2as-s6-q1",
+              "skill": "main_idea",
+              "promptEn": "Why do schools run civil protection drills?",
+              "promptAr": "لماذا تنظم المدارس تمارين الحماية المدنية؟",
+              "options": ["To prevent injuries and react wisely", "To cancel lessons", "To test loud speakers"],
+              "correctIndex": 0,
+              "explanationEn": "The text states drills teach citizens to react wisely and prevent avoidable injuries."
+            }
+          ],
+          "practiceItems": [
+            {
+              "id": "2as-s6-p1",
+              "kind": "gap_fill",
+              "promptEn": "The safety officer warned students ___ to run on the stairs.",
+              "promptAr": "أكمل جملة الأمر المنقول:",
+              "options": ["not", "no", "never"],
+              "correctAnswer": "not"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

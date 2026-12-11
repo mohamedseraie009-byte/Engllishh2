@@ -1,0 +1,664 @@
+{
+  "levelId": "1as",
+  "cycle": "secondary",
+  "code": "1AS",
+  "cefrRange": "A2+ / B1-",
+  "examAlignment": "Secondary Foundation",
+  "officialSyllabusPlaceholder": {
+    "status": "PLACEHOLDER_FOR_OFFICIAL_MEN_SYLLABUS",
+    "pasteOfficialSyllabusHere": "[OFFICIAL SYLLABUS PLACEHOLDER - 1AS] Paste the official Algerian Ministry of National Education 1st Year Secondary English curriculum sequences and competencies here.",
+    "targetCompetenciesPlaceholder": [
+      "PASTE_1AS_INTERACTING_ORALLY_COMPETENCY_HERE",
+      "PASTE_1AS_INTERPRETING_TEXTS_COMPETENCY_HERE",
+      "PASTE_1AS_PRODUCING_TEXTS_COMPETENCY_HERE"
+    ],
+    "officialReferenceNote": "Expanded practice sequences preserving official syllabus placeholder."
+  },
+  "sequences": [
+    {
+      "id": "1as-seq-1",
+      "number": 1,
+      "titleEn": "Getting Through: Communication & Digital Literacy",
+      "titleAr": "التواصل والثقافة الرقمية",
+      "titleFr": "Communication et littératie numérique",
+      "theme": "Formal Emails, Connectivity & Purpose Clauses",
+      "estimatedMinutes": 30,
+      "sections": [
+        {
+          "id": "1as-seq-1-sec-1",
+          "titleEn": "Digital Communication and Netiquette",
+          "titleAr": "التواصل الرقمي وآداب الشبكة",
+          "titleFr": "Communication numérique et nétiquette",
+          "focusSkills": ["listening", "speaking", "reading", "writing"],
+          "maxNewWords": 5,
+          "vocabulary": [
+            {
+              "id": "1as-w-connect",
+              "word": "Connect",
+              "phonetic": "/kəˈnekt/",
+              "arabicHint": "يتصل / يربط",
+              "frenchHint": "Connecter",
+              "exampleSentence": "Modern networks connect students globally.",
+              "partOfSpeech": "verb"
+            },
+            {
+              "id": "1as-w-email",
+              "word": "Message",
+              "phonetic": "/ˈmesɪdʒ/",
+              "arabicHint": "رسالة",
+              "frenchHint": "Message",
+              "exampleSentence": "Write a polite formal message.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "1as-w-privacy",
+              "word": "Privacy",
+              "phonetic": "/ˈprɪvəsi/",
+              "arabicHint": "خصوصية",
+              "frenchHint": "Confidentialité",
+              "exampleSentence": "Protect your personal digital privacy.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "1as-w-reliable",
+              "word": "Reliable",
+              "phonetic": "/rɪˈlaɪəbl/",
+              "arabicHint": "موثوق",
+              "frenchHint": "Fiable",
+              "exampleSentence": "Always check reliable academic sources.",
+              "partOfSpeech": "adjective"
+            },
+            {
+              "id": "1as-w-register",
+              "word": "Formal",
+              "phonetic": "/ˈfɔːml/",
+              "arabicHint": "رسمي",
+              "frenchHint": "Formel",
+              "exampleSentence": "Use a formal academic tone.",
+              "partOfSpeech": "adjective"
+            }
+          ],
+          "grammarFocus": ["Purpose clauses (in order to, so as to)", "Degree adverbs (very, quite, rather)"],
+          "communicativeFunctions": ["Writing polite formal emails", "Evaluating online safety"],
+          "learningSituations": [
+            {
+              "id": "1as-s1-sit-1",
+              "type": "initial",
+              "titleEn": "Formal Inquiry Email",
+              "titleAr": "رسالة بريد إلكتروني رسمية",
+              "objectiveEn": "Write a 6-sentence formal email using 'in order to'.",
+              "promptEn": "Email your school coordinator asking to join the English reading club."
+            }
+          ],
+          "tasks": ["Identify formal vs informal email openings", "Combine sentences using 'in order to'"],
+          "formativeAssessment": "Formal email draft & peer checklist.",
+          "listeningScript": {
+            "title": "Digital Responsibility",
+            "lines": [
+              { "speaker": "Instructor", "text": "Why do students use educational platforms nowadays?" },
+              { "speaker": "Kenza", "text": "We use them in order to share reliable resources and protect our privacy online." }
+            ]
+          },
+          "readingText": {
+            "title": "Writing Effective Messages",
+            "text": "Digital tools allow teenagers to connect across borders, yet responsible use matters. Always verify reliable sources before sharing news, safeguard your personal privacy, and choose a formal register when addressing teachers or institutions.",
+            "wordCount": 35
+          },
+          "comprehensionQuestions": [
+            {
+              "id": "1as-s1-q1",
+              "skill": "main_idea",
+              "promptEn": "What should learners verify before sharing online news?",
+              "promptAr": "ما الذي يجب التحقق منه قبل مشاركة الأخبار عبر الإنترنت؟",
+              "options": ["Reliable sources", "Colorful fonts", "Short nicknames"],
+              "correctIndex": 0,
+              "explanationEn": "The text advises verifying reliable sources before sharing news."
+            }
+          ],
+          "practiceItems": [
+            {
+              "id": "1as-s1-p1",
+              "kind": "gap_fill",
+              "promptEn": "She enabled two-factor security ___ protect her privacy.",
+              "promptAr": "اختر أداة الغاية المناسبة:",
+              "options": ["in order to", "because of", "although"],
+              "correctAnswer": "in order to"
+            }
+          ]
+        },
+        {
+          "id": "1as-seq-1-sec-2",
+          "titleEn": "Reading the Press and Headlines",
+          "titleAr": "قراءة الصحافة والعناوين الإخبارية",
+          "titleFr": "Lire la presse et les gros titres",
+          "focusSkills": ["reading", "writing", "speaking"],
+          "maxNewWords": 5,
+          "vocabulary": [
+            {
+              "id": "1as-w-headline",
+              "word": "Headline",
+              "phonetic": "/ˈhedlaɪn/",
+              "arabicHint": "عنوان رئيسي",
+              "frenchHint": "Gros titre",
+              "exampleSentence": "The front headline summarizes news.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "1as-w-article",
+              "word": "Article",
+              "phonetic": "/ˈɑːtɪkl/",
+              "arabicHint": "مقال صحفي",
+              "frenchHint": "Article",
+              "exampleSentence": "Read the science magazine article.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "1as-w-report",
+              "word": "Report",
+              "phonetic": "/rɪˈpɔːt/",
+              "arabicHint": "تقرير / يبلّغ",
+              "frenchHint": "Rapport",
+              "exampleSentence": "Journalists write a clear report.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "1as-w-survey",
+              "word": "Survey",
+              "phonetic": "/ˈsɜːveɪ/",
+              "arabicHint": "استطلاع رأي",
+              "frenchHint": "Sondage",
+              "exampleSentence": "The student survey revealed trends.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "1as-w-factual",
+              "word": "Factual",
+              "phonetic": "/ˈfæktʃuəl/",
+              "arabicHint": "مبني على الحقائق",
+              "frenchHint": "Factuel",
+              "exampleSentence": "Good journalism stays strictly factual.",
+              "partOfSpeech": "adjective"
+            }
+          ],
+          "grammarFocus": ["Reported speech (statements in simple present/past)", "Direct vs Indirect quotes"],
+          "communicativeFunctions": ["Summarizing a survey or short article"],
+          "learningSituations": [
+            {
+              "id": "1as-s2-sit-1",
+              "type": "installing_resources",
+              "titleEn": "School Newspaper Summary",
+              "titleAr": "ملخص الجريدة المدرسية",
+              "objectiveEn": "Report 2 survey findings using reported speech.",
+              "promptEn": "Summarize what classmates said about their reading habits."
+            }
+          ],
+          "tasks": ["Convert 3 direct quotes to reported speech", "Write a factual headline"],
+          "formativeAssessment": "Short survey report.",
+          "listeningScript": {
+            "title": "Reading Habits Survey",
+            "lines": [
+              { "speaker": "Reporter", "text": "Our school survey shows seventy percent of pupils read articles online." },
+              { "speaker": "Editor", "text": "Make sure the headline stays accurate and factual!" }
+            ]
+          },
+          "readingText": {
+            "title": "Inside the School Gazette",
+            "text": "Our high school newspaper conducted a survey on study habits. Sixty pupils reported that morning reading improved focus, whereas thirty said group discussions helped them understand complex articles faster.",
+            "wordCount": 31
+          },
+          "comprehensionQuestions": [
+            {
+              "id": "1as-s2-q1",
+              "skill": "specific_detail",
+              "promptEn": "How many pupils said morning reading improved focus?",
+              "promptAr": "كم عدد التلاميذ الذين أفادوا بأن القراءة الصباحية تحسّن التركيز؟",
+              "options": ["Sixty pupils", "Thirty pupils", "Ten pupils"],
+              "correctIndex": 0,
+              "explanationEn": "The text says sixty pupils reported morning reading improved focus."
+            }
+          ],
+          "practiceItems": [
+            {
+              "id": "1as-s2-p1",
+              "kind": "gap_fill",
+              "promptEn": "The editor said that every news report must stay ___.",
+              "promptAr": "اختر الصفة المناسبة:",
+              "options": ["factual", "imaginary", "noisy"],
+              "correctAnswer": "factual"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1as-seq-2",
+      "number": 2,
+      "titleEn": "Our Findings Show: Tales & Cultural Heritage",
+      "titleAr": "القصص والحكايات والتراث الثقافي",
+      "titleFr": "Contes et patrimoine culturel",
+      "theme": "Folktales, Storytelling & Cultural Values",
+      "estimatedMinutes": 30,
+      "sections": [
+        {
+          "id": "1as-seq-2-sec-1",
+          "titleEn": "Narrative Structure in Folktales",
+          "titleAr": "بنية السرد في الحكايات الشعبية",
+          "titleFr": "Structure narrative des contes",
+          "focusSkills": ["listening", "speaking", "reading", "writing"],
+          "maxNewWords": 5,
+          "vocabulary": [
+            {
+              "id": "1as-w-wisdom",
+              "word": "Wisdom",
+              "phonetic": "/ˈwɪzdəm/",
+              "arabicHint": "حكمة",
+              "frenchHint": "Sagesse",
+              "exampleSentence": "Traditional tales teach practical wisdom.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "1as-w-character",
+              "word": "Character",
+              "phonetic": "/ˈkærəktə/",
+              "arabicHint": "شخصية في قصة",
+              "frenchHint": "Personnage",
+              "exampleSentence": "The main character acts bravely.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "1as-w-moral",
+              "word": "Moral",
+              "phonetic": "/ˈmɒrəl/",
+              "arabicHint": "عبرة / مغزى",
+              "frenchHint": "Morale",
+              "exampleSentence": "Every fable carries a moral.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "1as-w-generous",
+              "word": "Generous",
+              "phonetic": "/ˈdʒenərəs/",
+              "arabicHint": "كريم",
+              "frenchHint": "Généreux",
+              "exampleSentence": "A generous traveler shares bread.",
+              "partOfSpeech": "adjective"
+            },
+            {
+              "id": "1as-w-narrate",
+              "word": "Narrate",
+              "phonetic": "/nəˈreɪt/",
+              "arabicHint": "يروي / يسرد",
+              "frenchHint": "Raconter",
+              "exampleSentence": "Elders narrate stories after dinner.",
+              "partOfSpeech": "verb"
+            }
+          ],
+          "grammarFocus": ["Past continuous + Past simple", "Relative pronouns (who, whom, whose)"],
+          "communicativeFunctions": ["Narrating past events", "Extracting a story moral"],
+          "learningSituations": [
+            {
+              "id": "1as-s3-sit-1",
+              "type": "initial",
+              "titleEn": "Retell a Short Fable",
+              "titleAr": "إعادة سرد حكاية قصيرة",
+              "objectiveEn": "Write a beginning, climax, and moral in past tenses.",
+              "promptEn": "Write a 6-line traditional story ending with a clear moral lesson."
+            }
+          ],
+          "tasks": ["Identify story setting and moral", "Join sentences with whose/who"],
+          "formativeAssessment": "Short story summary.",
+          "listeningScript": {
+            "title": "The Two Travelers",
+            "lines": [
+              { "speaker": "Storyteller", "text": "While two travelers were crossing the mountain, they found a spring of cold water." },
+              { "speaker": "Listener", "text": "What was the moral? That generous sharing doubles every blessing!" }
+            ]
+          },
+          "readingText": {
+            "title": "The Clever Potter",
+            "text": "Once upon a time, a humble potter whose village suffered from drought dug a deep stone channel. Through wisdom and patience, he guided rainwater to everyone's fields and proved that unity solves hardship.",
+            "wordCount": 33
+          },
+          "comprehensionQuestions": [
+            {
+              "id": "1as-s3-q1",
+              "skill": "main_idea",
+              "promptEn": "What moral does the story of the clever potter teach?",
+              "promptAr": "ما العبرة من قصة الخزّاف الحكيم؟",
+              "options": ["Unity and wisdom solve hardship", "Wealth comes from luck", "Silence is always best"],
+              "correctIndex": 0,
+              "explanationEn": "The story concludes that unity solves hardship."
+            }
+          ],
+          "practiceItems": [
+            {
+              "id": "1as-s3-p1",
+              "kind": "gap_fill",
+              "promptEn": "He was a generous hero ___ kindness saved the whole village.",
+              "promptAr": "اختر اسم الموصول للملكية:",
+              "options": ["whose", "who", "which"],
+              "correctAnswer": "whose"
+            }
+          ]
+        },
+        {
+          "id": "1as-seq-2-sec-2",
+          "titleEn": "Comparing Cultures and Traditions",
+          "titleAr": "مقارنة الثقافات والتقاليد",
+          "titleFr": "Comparer les cultures et traditions",
+          "focusSkills": ["reading", "writing", "speaking"],
+          "maxNewWords": 5,
+          "vocabulary": [
+            {
+              "id": "1as-w-custom",
+              "word": "Custom",
+              "phonetic": "/ˈkʌstəm/",
+              "arabicHint": "عرف / عادة مجتمعية",
+              "frenchHint": "Coutume",
+              "exampleSentence": "Respect every local cultural custom.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "1as-w-festival",
+              "word": "Festival",
+              "phonetic": "/ˈfestɪvl/",
+              "arabicHint": "مهرجان / عيد",
+              "frenchHint": "Festival",
+              "exampleSentence": "Timgad hosts a summer festival.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "1as-w-diverse",
+              "word": "Diverse",
+              "phonetic": "/daɪˈvɜːs/",
+              "arabicHint": "متنوع",
+              "frenchHint": "Divers",
+              "exampleSentence": "Algeria enjoys diverse regional music.",
+              "partOfSpeech": "adjective"
+            },
+            {
+              "id": "1as-w-mutual",
+              "word": "Mutual",
+              "phonetic": "/ˈmjuːtʃuəl/",
+              "arabicHint": "متبادل",
+              "frenchHint": "Mutuel",
+              "exampleSentence": "Dialogue builds mutual human respect.",
+              "partOfSpeech": "adjective"
+            },
+            {
+              "id": "1as-w-celebrate",
+              "word": "Celebrate",
+              "phonetic": "/ˈselɪbreɪt/",
+              "arabicHint": "يحتفل",
+              "frenchHint": "Célébrer",
+              "exampleSentence": "Communities celebrate harvest seasons together.",
+              "partOfSpeech": "verb"
+            }
+          ],
+          "grammarFocus": ["Used to vs Present simple", "Conjunctions (both...and, neither...nor)"],
+          "communicativeFunctions": ["Discussing cultural diversity"],
+          "learningSituations": [
+            {
+              "id": "1as-s4-sit-1",
+              "type": "integration",
+              "titleEn": "Cultural Exchange Presentation",
+              "titleAr": "عرض حول التبادل الثقافي",
+              "objectiveEn": "Present a local festival and its unifying values.",
+              "promptEn": "Compare two seasonal celebrations in 5 sentences."
+            }
+          ],
+          "tasks": ["Combine ideas with both...and", "Write a festival paragraph"],
+          "formativeAssessment": "Cultural comparison paragraph.",
+          "listeningScript": {
+            "title": "Spring Celebrations",
+            "lines": [
+              { "speaker": "Yanis", "text": "Both northern villages and desert oases celebrate spring with traditional music." },
+              { "speaker": "Sarah", "text": "Such diverse customs strengthen mutual respect across generations." }
+            ]
+          },
+          "readingText": {
+            "title": "Harmony in Diversity",
+            "text": "Cultural festivals remind communities of shared values. Whether people gather for poetry nights in Taghit or carpet fairs in Ghardaia, diverse customs encourage hospitality, artistic expression, and mutual understanding.",
+            "wordCount": 31
+          },
+          "comprehensionQuestions": [
+            {
+              "id": "1as-s4-q1",
+              "skill": "main_idea",
+              "promptEn": "What do cultural festivals encourage according to the text?",
+              "promptAr": "على ماذا تشجع المهرجانات الثقافية حسب النص؟",
+              "options": ["Hospitality and mutual understanding", "Isolation between towns", "Commercial competition only"],
+              "correctIndex": 0,
+              "explanationEn": "The text states they encourage hospitality, artistic expression, and mutual understanding."
+            }
+          ],
+          "practiceItems": [
+            {
+              "id": "1as-s4-p1",
+              "kind": "gap_fill",
+              "promptEn": "___ Taghit and Ghardaia welcome visitors with warm hospitality.",
+              "promptAr": "أكمل بأداة الربط المناسبة:",
+              "options": ["Both", "Neither", "Only"],
+              "correctAnswer": "Both"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1as-seq-3",
+      "number": 3,
+      "titleEn": "Back to Nature: Environment & Climate",
+      "titleAr": "العودة إلى الطبيعة والمناخ",
+      "titleFr": "Retour à la nature et climat",
+      "theme": "Ecology, Climate Change & Green Solutions",
+      "estimatedMinutes": 30,
+      "sections": [
+        {
+          "id": "1as-seq-3-sec-1",
+          "titleEn": "Climate Challenges and Ecosystems",
+          "titleAr": "تحديات المناخ والأنظمة البيئية",
+          "titleFr": "Défis climatiques et écosystèmes",
+          "focusSkills": ["listening", "speaking", "reading", "writing"],
+          "maxNewWords": 5,
+          "vocabulary": [
+            {
+              "id": "1as-w-climate",
+              "word": "Climate",
+              "phonetic": "/ˈklaɪmət/",
+              "arabicHint": "مناخ",
+              "frenchHint": "Climat",
+              "exampleSentence": "Rising temperatures affect global climate.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "1as-w-drought",
+              "word": "Drought",
+              "phonetic": "/draʊt/",
+              "arabicHint": "جفاف",
+              "frenchHint": "Sécheresse",
+              "exampleSentence": "Long drought threatens dry farmland.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "1as-w-habitat",
+              "word": "Habitat",
+              "phonetic": "/ˈhæbɪtæt/",
+              "arabicHint": "موطن بيئي",
+              "frenchHint": "Habitat",
+              "exampleSentence": "Wetlands offer a rich habitat.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "1as-w-conserve",
+              "word": "Conserve",
+              "phonetic": "/kənˈsɜːv/",
+              "arabicHint": "يحافظ على / يرشد",
+              "frenchHint": "Conserver",
+              "exampleSentence": "Farmers conserve scarce irrigation water.",
+              "partOfSpeech": "verb"
+            },
+            {
+              "id": "1as-w-threat",
+              "word": "Threat",
+              "phonetic": "/θret/",
+              "arabicHint": "تهديد",
+              "frenchHint": "Menace",
+              "exampleSentence": "Wildfires pose a serious threat.",
+              "partOfSpeech": "noun"
+            }
+          ],
+          "grammarFocus": ["Conditional Type 0 & Type 1", "Cause-consequence linkers (consequently, as a result)"],
+          "communicativeFunctions": ["Explaining environmental cause and effect"],
+          "learningSituations": [
+            {
+              "id": "1as-s5-sit-1",
+              "type": "installing_resources",
+              "titleEn": "Climate Cause-Effect Brief",
+              "titleAr": "ملخص أسباب ونتائج التغير المناخي",
+              "objectiveEn": "Write 4 cause-and-effect statements on water conservation.",
+              "promptEn": "Explain how saving water protects local agricultural habitats."
+            }
+          ],
+          "tasks": ["Match environmental causes with consequences", "Write two Conditional Type 0 truths"],
+          "formativeAssessment": "Short climate brief.",
+          "listeningScript": {
+            "title": "Water Conservation",
+            "lines": [
+              { "speaker": "Biologist", "text": "If rainfall decreases, wetlands shrink; consequently, migratory birds lose their habitat." },
+              { "speaker": "Student", "text": "That is why communities must conserve water in agriculture and homes." }
+            ]
+          },
+          "readingText": {
+            "title": "Protecting North African Wetlands",
+            "text": "Wetlands serve as vital habitats for migratory birds and help regulate local climate. However, severe drought and plastic waste pose a growing threat. If citizens conserve water and clean riverbanks, ecosystems recover quickly.",
+            "wordCount": 34
+          },
+          "comprehensionQuestions": [
+            {
+              "id": "1as-s5-q1",
+              "skill": "specific_detail",
+              "promptEn": "What helps ecosystems recover according to the text?",
+              "promptAr": "ما الذي يساعد الأنظمة البيئية على التعافي؟",
+              "options": ["Conserving water and cleaning riverbanks", "Building taller highways", "Ignoring drought"],
+              "correctIndex": 0,
+              "explanationEn": "The text states ecosystems recover if citizens conserve water and clean riverbanks."
+            }
+          ],
+          "practiceItems": [
+            {
+              "id": "1as-s5-p1",
+              "kind": "gap_fill",
+              "promptEn": "If we waste groundwater, local wells ___ dry up.",
+              "promptAr": "اختر النتيجة المناسبة:",
+              "options": ["will", "did", "were"],
+              "correctAnswer": "will"
+            }
+          ]
+        },
+        {
+          "id": "1as-seq-3-sec-2",
+          "titleEn": "Renewable Energy and Green Innovation",
+          "titleAr": "الطاقات المتجددة والابتكار الأخضر",
+          "titleFr": "Énergies renouvelables et innovation verte",
+          "focusSkills": ["reading", "writing", "speaking"],
+          "maxNewWords": 5,
+          "vocabulary": [
+            {
+              "id": "1as-w-renewable",
+              "word": "Renewable",
+              "phonetic": "/rɪˈnjuːəbl/",
+              "arabicHint": "متجدد",
+              "frenchHint": "Renouvelable",
+              "exampleSentence": "Sun and wind provide renewable power.",
+              "partOfSpeech": "adjective"
+            },
+            {
+              "id": "1as-w-sustainable",
+              "word": "Sustainable",
+              "phonetic": "/səˈsteɪnəbl/",
+              "arabicHint": "مستدام",
+              "frenchHint": "Durable",
+              "exampleSentence": "Cities need sustainable public transport.",
+              "partOfSpeech": "adjective"
+            },
+            {
+              "id": "1as-w-turbine",
+              "word": "Turbine",
+              "phonetic": "/ˈtɜːbaɪn/",
+              "arabicHint": "توربين هوائي",
+              "frenchHint": "Turbine",
+              "exampleSentence": "A wind turbine generates electricity.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "1as-w-reduce",
+              "word": "Reduce",
+              "phonetic": "/rɪˈdjuːs/",
+              "arabicHint": "يقلّص / يخفض",
+              "frenchHint": "Réduire",
+              "exampleSentence": "Solar power helps reduce emissions.",
+              "partOfSpeech": "verb"
+            },
+            {
+              "id": "1as-w-benefit",
+              "word": "Benefit",
+              "phonetic": "/ˈbenɪfɪt/",
+              "arabicHint": "فائدة / يستفيد",
+              "frenchHint": "Avantage",
+              "exampleSentence": "Green parks benefit urban health.",
+              "partOfSpeech": "noun"
+            }
+          ],
+          "grammarFocus": ["Conditional Type 2 (If we invested more, we would reduce...)", "Modals of possibility (could, might)"],
+          "communicativeFunctions": ["Proposing green solutions", "Hypothesizing"],
+          "learningSituations": [
+            {
+              "id": "1as-s6-sit-1",
+              "type": "assessment",
+              "titleEn": "Green Campus Proposal",
+              "titleAr": "مشروع ثانوية خضراء",
+              "objectiveEn": "Propose 3 green improvements using Conditional Type 2.",
+              "promptEn": "Write a short proposal explaining how solar energy could benefit your school."
+            }
+          ],
+          "tasks": ["Contrast Type 1 and Type 2 conditionals", "Draft a 5-line green proposal"],
+          "formativeAssessment": "Proposal paragraph.",
+          "listeningScript": {
+            "title": "Desert Solar Farms",
+            "lines": [
+              { "speaker": "Engineer", "text": "If every school roof used solar panels, it would reduce electricity bills significantly." },
+              { "speaker": "Student", "text": "Wind turbines and solar power make clean energy truly sustainable!" }
+            ]
+          },
+          "readingText": {
+            "title": "Powering the Future Cleanly",
+            "text": "Solar farms in sunny regions and wind turbines along breezy plateaus offer huge benefits. By investing in renewable infrastructure today, nations reduce harmful emissions and build a sustainable economy for tomorrow.",
+            "wordCount": 32
+          },
+          "comprehensionQuestions": [
+            {
+              "id": "1as-s6-q1",
+              "skill": "main_idea",
+              "promptEn": "What is the main benefit of renewable infrastructure?",
+              "promptAr": "ما الفائدة الرئيسية للبنية التحتية المتجددة؟",
+              "options": ["Reducing emissions for a sustainable economy", "Increasing fossil fuel use", "Replacing classrooms"],
+              "correctIndex": 0,
+              "explanationEn": "The text states it reduces emissions and builds a sustainable economy."
+            }
+          ],
+          "practiceItems": [
+            {
+              "id": "1as-s6-p1",
+              "kind": "gap_fill",
+              "promptEn": "If cities expanded electric buses, air pollution ___ drop rapidly.",
+              "promptAr": "أكمل الشرط من النوع الثاني:",
+              "options": ["would", "will", "did"],
+              "correctAnswer": "would"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

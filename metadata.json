@@ -1,0 +1,6 @@
+{
+  "name": "LinguaKids AI",
+  "description": "Interactive AI-powered English learning platform aligned with the Algerian national curriculum from Primary (3AP) through Professional levels.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

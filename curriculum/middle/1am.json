@@ -1,0 +1,691 @@
+{
+  "levelId": "1am",
+  "cycle": "middle",
+  "code": "1AM",
+  "cefrRange": "A1",
+  "examAlignment": "BEM Foundation",
+  "officialSyllabusPlaceholder": {
+    "status": "PLACEHOLDER_FOR_OFFICIAL_MEN_SYLLABUS",
+    "pasteOfficialSyllabusHere": "[OFFICIAL SYLLABUS PLACEHOLDER - 1AM] Paste the official Algerian Ministry of National Education 1st Year Middle School English syllabus sequences and competencies here.",
+    "targetCompetenciesPlaceholder": [
+      "PASTE_1AM_INTERACTION_COMPETENCY_HERE",
+      "PASTE_1AM_INTERPRETATION_COMPETENCY_HERE",
+      "PASTE_1AM_PRODUCTION_COMPETENCY_HERE"
+    ],
+    "officialReferenceNote": "Expanded practice sequences preserving official syllabus placeholder."
+  },
+  "sequences": [
+    {
+      "id": "1am-seq-1",
+      "number": 1,
+      "titleEn": "Me and My Friends",
+      "titleAr": "أنا وأصدقائي",
+      "titleFr": "Moi et mes amis",
+      "theme": "Identity & Introductions",
+      "estimatedMinutes": 25,
+      "sections": [
+        {
+          "id": "1am-seq-1-sec-1",
+          "titleEn": "Introducing Myself and My Country",
+          "titleAr": "تقديم نفسي ووطني",
+          "titleFr": "Me présenter et présenter mon pays",
+          "focusSkills": ["listening", "speaking", "reading", "writing"],
+          "maxNewWords": 6,
+          "vocabulary": [
+            {
+              "id": "1am-w-name",
+              "word": "Name",
+              "phonetic": "/neɪm/",
+              "arabicHint": "اسم",
+              "frenchHint": "Nom",
+              "exampleSentence": "My name is Yacine.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "1am-w-age",
+              "word": "Age",
+              "phonetic": "/eɪdʒ/",
+              "arabicHint": "عمر",
+              "frenchHint": "Âge",
+              "exampleSentence": "I am eleven years old.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "1am-w-country",
+              "word": "Country",
+              "phonetic": "/ˈkʌntri/",
+              "arabicHint": "بلد",
+              "frenchHint": "Pays",
+              "exampleSentence": "Algeria is my wonderful country.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "1am-w-city",
+              "word": "City",
+              "phonetic": "/ˈsɪti/",
+              "arabicHint": "مدينة",
+              "frenchHint": "Ville",
+              "exampleSentence": "I live in a big city.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "1am-w-live",
+              "word": "Live",
+              "phonetic": "/lɪv/",
+              "arabicHint": "يسكن / يعيش",
+              "frenchHint": "Habiter",
+              "exampleSentence": "I live in sunny Oran.",
+              "partOfSpeech": "verb"
+            },
+            {
+              "id": "1am-w-pupil",
+              "word": "Pupil",
+              "phonetic": "/ˈpjuːpl/",
+              "arabicHint": "تلميذ",
+              "frenchHint": "Élève",
+              "exampleSentence": "I am a middle school pupil.",
+              "partOfSpeech": "noun"
+            }
+          ],
+          "grammarFocus": ["Verb 'to be' (am / is / are)", "Subject pronouns (I, he, she)"],
+          "communicativeFunctions": ["Introducing oneself", "Asking about name, age, and hometown"],
+          "learningSituations": [
+            {
+              "id": "1am-s1-sit-1",
+              "type": "initial",
+              "titleEn": "Penpal Welcome Message",
+              "titleAr": "رسالة ترحيب لصديق مراسلة",
+              "objectiveEn": "Write a short 4-line self-introduction.",
+              "promptEn": "Write a short profile card to introduce yourself to a new friend."
+            }
+          ],
+          "tasks": ["Read a short dialogue and complete an ID card", "Write 4 sentences about yourself"],
+          "formativeAssessment": "Short reading comprehension + guided profile paragraph.",
+          "listeningScript": {
+            "title": "New Classmates in Oran",
+            "lines": [
+              { "speaker": "Yacine", "text": "Hello! My name is Yacine. I am eleven years old and I am a pupil in Oran." },
+              { "speaker": "Anes", "text": "Nice to meet you, Yacine! I live in Algiers. Algeria is a wonderful country." }
+            ]
+          },
+          "readingText": {
+            "title": "My Profile Card",
+            "text": "Hello e-pal! My name is Yacine. I am 11 years old. I am a 1AM middle school pupil. I live in Oran, a big sunny city in the west of Algeria. I speak Arabic, English and French.",
+            "wordCount": 37
+          },
+          "comprehensionQuestions": [
+            {
+              "id": "1am-s1-q1",
+              "skill": "main_idea",
+              "promptEn": "What is the purpose of Yacine's text?",
+              "promptAr": "ما الهدف من نص ياسين؟",
+              "options": ["Introducing himself to an e-pal", "Describing his school subjects", "Talking about a trip"],
+              "correctIndex": 0,
+              "explanationEn": "Yacine shares his name, age, city, and languages to introduce himself."
+            },
+            {
+              "id": "1am-s1-q2",
+              "skill": "specific_detail",
+              "promptEn": "Where does Yacine live?",
+              "promptAr": "أين يسكن ياسين؟",
+              "options": ["Oran", "Setif", "Constantine"],
+              "correctIndex": 0,
+              "explanationEn": "The profile says: 'I live in Oran'."
+            }
+          ],
+          "practiceItems": [
+            {
+              "id": "1am-s1-p1",
+              "kind": "gap_fill",
+              "promptEn": "I ___ eleven years old and I live in Oran.",
+              "promptAr": "أكمل الجملة بالفعل المناسب:",
+              "options": ["am", "is", "are"],
+              "correctAnswer": "am"
+            },
+            {
+              "id": "1am-s1-p2",
+              "kind": "word_order",
+              "promptEn": "Order: is / my / Algeria / country.",
+              "promptAr": "رتّب الكلمات:",
+              "options": ["Algeria is my country.", "My country Algeria is.", "Is Algeria country my."],
+              "correctAnswer": "Algeria is my country."
+            }
+          ]
+        },
+        {
+          "id": "1am-seq-1-sec-2",
+          "titleEn": "My School Supplies and Greetings",
+          "titleAr": "أدواتي المدرسية والتحيات",
+          "titleFr": "Mes fournitures scolaires et salutations",
+          "focusSkills": ["listening", "speaking", "reading"],
+          "maxNewWords": 5,
+          "vocabulary": [
+            {
+              "id": "1am-w-schoolbag",
+              "word": "Schoolbag",
+              "phonetic": "/ˈskuːlbæɡ/",
+              "arabicHint": "محفظة مدرسية",
+              "frenchHint": "Cartable",
+              "exampleSentence": "My blue schoolbag is heavy.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "1am-w-notebook",
+              "word": "Notebook",
+              "phonetic": "/ˈnəʊtbʊk/",
+              "arabicHint": "كراس",
+              "frenchHint": "Cahier",
+              "exampleSentence": "Open your English notebook now.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "1am-w-pen",
+              "word": "Pencil",
+              "phonetic": "/ˈpensl/",
+              "arabicHint": "قلم رصاص",
+              "frenchHint": "Crayon",
+              "exampleSentence": "I write with a sharp pencil.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "1am-w-greeting",
+              "word": "Welcome",
+              "phonetic": "/ˈwelkəm/",
+              "arabicHint": "مرحباً",
+              "frenchHint": "Bienvenue",
+              "exampleSentence": "Welcome to our English class.",
+              "partOfSpeech": "expression"
+            },
+            {
+              "id": "1am-w-friend",
+              "word": "Friend",
+              "phonetic": "/frend/",
+              "arabicHint": "صديق",
+              "frenchHint": "Ami",
+              "exampleSentence": "Sami is my best friend.",
+              "partOfSpeech": "noun"
+            }
+          ],
+          "grammarFocus": ["Demonstratives (this / that)", "Articles (a / an)"],
+          "communicativeFunctions": ["Greeting classmates", "Naming classroom objects"],
+          "learningSituations": [
+            {
+              "id": "1am-s2-sit-1",
+              "type": "installing_resources",
+              "titleEn": "First Day in Class",
+              "titleAr": "اليوم الأول في القسم",
+              "objectiveEn": "Greet a friend and name 3 school objects.",
+              "promptEn": "Greet your deskmate and ask what is inside their schoolbag."
+            }
+          ],
+          "tasks": ["Match classroom words with meanings", "Practice short greetings"],
+          "formativeAssessment": "Oral naming of 5 classroom supplies.",
+          "listeningScript": {
+            "title": "Inside My Bag",
+            "lines": [
+              { "speaker": "Lina", "text": "Good morning, Sami! Welcome to class." },
+              { "speaker": "Sami", "text": "Good morning, Lina! Look, I have a new notebook and a blue pencil." }
+            ]
+          },
+          "readingText": {
+            "title": "Ready for School",
+            "text": "Every morning, Lina checks her schoolbag. Inside, she keeps two notebooks, a pencil case, and a ruler. She smiles and greets her friend Sami at the school gate.",
+            "wordCount": 30
+          },
+          "comprehensionQuestions": [
+            {
+              "id": "1am-s2-q1",
+              "skill": "specific_detail",
+              "promptEn": "How many notebooks are in Lina's schoolbag?",
+              "promptAr": "كم عدد الكراريس في محفظة لينا؟",
+              "options": ["Two notebooks", "Four notebooks", "One pencil"],
+              "correctIndex": 0,
+              "explanationEn": "The text states she keeps two notebooks inside."
+            }
+          ],
+          "practiceItems": [
+            {
+              "id": "1am-s2-p1",
+              "kind": "gap_fill",
+              "promptEn": "This is ___ orange notebook.",
+              "promptAr": "اختر أداة التنكير الصحيحة:",
+              "options": ["an", "a", "are"],
+              "correctAnswer": "an"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1am-seq-2",
+      "number": 2,
+      "titleEn": "Me and My Family",
+      "titleAr": "أنا وعائلتي",
+      "titleFr": "Moi et ma famille",
+      "theme": "Family Members & Jobs",
+      "estimatedMinutes": 25,
+      "sections": [
+        {
+          "id": "1am-seq-2-sec-1",
+          "titleEn": "Family Members and Ages",
+          "titleAr": "أفراد العائلة وأعمارهم",
+          "titleFr": "Les membres de la famille",
+          "focusSkills": ["listening", "speaking", "reading", "writing"],
+          "maxNewWords": 5,
+          "vocabulary": [
+            {
+              "id": "1am-w-father",
+              "word": "Father",
+              "phonetic": "/ˈfɑːðə/",
+              "arabicHint": "أب",
+              "frenchHint": "Père",
+              "exampleSentence": "My father loves reading books.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "1am-w-mother",
+              "word": "Mother",
+              "phonetic": "/ˈmʌðə/",
+              "arabicHint": "أم",
+              "frenchHint": "Mère",
+              "exampleSentence": "My mother cooks delicious soup.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "1am-w-brother",
+              "word": "Brother",
+              "phonetic": "/ˈbrʌðə/",
+              "arabicHint": "أخ",
+              "frenchHint": "Frère",
+              "exampleSentence": "My younger brother plays football.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "1am-w-sister",
+              "word": "Sister",
+              "phonetic": "/ˈsɪstə/",
+              "arabicHint": "أخت",
+              "frenchHint": "Sœur",
+              "exampleSentence": "My older sister studies medicine.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "1am-w-family",
+              "word": "Family",
+              "phonetic": "/ˈfæməli/",
+              "arabicHint": "عائلة",
+              "frenchHint": "Famille",
+              "exampleSentence": "I love my kind family.",
+              "partOfSpeech": "noun"
+            }
+          ],
+          "grammarFocus": ["Possessive adjectives (my, his, her)", "Question word 'Who'"],
+          "communicativeFunctions": ["Introducing family members"],
+          "learningSituations": [
+            {
+              "id": "1am-s3-sit-1",
+              "type": "initial",
+              "titleEn": "Family Photo Album",
+              "titleAr": "ألبوم صور العائلة",
+              "objectiveEn": "Present 4 members of your family.",
+              "promptEn": "Show a family photo and introduce each member with their age."
+            }
+          ],
+          "tasks": ["Draw a simple family tree", "Write 3 sentences using my, his, her"],
+          "formativeAssessment": "Write a 4-sentence family caption.",
+          "listeningScript": {
+            "title": "A Warm Family",
+            "lines": [
+              { "speaker": "Meriem", "text": "Look at this photo! This is my father Karim and my mother Salima." },
+              { "speaker": "Amine", "text": "Who is that boy? Is he your brother?" },
+              { "speaker": "Meriem", "text": "Yes, he is my brother. His name is Adam." }
+            ]
+          },
+          "readingText": {
+            "title": "Meriem's Family Tree",
+            "text": "Meriem lives with her family in Constantine. Her father is an engineer and her mother is a teacher. She has one brother, Adam, and one sister, Nour.",
+            "wordCount": 28
+          },
+          "comprehensionQuestions": [
+            {
+              "id": "1am-s3-q1",
+              "skill": "specific_detail",
+              "promptEn": "Where does Meriem's family live?",
+              "promptAr": "أين تسكن عائلة مريم؟",
+              "options": ["Constantine", "Tlemcen", "Bejaia"],
+              "correctIndex": 0,
+              "explanationEn": "The text clearly states she lives in Constantine."
+            }
+          ],
+          "practiceItems": [
+            {
+              "id": "1am-s3-p1",
+              "kind": "gap_fill",
+              "promptEn": "This is my sister. ___ name is Nour.",
+              "promptAr": "أكمل بصفة الملكية المناسبة:",
+              "options": ["Her", "His", "My"],
+              "correctAnswer": "Her"
+            }
+          ]
+        },
+        {
+          "id": "1am-seq-2-sec-2",
+          "titleEn": "Jobs and Workplaces",
+          "titleAr": "المهن وأماكن العمل",
+          "titleFr": "Les métiers et lieux de travail",
+          "focusSkills": ["listening", "speaking", "reading", "writing"],
+          "maxNewWords": 5,
+          "vocabulary": [
+            {
+              "id": "1am-w-teacher",
+              "word": "Teacher",
+              "phonetic": "/ˈtiːtʃə/",
+              "arabicHint": "أستاذ / معلم",
+              "frenchHint": "Enseignant",
+              "exampleSentence": "Our English teacher is helpful.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "1am-w-doctor",
+              "word": "Doctor",
+              "phonetic": "/ˈdɒktə/",
+              "arabicHint": "طبيب",
+              "frenchHint": "Médecin",
+              "exampleSentence": "The doctor works at hospital.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "1am-w-nurse",
+              "word": "Nurse",
+              "phonetic": "/nɜːs/",
+              "arabicHint": "ممرض",
+              "frenchHint": "Infirmier",
+              "exampleSentence": "A kind nurse helps patients.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "1am-w-farmer",
+              "word": "Farmer",
+              "phonetic": "/ˈfɑːmə/",
+              "arabicHint": "فلاح",
+              "frenchHint": "Agriculteur",
+              "exampleSentence": "The farmer grows fresh olives.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "1am-w-work",
+              "word": "Work",
+              "phonetic": "/wɜːk/",
+              "arabicHint": "يعمل",
+              "frenchHint": "Travailler",
+              "exampleSentence": "My parents work every morning.",
+              "partOfSpeech": "verb"
+            }
+          ],
+          "grammarFocus": ["Present simple with he/she (-s)", "What does he/she do?"],
+          "communicativeFunctions": ["Asking and talking about jobs"],
+          "learningSituations": [
+            {
+              "id": "1am-s4-sit-1",
+              "type": "integration",
+              "titleEn": "My Dream Job",
+              "titleAr": "مهنة أحلامي",
+              "objectiveEn": "Describe a family member's job and workplace.",
+              "promptEn": "Tell your class what your parents do and what job you want."
+            }
+          ],
+          "tasks": ["Match jobs with workplaces", "Write 3 sentences in the present simple"],
+          "formativeAssessment": "Short job card quiz.",
+          "listeningScript": {
+            "title": "Guess the Job",
+            "lines": [
+              { "speaker": "Karim", "text": "My uncle works in a green farm near Blida. He grows oranges." },
+              { "speaker": "Ines", "text": "He is a farmer! My aunt is a nurse in a big hospital." }
+            ]
+          },
+          "readingText": {
+            "title": "Helpful Hands",
+            "text": "Every town needs hard-working people. A teacher helps pupils learn at school. A doctor and a nurse care for sick people. A farmer grows healthy food for everyone.",
+            "wordCount": 29
+          },
+          "comprehensionQuestions": [
+            {
+              "id": "1am-s4-q1",
+              "skill": "main_idea",
+              "promptEn": "Who grows healthy food for the town?",
+              "promptAr": "من يزرع الطعام الصحي للمدينة؟",
+              "options": ["The farmer", "The teacher", "The nurse"],
+              "correctIndex": 0,
+              "explanationEn": "The text says: 'A farmer grows healthy food for everyone'."
+            }
+          ],
+          "practiceItems": [
+            {
+              "id": "1am-s4-p1",
+              "kind": "gap_fill",
+              "promptEn": "My aunt is a doctor. She ___ in a clinic.",
+              "promptAr": "اختر التصريف الصحيح للفعل:",
+              "options": ["works", "work", "working"],
+              "correctAnswer": "works"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1am-seq-3",
+      "number": 3,
+      "titleEn": "Me and My Daily Activities",
+      "titleAr": "أنا وأنشطتي اليومية",
+      "titleFr": "Moi et mes activités quotidiennes",
+      "theme": "Daily Routines & Telling Time",
+      "estimatedMinutes": 25,
+      "sections": [
+        {
+          "id": "1am-seq-3-sec-1",
+          "titleEn": "Morning and Evening Routine",
+          "titleAr": "روتيني الصباحي والمسائي",
+          "titleFr": "La routine du matin et du soir",
+          "focusSkills": ["listening", "speaking", "reading", "writing"],
+          "maxNewWords": 5,
+          "vocabulary": [
+            {
+              "id": "1am-w-wakeup",
+              "word": "Morning",
+              "phonetic": "/ˈmɔːnɪŋ/",
+              "arabicHint": "صباح",
+              "frenchHint": "Matin",
+              "exampleSentence": "I wake up every morning.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "1am-w-breakfast",
+              "word": "Breakfast",
+              "phonetic": "/ˈbrekfəst/",
+              "arabicHint": "فطور الصباح",
+              "frenchHint": "Petit-déjeuner",
+              "exampleSentence": "I eat healthy breakfast early.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "1am-w-homework",
+              "word": "Homework",
+              "phonetic": "/ˈhəʊmwɜːk/",
+              "arabicHint": "واجب منزلي",
+              "frenchHint": "Devoirs",
+              "exampleSentence": "I finish my homework daily.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "1am-w-sleep",
+              "word": "Sleep",
+              "phonetic": "/sliːp/",
+              "arabicHint": "ينام",
+              "frenchHint": "Dormir",
+              "exampleSentence": "Good pupils sleep early tonight.",
+              "partOfSpeech": "verb"
+            },
+            {
+              "id": "1am-w-clock",
+              "word": "Clock",
+              "phonetic": "/klɒk/",
+              "arabicHint": "ساعة حائط",
+              "frenchHint": "Horloge",
+              "exampleSentence": "Look at the wall clock.",
+              "partOfSpeech": "noun"
+            }
+          ],
+          "grammarFocus": ["Present simple affirmative (I get up at 7:00)", "Preposition 'at' with time"],
+          "communicativeFunctions": ["Describing daily routine", "Telling the time"],
+          "learningSituations": [
+            {
+              "id": "1am-s5-sit-1",
+              "type": "installing_resources",
+              "titleEn": "My School Day Schedule",
+              "titleAr": "جدول يومي الدراسي",
+              "objectiveEn": "Describe 4 daily actions with clock times.",
+              "promptEn": "Write your weekday routine from 7:00 AM to 9:00 PM."
+            }
+          ],
+          "tasks": ["Order daily routine cards", "Read times on a clock"],
+          "formativeAssessment": "Complete a 5-step daily schedule.",
+          "listeningScript": {
+            "title": "Nadir's School Day",
+            "lines": [
+              { "speaker": "Nadir", "text": "I wake up at seven o'clock and have breakfast with my family." },
+              { "speaker": "Nadir", "text": "At five in the afternoon, I do my homework and read a book." }
+            ]
+          },
+          "readingText": {
+            "title": "A Balanced Day",
+            "text": "Rania has a tidy daily routine. She wakes up at 6:30, eats breakfast, and walks to school at 7:45. After school, she completes her homework before dinner and goes to sleep at 9:30.",
+            "wordCount": 34
+          },
+          "comprehensionQuestions": [
+            {
+              "id": "1am-s5-q1",
+              "skill": "specific_detail",
+              "promptEn": "When does Rania do her homework?",
+              "promptAr": "متى تنجز رانيا واجباتها؟",
+              "options": ["Before dinner", "At midnight", "Before breakfast"],
+              "correctIndex": 0,
+              "explanationEn": "The text states she completes her homework before dinner."
+            }
+          ],
+          "practiceItems": [
+            {
+              "id": "1am-s5-p1",
+              "kind": "gap_fill",
+              "promptEn": "I go to school ___ eight o'clock.",
+              "promptAr": "اختر حرف الجر المناسب للوقت:",
+              "options": ["at", "in", "on"],
+              "correctAnswer": "at"
+            }
+          ]
+        },
+        {
+          "id": "1am-seq-3-sec-2",
+          "titleEn": "School Rules and Weekend Fun",
+          "titleAr": "قوانين القسم وعطلة نهاية الأسبوع",
+          "titleFr": "Règles de classe et week-end",
+          "focusSkills": ["speaking", "reading", "writing"],
+          "maxNewWords": 5,
+          "vocabulary": [
+            {
+              "id": "1am-w-listen",
+              "word": "Listen",
+              "phonetic": "/ˈlɪsn/",
+              "arabicHint": "يستمع",
+              "frenchHint": "Écouter",
+              "exampleSentence": "We listen carefully in class.",
+              "partOfSpeech": "verb"
+            },
+            {
+              "id": "1am-w-respect",
+              "word": "Respect",
+              "phonetic": "/rɪˈspekt/",
+              "arabicHint": "يحترم",
+              "frenchHint": "Respecter",
+              "exampleSentence": "Always respect teachers and friends.",
+              "partOfSpeech": "verb"
+            },
+            {
+              "id": "1am-w-clean",
+              "word": "Clean",
+              "phonetic": "/kliːn/",
+              "arabicHint": "نظيف / ينظف",
+              "frenchHint": "Propre / Nettoyer",
+              "exampleSentence": "Keep our green classroom clean.",
+              "partOfSpeech": "adjective"
+            },
+            {
+              "id": "1am-w-weekend",
+              "word": "Weekend",
+              "phonetic": "/ˌwiːkˈend/",
+              "arabicHint": "عطلة نهاية الأسبوع",
+              "frenchHint": "Week-end",
+              "exampleSentence": "I visit grandparents every weekend.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "1am-w-read",
+              "word": "Library",
+              "phonetic": "/ˈlaɪbrəri/",
+              "arabicHint": "مكتبة",
+              "frenchHint": "Bibliothèque",
+              "exampleSentence": "We read stories at library.",
+              "partOfSpeech": "noun"
+            }
+          ],
+          "grammarFocus": ["Imperatives (Listen! Keep clean!)", "Present simple negative (I don't...)"],
+          "communicativeFunctions": ["Following classroom rules", "Talking about weekend habits"],
+          "learningSituations": [
+            {
+              "id": "1am-s6-sit-1",
+              "type": "assessment",
+              "titleEn": "My Class Charter",
+              "titleAr": "ميثاق قسمي",
+              "objectiveEn": "Write 3 positive school rules and 2 weekend activities.",
+              "promptEn": "Create a polite classroom poster in English."
+            }
+          ],
+          "tasks": ["Write 3 classroom rules", "Share one weekend activity"],
+          "formativeAssessment": "Mini poster + exit reflection.",
+          "listeningScript": {
+            "title": "Our Happy Classroom",
+            "lines": [
+              { "speaker": "Teacher", "text": "Please listen carefully, raise your hand, and keep our classroom clean!" },
+              { "speaker": "Class", "text": "Yes, teacher! We respect everyone in our school." }
+            ]
+          },
+          "readingText": {
+            "title": "Friday Weekend",
+            "text": "On the weekend, Yacine does not wake up at 6:30. He visits his grandparents, plays chess with his cousin, and borrows an adventure story from the local library.",
+            "wordCount": 29
+          },
+          "comprehensionQuestions": [
+            {
+              "id": "1am-s6-q1",
+              "skill": "specific_detail",
+              "promptEn": "Where does Yacine borrow a story?",
+              "promptAr": "من أين يستعير ياسين القصة؟",
+              "options": ["From the local library", "From the stadium", "From the bakery"],
+              "correctIndex": 0,
+              "explanationEn": "The text says he borrows an adventure story from the local library."
+            }
+          ],
+          "practiceItems": [
+            {
+              "id": "1am-s6-p1",
+              "kind": "gap_fill",
+              "promptEn": "Keep our classroom ___ and tidy.",
+              "promptAr": "اختر الصفة المناسبة:",
+              "options": ["clean", "library", "weekend"],
+              "correctAnswer": "clean"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">تعلم مع بسمة</string>
+    <string name="title_activity_main">تعلم مع بسمة</string>
+    <string name="package_name">com.linguakids.ai</string>
+    <string name="custom_url_scheme">com.linguakids.ai</string>
+</resources>

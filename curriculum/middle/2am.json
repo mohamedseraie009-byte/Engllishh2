@@ -1,0 +1,668 @@
+{
+  "levelId": "2am",
+  "cycle": "middle",
+  "code": "2AM",
+  "cefrRange": "A1+",
+  "examAlignment": "BEM Progression",
+  "officialSyllabusPlaceholder": {
+    "status": "PLACEHOLDER_FOR_OFFICIAL_MEN_SYLLABUS",
+    "pasteOfficialSyllabusHere": "[OFFICIAL SYLLABUS PLACEHOLDER - 2AM] Paste the official Algerian Ministry of National Education 2nd Year Middle School English syllabus sequences and competencies here.",
+    "targetCompetenciesPlaceholder": [
+      "PASTE_2AM_INTERACTION_COMPETENCY_HERE",
+      "PASTE_2AM_INTERPRETATION_COMPETENCY_HERE",
+      "PASTE_2AM_PRODUCTION_COMPETENCY_HERE"
+    ],
+    "officialReferenceNote": "Expanded practice sequences preserving official syllabus placeholder."
+  },
+  "sequences": [
+    {
+      "id": "2am-seq-1",
+      "number": 1,
+      "titleEn": "Me, My Friends and My Family",
+      "titleAr": "أنا وأصدقائي وعائلتي",
+      "titleFr": "Moi, mes amis et ma famille",
+      "theme": "Physical Description, Clothing & Hobbies",
+      "estimatedMinutes": 25,
+      "sections": [
+        {
+          "id": "2am-seq-1-sec-1",
+          "titleEn": "Describing Physical Appearance",
+          "titleAr": "وصف المظهر الجسدي",
+          "titleFr": "Décrire l'apparence physique",
+          "focusSkills": ["listening", "speaking", "reading", "writing"],
+          "maxNewWords": 5,
+          "vocabulary": [
+            {
+              "id": "2am-w-tall",
+              "word": "Tall",
+              "phonetic": "/tɔːl/",
+              "arabicHint": "طويل القامة",
+              "frenchHint": "Grand",
+              "exampleSentence": "My basketball teammate is tall.",
+              "partOfSpeech": "adjective"
+            },
+            {
+              "id": "2am-w-slim",
+              "word": "Slim",
+              "phonetic": "/slɪm/",
+              "arabicHint": "نحيف",
+              "frenchHint": "Mince",
+              "exampleSentence": "The runner looks very slim.",
+              "partOfSpeech": "adjective"
+            },
+            {
+              "id": "2am-w-curly",
+              "word": "Curly",
+              "phonetic": "/ˈkɜːli/",
+              "arabicHint": "مجعد",
+              "frenchHint": "Bouclé",
+              "exampleSentence": "Amira has short curly hair.",
+              "partOfSpeech": "adjective"
+            },
+            {
+              "id": "2am-w-glasses",
+              "word": "Glasses",
+              "phonetic": "/ˈɡlɑːsɪz/",
+              "arabicHint": "نظارات",
+              "frenchHint": "Lunettes",
+              "exampleSentence": "My friend wears round glasses.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "2am-w-hobby",
+              "word": "Hobby",
+              "phonetic": "/ˈhɒbi/",
+              "arabicHint": "هواية",
+              "frenchHint": "Loisir",
+              "exampleSentence": "Painting is my favorite hobby.",
+              "partOfSpeech": "noun"
+            }
+          ],
+          "grammarFocus": ["Verb 'have got' / 'has got'", "Present simple for likes (like + V-ing)"],
+          "communicativeFunctions": ["Describing height, hair, and eyes", "Talking about hobbies"],
+          "learningSituations": [
+            {
+              "id": "2am-s1-sit-1",
+              "type": "initial",
+              "titleEn": "Describe a Classmate",
+              "titleAr": "وصف زميل في القسم",
+              "objectiveEn": "Describe a friend's physical appearance and hobbies.",
+              "promptEn": "Write a 5-line portrait of your best friend without saying their name."
+            }
+          ],
+          "tasks": ["Read a portrait and guess who it is", "Write a description of your friend"],
+          "formativeAssessment": "Short description paragraph.",
+          "listeningScript": {
+            "title": "Meet My Cousin",
+            "lines": [
+              { "speaker": "Rayan", "text": "My cousin Tariq is tall and slim. He has short curly hair and wears glasses." },
+              { "speaker": "Nour", "text": "What is his favorite hobby? Does he play chess or football?" },
+              { "speaker": "Rayan", "text": "He loves playing chess and reading science magazines." }
+            ]
+          },
+          "readingText": {
+            "title": "My Best Friend Amira",
+            "text": "Amira is twelve years old. She is of medium height and quite slim. She has dark curly hair, brown eyes, and a bright smile. In her free time, Amira enjoys painting landscapes and cycling.",
+            "wordCount": 34
+          },
+          "comprehensionQuestions": [
+            {
+              "id": "2am-s1-q1",
+              "skill": "specific_detail",
+              "promptEn": "What are Amira's hobbies?",
+              "promptAr": "ما هي هوايات أميرة؟",
+              "options": ["Painting landscapes and cycling", "Swimming and cooking", "Singing only"],
+              "correctIndex": 0,
+              "explanationEn": "The text states she enjoys painting landscapes and cycling."
+            }
+          ],
+          "practiceItems": [
+            {
+              "id": "2am-s1-p1",
+              "kind": "gap_fill",
+              "promptEn": "Tariq ___ short curly hair and glasses.",
+              "promptAr": "اختر الفعل الصحيح:",
+              "options": ["has", "have", "are"],
+              "correctAnswer": "has"
+            }
+          ]
+        },
+        {
+          "id": "2am-seq-1-sec-2",
+          "titleEn": "Clothing and My House",
+          "titleAr": "الملابس ومنزلي",
+          "titleFr": "Les vêtements et ma maison",
+          "focusSkills": ["listening", "speaking", "reading"],
+          "maxNewWords": 5,
+          "vocabulary": [
+            {
+              "id": "2am-w-jacket",
+              "word": "Jacket",
+              "phonetic": "/ˈdʒækɪt/",
+              "arabicHint": "سترة",
+              "frenchHint": "Veste",
+              "exampleSentence": "He wears a warm jacket.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "2am-w-trainers",
+              "word": "Trainers",
+              "phonetic": "/ˈtreɪnəz/",
+              "arabicHint": "حذاء رياضي",
+              "frenchHint": "Baskets",
+              "exampleSentence": "Put on clean white trainers.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "2am-w-kitchen",
+              "word": "Kitchen",
+              "phonetic": "/ˈkɪtʃɪn/",
+              "arabicHint": "مطبخ",
+              "frenchHint": "Cuisine",
+              "exampleSentence": "Our bright kitchen smells wonderful.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "2am-w-bedroom",
+              "word": "Bedroom",
+              "phonetic": "/ˈbedruːm/",
+              "arabicHint": "غرفة نوم",
+              "frenchHint": "Chambre",
+              "exampleSentence": "My cozy bedroom has bookshelves.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "2am-w-garden",
+              "word": "Garden",
+              "phonetic": "/ˈɡɑːdn/",
+              "arabicHint": "حديقة",
+              "frenchHint": "Jardin",
+              "exampleSentence": "Grandma waters flowers in garden.",
+              "partOfSpeech": "noun"
+            }
+          ],
+          "grammarFocus": ["Prepositions of place (next to, opposite, between)", "There is / There are"],
+          "communicativeFunctions": ["Describing outfits", "Locating rooms in a house"],
+          "learningSituations": [
+            {
+              "id": "2am-s2-sit-1",
+              "type": "installing_resources",
+              "titleEn": "A Tour of My Home",
+              "titleAr": "جولة في منزلي",
+              "objectiveEn": "Locate rooms using prepositions of place.",
+              "promptEn": "Draw a floor plan of your home and describe where 3 rooms are."
+            }
+          ],
+          "tasks": ["Label rooms on a house plan", "Describe what a friend is wearing"],
+          "formativeAssessment": "Short home description with prepositions.",
+          "listeningScript": {
+            "title": "Welcome to Our Home",
+            "lines": [
+              { "speaker": "Yasmine", "text": "Our house has a sunny living room, a kitchen, and three bedrooms." },
+              { "speaker": "Lilia", "text": "Where is your bedroom? Is it opposite the garden?" },
+              { "speaker": "Yasmine", "text": "Yes, my bedroom is next to the bathroom and overlooks the garden." }
+            ]
+          },
+          "readingText": {
+            "title": "Our Cozy Home",
+            "text": "We live in a comfortable house in Tipaza. Next to the kitchen, there is a bright dining room. Upstairs, my bedroom is opposite my brother's room. Outside, our small garden has two lemon trees.",
+            "wordCount": 34
+          },
+          "comprehensionQuestions": [
+            {
+              "id": "2am-s2-q1",
+              "skill": "specific_detail",
+              "promptEn": "What grows in the small garden?",
+              "promptAr": "ماذا يوجد في الحديقة الصغيرة؟",
+              "options": ["Two lemon trees", "Apple trees", "Palm trees"],
+              "correctIndex": 0,
+              "explanationEn": "The text mentions two lemon trees in the garden."
+            }
+          ],
+          "practiceItems": [
+            {
+              "id": "2am-s2-p1",
+              "kind": "gap_fill",
+              "promptEn": "There ___ three bedrooms upstairs in our house.",
+              "promptAr": "أكمل الجملة:",
+              "options": ["are", "is", "am"],
+              "correctAnswer": "are"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2am-seq-2",
+      "number": 2,
+      "titleEn": "Me and My Shopping",
+      "titleAr": "أنا والتسوق",
+      "titleFr": "Moi et mes courses",
+      "theme": "Food, Markets & Quantities",
+      "estimatedMinutes": 25,
+      "sections": [
+        {
+          "id": "2am-seq-2-sec-1",
+          "titleEn": "At the Grocery Market",
+          "titleAr": "في سوق البقالة",
+          "titleFr": "Au marché alimentaire",
+          "focusSkills": ["listening", "speaking", "reading"],
+          "maxNewWords": 5,
+          "vocabulary": [
+            {
+              "id": "2am-w-bread",
+              "word": "Bread",
+              "phonetic": "/bred/",
+              "arabicHint": "خبز",
+              "frenchHint": "Pain",
+              "exampleSentence": "We buy fresh warm bread.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "2am-w-cheese",
+              "word": "Cheese",
+              "phonetic": "/tʃiːz/",
+              "arabicHint": "جبن",
+              "frenchHint": "Fromage",
+              "exampleSentence": "Please pass the white cheese.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "2am-w-olive",
+              "word": "Olives",
+              "phonetic": "/ˈɒlɪvz/",
+              "arabicHint": "زيتون",
+              "frenchHint": "Olives",
+              "exampleSentence": "Kabylia produces rich green olives.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "2am-w-price",
+              "word": "Price",
+              "phonetic": "/praɪs/",
+              "arabicHint": "سعر",
+              "frenchHint": "Prix",
+              "exampleSentence": "Check the price before buying.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "2am-w-basket",
+              "word": "Basket",
+              "phonetic": "/ˈbɑːskɪt/",
+              "arabicHint": "سلة",
+              "frenchHint": "Panier",
+              "exampleSentence": "Put ripe tomatoes in basket.",
+              "partOfSpeech": "noun"
+            }
+          ],
+          "grammarFocus": ["Countable vs Uncountable nouns", "How much / How many", "Some / Any"],
+          "communicativeFunctions": ["Asking about prices and quantities", "Polite shopping dialogue"],
+          "learningSituations": [
+            {
+              "id": "2am-s3-sit-1",
+              "type": "initial",
+              "titleEn": "Shopping List Roleplay",
+              "titleAr": "قائمة التسوق",
+              "objectiveEn": "Roleplay buying food using how much / how many.",
+              "promptEn": "Write a polite conversation between a shopper and a greengrocer."
+            }
+          ],
+          "tasks": ["Sort countable and uncountable food items", "Ask for prices politely"],
+          "formativeAssessment": "Fill in a shopping list with quantities.",
+          "listeningScript": {
+            "title": "Saturday Market",
+            "lines": [
+              { "speaker": "Customer", "text": "Good morning! How much are the green olives, please?" },
+              { "speaker": "Seller", "text": "They are 400 dinars a kilo. Would you like some fresh bread too?" }
+            ]
+          },
+          "readingText": {
+            "title": "Preparing Couscous",
+            "text": "On Friday morning, Karim goes to the local market with a woven basket. He needs some carrots, two kilos of potatoes, some chickpeas, and a bottle of olive oil for lunch.",
+            "wordCount": 32
+          },
+          "comprehensionQuestions": [
+            {
+              "id": "2am-s3-q1",
+              "skill": "specific_detail",
+              "promptEn": "How many kilos of potatoes does Karim buy?",
+              "promptAr": "كم كيلوغراماً من البطاطا يشتري كريم؟",
+              "options": ["Two kilos", "Five kilos", "One kilo"],
+              "correctIndex": 0,
+              "explanationEn": "The text says: 'two kilos of potatoes'."
+            }
+          ],
+          "practiceItems": [
+            {
+              "id": "2am-s3-p1",
+              "kind": "gap_fill",
+              "promptEn": "How ___ olive oil do we need for the salad?",
+              "promptAr": "اختر أداة الاستفهام المناسبة لغير المعدود:",
+              "options": ["much", "many", "some"],
+              "correctAnswer": "much"
+            }
+          ]
+        },
+        {
+          "id": "2am-seq-2-sec-2",
+          "titleEn": "Healthy Eating Habits",
+          "titleAr": "عادات الأكل الصحي",
+          "titleFr": "Habitudes alimentaires saines",
+          "focusSkills": ["reading", "writing", "speaking"],
+          "maxNewWords": 5,
+          "vocabulary": [
+            {
+              "id": "2am-w-healthy",
+              "word": "Healthy",
+              "phonetic": "/ˈhelθi/",
+              "arabicHint": "صحي",
+              "frenchHint": "Sain",
+              "exampleSentence": "Fresh fruit keeps us healthy.",
+              "partOfSpeech": "adjective"
+            },
+            {
+              "id": "2am-w-sugar",
+              "word": "Sugar",
+              "phonetic": "/ˈʃʊɡə/",
+              "arabicHint": "سكر",
+              "frenchHint": "Sucre",
+              "exampleSentence": "Too much sugar hurts teeth.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "2am-w-water",
+              "word": "Water",
+              "phonetic": "/ˈwɔːtə/",
+              "arabicHint": "ماء",
+              "frenchHint": "Eau",
+              "exampleSentence": "Drink enough clean water daily.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "2am-w-exercise",
+              "word": "Exercise",
+              "phonetic": "/ˈeksəsaɪz/",
+              "arabicHint": "تمرين رياضي",
+              "frenchHint": "Exercice",
+              "exampleSentence": "Daily exercise makes muscles strong.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "2am-w-avoid",
+              "word": "Avoid",
+              "phonetic": "/əˈvɔɪd/",
+              "arabicHint": "يتجنب",
+              "frenchHint": "Éviter",
+              "exampleSentence": "Avoid eating salty snacks late.",
+              "partOfSpeech": "verb"
+            }
+          ],
+          "grammarFocus": ["Should / Shouldn't for advice"],
+          "communicativeFunctions": ["Giving health and nutrition advice"],
+          "learningSituations": [
+            {
+              "id": "2am-s4-sit-1",
+              "type": "integration",
+              "titleEn": "School Health Leaflet",
+              "titleAr": "مطوية الصحة المدرسية",
+              "objectiveEn": "Give 4 pieces of nutrition advice using should/shouldn't.",
+              "promptEn": "Write advice for a friend who eats too many sweets."
+            }
+          ],
+          "tasks": ["Write 3 'should' sentences", "Give 2 'shouldn't' tips"],
+          "formativeAssessment": "Short health advice card.",
+          "listeningScript": {
+            "title": "School Nurse Advice",
+            "lines": [
+              { "speaker": "Nurse", "text": "You should eat vegetables every day and drink plenty of water." },
+              { "speaker": "Pupil", "text": "Should we avoid sugary drinks before sleep?" },
+              { "speaker": "Nurse", "text": "Yes, you shouldn't consume too much sugar." }
+            ]
+          },
+          "readingText": {
+            "title": "Stay Fit and Active",
+            "text": "Healthy habits start young. Pupils should eat balanced meals with fruit, vegetables, and whole bread. They should also exercise for thirty minutes daily and avoid excessive sugar or fast food.",
+            "wordCount": 31
+          },
+          "comprehensionQuestions": [
+            {
+              "id": "2am-s4-q1",
+              "skill": "main_idea",
+              "promptEn": "How long should pupils exercise every day?",
+              "promptAr": "كم دقيقة يُنصح بممارسة الرياضة يومياً؟",
+              "options": ["Thirty minutes", "Five minutes", "Three hours"],
+              "correctIndex": 0,
+              "explanationEn": "The text recommends thirty minutes of daily exercise."
+            }
+          ],
+          "practiceItems": [
+            {
+              "id": "2am-s4-p1",
+              "kind": "gap_fill",
+              "promptEn": "You ___ drink fresh water instead of soda.",
+              "promptAr": "اختر كلمة النصيحة المناسبة:",
+              "options": ["should", "shouldn't", "mustn't"],
+              "correctAnswer": "should"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2am-seq-3",
+      "number": 3,
+      "titleEn": "Me and My Travels",
+      "titleAr": "أنا وأسفاري",
+      "titleFr": "Moi et mes voyages",
+      "theme": "Algerian Cities, Weather & Future Plans",
+      "estimatedMinutes": 25,
+      "sections": [
+        {
+          "id": "2am-seq-3-sec-1",
+          "titleEn": "Weather and Seasons",
+          "titleAr": "الطقس والفصول",
+          "titleFr": "La météo et les saisons",
+          "focusSkills": ["listening", "speaking", "reading"],
+          "maxNewWords": 5,
+          "vocabulary": [
+            {
+              "id": "2am-w-sunny",
+              "word": "Sunny",
+              "phonetic": "/ˈsʌni/",
+              "arabicHint": "مشمس",
+              "frenchHint": "Ensoleillé",
+              "exampleSentence": "Bejaia is warm and sunny.",
+              "partOfSpeech": "adjective"
+            },
+            {
+              "id": "2am-w-rainy",
+              "word": "Rainy",
+              "phonetic": "/ˈreɪni/",
+              "arabicHint": "ممطر",
+              "frenchHint": "Pluvieux",
+              "exampleSentence": "Winter mornings can feel rainy.",
+              "partOfSpeech": "adjective"
+            },
+            {
+              "id": "2am-w-windy",
+              "word": "Windy",
+              "phonetic": "/ˈwɪndi/",
+              "arabicHint": "عاصف / كثير الرياح",
+              "frenchHint": "Venteux",
+              "exampleSentence": "Coastal cliffs feel quite windy.",
+              "partOfSpeech": "adjective"
+            },
+            {
+              "id": "2am-w-desert",
+              "word": "Desert",
+              "phonetic": "/ˈdezət/",
+              "arabicHint": "صحراء",
+              "frenchHint": "Désert",
+              "exampleSentence": "Golden dunes cross the desert.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "2am-w-mountain",
+              "word": "Mountain",
+              "phonetic": "/ˈmaʊntɪn/",
+              "arabicHint": "جبل",
+              "frenchHint": "Montagne",
+              "exampleSentence": "Snow covers the tall mountain.",
+              "partOfSpeech": "noun"
+            }
+          ],
+          "grammarFocus": ["Future with 'going to' / 'will'", "Weather adjectives"],
+          "communicativeFunctions": ["Forecasting weather", "Planning a trip"],
+          "learningSituations": [
+            {
+              "id": "2am-s5-sit-1",
+              "type": "installing_resources",
+              "titleEn": "Holiday Forecast",
+              "titleAr": "نشرة طقس العطلة",
+              "objectiveEn": "Describe weather across north and south Algeria.",
+              "promptEn": "Present a short weather report for two Algerian cities."
+            }
+          ],
+          "tasks": ["Match weather words to seasons", "Write 2 weekend weather predictions"],
+          "formativeAssessment": "2-city weather report.",
+          "listeningScript": {
+            "title": "Weekend Weather",
+            "lines": [
+              { "speaker": "Presenter", "text": "Tomorrow in Algiers it will be sunny, while Chrea mountain will be cold and snowy." },
+              { "speaker": "Presenter", "text": "In Tamanrasset, the desert sky will stay clear and warm." }
+            ]
+          },
+          "readingText": {
+            "title": "Seasons Across Algeria",
+            "text": "Algeria has diverse weather. In spring, coastal towns are mild and sunny. In winter, mountain peaks receive white snow while the desert stays dry and pleasant during the day.",
+            "wordCount": 31
+          },
+          "comprehensionQuestions": [
+            {
+              "id": "2am-s5-q1",
+              "skill": "specific_detail",
+              "promptEn": "Where does snow fall in winter?",
+              "promptAr": "أين يتساقط الثلج في الشتاء؟",
+              "options": ["On mountain peaks", "In the Sahara dunes", "On sunny beaches"],
+              "correctIndex": 0,
+              "explanationEn": "The text states mountain peaks receive white snow."
+            }
+          ],
+          "practiceItems": [
+            {
+              "id": "2am-s5-p1",
+              "kind": "gap_fill",
+              "promptEn": "Next week, our class ___ visit Tipaza ruins.",
+              "promptAr": "اختر صيغة المستقبل:",
+              "options": ["will", "was", "did"],
+              "correctAnswer": "will"
+            }
+          ]
+        },
+        {
+          "id": "2am-seq-3-sec-2",
+          "titleEn": "Planning a Holiday Itinerary",
+          "titleAr": "التخطيط لبرنامج عطلة",
+          "titleFr": "Planifier un itinéraire de vacances",
+          "focusSkills": ["reading", "writing", "speaking"],
+          "maxNewWords": 5,
+          "vocabulary": [
+            {
+              "id": "2am-w-journey",
+              "word": "Journey",
+              "phonetic": "/ˈdʒɜːni/",
+              "arabicHint": "رحلة",
+              "frenchHint": "Voyage",
+              "exampleSentence": "Our train journey starts early.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "2am-w-museum",
+              "word": "Museum",
+              "phonetic": "/mjuˈziːəm/",
+              "arabicHint": "متحف",
+              "frenchHint": "Musée",
+              "exampleSentence": "We visit the national museum.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "2am-w-camera",
+              "word": "Camera",
+              "phonetic": "/ˈkæmrə/",
+              "arabicHint": "كاميرا",
+              "frenchHint": "Appareil photo",
+              "exampleSentence": "Bring your camera for photos.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "2am-w-ticket",
+              "word": "Ticket",
+              "phonetic": "/ˈtɪkɪt/",
+              "arabicHint": "تذكرة",
+              "frenchHint": "Billet",
+              "exampleSentence": "Keep your train ticket safe.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "2am-w-explore",
+              "word": "Explore",
+              "phonetic": "/ɪkˈsplɔː/",
+              "arabicHint": "يستكشف",
+              "frenchHint": "Explorer",
+              "exampleSentence": "Tourists love to explore landmarks.",
+              "partOfSpeech": "verb"
+            }
+          ],
+          "grammarFocus": ["Be going to + infinitive", "Time sequencers (First, Then, Finally)"],
+          "communicativeFunctions": ["Describing holiday plans"],
+          "learningSituations": [
+            {
+              "id": "2am-s6-sit-1",
+              "type": "assessment",
+              "titleEn": "My Spring Trip Postcard",
+              "titleAr": "بطاقة بريدية لرحلة الربيع",
+              "objectiveEn": "Write a 5-sentence holiday plan.",
+              "promptEn": "Explain where you are going to travel and what you will visit."
+            }
+          ],
+          "tasks": ["Sequence a 3-day travel itinerary", "Write a holiday email"],
+          "formativeAssessment": "Postcard writing task.",
+          "listeningScript": {
+            "title": "Trip to Tlemcen",
+            "lines": [
+              { "speaker": "Sofiane", "text": "I am going to travel to Tlemcen with my family next Friday." },
+              { "speaker": "Maya", "text": "Great! Are you going to explore Lalla Setti and the museum?" },
+              { "speaker": "Sofiane", "text": "Yes, and I will take my camera for lots of photos!" }
+            ]
+          },
+          "readingText": {
+            "title": "A Day in Ghardaia",
+            "text": "Next spring, Sarah's family is going to explore Ghardaia. First, they will visit the traditional market. Then, they will admire the palm oasis and take photos with their camera before returning home.",
+            "wordCount": 33
+          },
+          "comprehensionQuestions": [
+            {
+              "id": "2am-s6-q1",
+              "skill": "specific_detail",
+              "promptEn": "What will Sarah's family visit first in Ghardaia?",
+              "promptAr": "ما أول مكان ستزوره عائلة سارة في غرداية؟",
+              "options": ["The traditional market", "The train station", "The airport"],
+              "correctIndex": 0,
+              "explanationEn": "The text says: 'First, they will visit the traditional market'."
+            }
+          ],
+          "practiceItems": [
+            {
+              "id": "2am-s6-p1",
+              "kind": "gap_fill",
+              "promptEn": "We are going to ___ ancient Roman ruins tomorrow.",
+              "promptAr": "أكمل بالفعل المناسب:",
+              "options": ["explore", "ticket", "camera"],
+              "correctAnswer": "explore"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
